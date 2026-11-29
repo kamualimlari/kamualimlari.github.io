@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T20:26:12Z",
- "count": 459,
+ "updated": "2026-11-29T21:26:33Z",
+ "count": 461,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,40 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "e8a7da53ec1d",
+   "title": "Konya Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87108/konya-teknik-universitesi-ogretim-uyesi-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-29T21:20:00Z",
+   "deadline": "2026-12-14",
+   "first_seen": "2026-11-29T21:26:33Z",
+   "summary": "Konya Teknik Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "42"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "e3078616ba3a",
+   "title": "Ankara Müzik ve Güzel Sanatlar Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87107/ankara-muzik-ve-guzel-sanatlar-universitesi-ogretim-uyesi-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-29T21:13:00Z",
+   "deadline": "2026-12-14",
+   "first_seen": "2026-11-29T21:26:34Z",
+   "summary": "Ankara Müzik ve Güzel Sanatlar Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "06"
+   ],
+   "category": "Eğitim"
+  },
   {
    "id": "f172ad70f9f4",
    "title": "Gelir İdaresi Başkanlığı 138 Sözleşmeli Personel Alacak",
