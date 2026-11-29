@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:30:23Z",
+ "updated": "2026-11-29T02:33:42Z",
  "count": 459,
  "provinces": [
   {
@@ -331,12 +331,7 @@
   "basarili": 9,
   "hatali": 0
  },
- "hatalar": [
-  {
-   "kaynak": "https://ilan.memurlar.net/ilan/84194/nigde-bor-belediyesi-gecici-50-isci-alacak.html",
-   "hata": "TimeoutError: The read operation timed out"
-  }
- ],
+ "hatalar": [],
  "items": [
   {
    "id": "f172ad70f9f4",
