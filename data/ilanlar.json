@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T21:26:33Z",
- "count": 461,
+ "updated": "2026-11-29T22:25:16Z",
+ "count": 465,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,72 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "668b078c611d",
+   "title": "Bartın Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87114/bartin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-29T22:20:00Z",
+   "deadline": "2026-12-14",
+   "first_seen": "2026-11-29T22:25:16Z",
+   "summary": "Bartın Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "74"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "569f532e695b",
+   "title": "Bandırma Onyedi Eylül Üniversitesi 7 Sözleşmeli Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87112/bandirma-onyedi-eylul-universitesi-7-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-29T22:00:00Z",
+   "deadline": "2026-12-15",
+   "first_seen": "2026-11-29T22:25:17Z",
+   "summary": "Bandırma Onyedi Eylül Üniversitesi 7 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 15.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "10"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "09b7ab1c995b",
+   "title": "Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87111/turk-alman-universitesi-5-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-29T21:50:00Z",
+   "deadline": "2026-12-14",
+   "first_seen": "2026-11-29T22:25:18Z",
+   "summary": "Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "34"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "bb4bc6fc0681",
+   "title": "İstiklal Bilim ve Teknoloji Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87109/istiklal-bilim-ve-teknoloji-universitesi-ogretim-uyesi-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-29T21:30:00Z",
+   "deadline": "2026-12-14",
+   "first_seen": "2026-11-29T22:25:19Z",
+   "summary": "İstiklal Bilim ve Teknoloji Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Eğitim"
+  },
   {
    "id": "e8a7da53ec1d",
    "title": "Konya Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
@@ -8173,6 +8239,8 @@
   "87085",
   "87102",
   "87104",
-  "87105"
+  "87105",
+  "87110",
+  "87113"
  ]
 }
