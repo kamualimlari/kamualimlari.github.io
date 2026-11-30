@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T20:40:39Z",
- "count": 471,
+ "updated": "2026-11-30T21:45:06Z",
+ "count": 474,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,53 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "f288b3985259",
+   "title": "Başyayla Belediyesi 1 Sözleşmeli Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87123/basyayla-belediyesi-1-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-30T21:15:00Z",
+   "deadline": null,
+   "first_seen": "2026-11-30T21:45:06Z",
+   "summary": "Başyayla Belediyesi 1 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 01.12.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "70"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "09bef12fddee",
+   "title": "TÜRASAŞ Genel Müdürlüğü 10 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87122/turasas-genel-mudurlugu-10-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-30T21:05:00Z",
+   "deadline": null,
+   "first_seen": "2026-11-30T21:45:07Z",
+   "summary": "TÜRASAŞ Genel Müdürlüğü 10 İşçi Alacak. İlan Memurlar.net'te 01.12.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "6c4f94031d1b",
+   "title": "Eti Maden İşletmesi Genel Müdürlüğü 13 Engelli ve Eski Hükümlü İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87121/eti-maden-isletmesi-genel-mudurlugu-13-engelli-ve-eski-hukumlu-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-30T20:55:00Z",
+   "deadline": null,
+   "first_seen": "2026-11-30T21:45:08Z",
+   "summary": "Eti Maden İşletmesi Genel Müdürlüğü 13 Engelli ve Eski Hükümlü İşçi Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
   {
    "id": "10dc61f374a8",
    "title": "Hakimler ve Savcılar Kurulu 8 Memur Alacak",
