@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T21:45:06Z",
- "count": 474,
+ "updated": "2026-11-30T22:57:39Z",
+ "count": 476,
  "provinces": [
   {
    "plaka": "01",
@@ -381,6 +381,23 @@
    "category": "Memur / KPSS"
   },
   {
+   "id": "486bc953b446",
+   "title": "İstanbul Su ve Kanalizasyon İdaresi 5 Müfettiş Yardımcısı Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87125/istanbul-su-ve-kanalizasyon-idaresi-5-mufettis-yardimcisi-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-30T20:55:00Z",
+   "deadline": "2026-12-29",
+   "first_seen": "2026-11-30T22:57:40Z",
+   "summary": "İstanbul Su ve Kanalizasyon İdaresi 5 Müfettiş Yardımcısı Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 29.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "34"
+   ],
+   "category": "Belediye"
+  },
+  {
    "id": "10dc61f374a8",
    "title": "Hakimler ve Savcılar Kurulu 8 Memur Alacak",
    "url": "https://ilan.memurlar.net/ilan/87120/hakimler-ve-savcilar-kurulu-8-memur-alacak.html",
@@ -545,6 +562,23 @@
    "summary": "İstiklal Bilim ve Teknoloji Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
    "provinces": [],
    "category": "Eğitim"
+  },
+  {
+   "id": "d0e5e19320c2",
+   "title": "Bursa Büyükşehir Belediyesi 90 Memur Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87124/bursa-buyuksehir-belediyesi-90-memur-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-29T21:30:00Z",
+   "deadline": "2027-01-08",
+   "first_seen": "2026-11-30T22:57:40Z",
+   "summary": "Bursa Büyükşehir Belediyesi 90 Memur Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 08.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "16"
+   ],
+   "category": "Belediye"
   },
   {
    "id": "e8a7da53ec1d",
