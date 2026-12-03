@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T08:54:21Z",
- "count": 505,
+ "updated": "2026-12-03T10:07:42Z",
+ "count": 574,
  "provinces": [
   {
    "plaka": "01",
@@ -334,8 +334,128 @@
  "hatalar": [],
  "items": [
   {
+   "id": "531ce14b9e79",
+   "title": "Kütahya Belediyesi şirketi 6 elektrik teknisyeni alacak",
+   "url": "https://dumlupinargazetesi.com/kutahya-belediyesi-personel-alimi-yapacak-basvurular-icin-son-gun-4-aralik",
+   "source": "dumlupinargazetesi.com",
+   "sources": [
+    "dumlupinargazetesi.com"
+   ],
+   "published": "2026-12-03T08:53:00Z",
+   "deadline": "2026-12-04",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Kütahya Belediyesi Özel Güvenlik ve Personel A.Ş. 6 daimi elektrik teknisyeni alacak; kadrolar erkek adaylar içindir. Başvurular 4 Aralık 2026 saat 17.00'ye kadar yalnız basvuru.kutahya.bel.tr/is-basvuru adresinden yapılır, şahsen başvuru kabul edilmez.",
+   "provinces": [
+    "43"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "036421d80988",
+   "title": "Konya Büyükşehir Belediyesi şirketi Konbeltaş 103 personel alacak",
+   "url": "https://konyagundem.com/gundem/buyuksehir-belediyesi-personel-alacak-3-70633h",
+   "source": "konyagundem.com",
+   "sources": [
+    "konyagundem.com",
+    "pusulahaber.com.tr"
+   ],
+   "published": "2026-12-03T08:28:00Z",
+   "deadline": "2026-12-11",
+   "first_seen": "2026-12-03T09:04:48Z",
+   "summary": "Konbeltaş A.Ş. 100 servis personeli (komi) ve 3 pasta ustası olmak üzere 103 personel alacak. Başvurular 3-11 Aralık 2026 tarihlerinde konbeltas.com.tr/kariyer adresinden çevrim içi yapılır. Haberde başvuru şartları belirtilmiyor.",
+   "provinces": [
+    "42"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "ae6210f9dbb9",
+   "title": "Yozgat Şefaatli Belediyesi şirketi geçici personel alacak",
+   "url": "https://www.ilerigazetesi.com.tr/yozgatta-belediye-bunyesinde-calisacak-isciler-alinacak",
+   "source": "ilerigazetesi.com.tr",
+   "sources": [
+    "ilerigazetesi.com.tr"
+   ],
+   "published": "2026-12-03T07:09:00Z",
+   "deadline": "2026-12-05",
+   "first_seen": "2026-12-03T09:04:48Z",
+   "summary": "Şefaatli Belediyesi şirketi temizlik işçisi (beden işçisi), makam şoförü ve destek personeli alacak; haberde kişi sayısı belirtilmiyor. Çalışma süresi 5 ay 29 gün. Başvuru 5 Aralık 2026 saat 17.30'a kadar Yeni Mahalle Atatürk Bulvarı No: 13/A Şefaatli adresine yapılır; Şefaatli merkez veya köylerinde ikamet şartı aranıyor.",
+   "provinces": [
+    "66"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "2a3307caf0bf",
+   "title": "Sorgun İş Geliştirme Merkezi (Yozgat) 4 işçi alacak",
+   "url": "https://www.ilerigazetesi.com.tr/yozgatta-isci-alimi-icin-basvurular-basladi",
+   "source": "ilerigazetesi.com.tr",
+   "sources": [
+    "ilerigazetesi.com.tr"
+   ],
+   "published": "2026-12-03T06:53:00Z",
+   "deadline": "2026-12-03",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Sorgun İş Geliştirme Merkezi San. Tic. Ltd. Şti. 1 daimi yükleyici operatörü ve 3 geçici maden işçisi alacak. Başvurular 3 Aralık 2026'da Sorgun Belediyesi İŞKUR hizmet noktasına şahsen yapılır; değerlendirme 4 Aralık 2026'da. Sorgun'da ikamet şartı aranıyor; operatör için operatörlük belgesi, maden işçisi için sektör deneyimi isteniyor.",
+   "provinces": [
+    "66"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "c48fe8956bc3",
+   "title": "Şırnak Balveren Belediyesi şirketi 1 geçici temizlik işçisi alacak",
+   "url": "https://sirnakhaber73.com/sirnakta-belediye-personel-alimi-yapacak-basvurular-basladi-62946h.htm",
+   "source": "sirnakhaber73.com",
+   "sources": [
+    "sirnakhaber73.com"
+   ],
+   "published": "2026-12-03T06:36:00Z",
+   "deadline": "2026-12-04",
+   "first_seen": "2026-12-03T08:04:48Z",
+   "summary": "Balveren Belediyesi personel şirketi 1 geçici temizlik işçisi alacak. Başvuru 3-4 Aralık 2026 tarihlerinde Balveren Belediye Başkanlığına yapılır; mülakat 7 Aralık 2026 saat 10.00'da. Şartlar arasında son altı aydır Balveren beldesinde ikamet etmek ve erkek adaylar için askerlikle ilişiği bulunmamak var; deneyim aranmıyor.",
+   "provinces": [
+    "73"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "41fa78d24ecf",
+   "title": "Aydın Kuşadası Belediyesi Personel A.Ş. 1 destek personeli alacak",
+   "url": "https://www.sesgazetesi.com.tr/aydinda-kpss-sarti-aranmadan-personel-alinacak-3-kadro-icin-bugun-son-gun",
+   "source": "sesgazetesi.com.tr",
+   "sources": [
+    "sesgazetesi.com.tr"
+   ],
+   "published": "2026-12-03T04:50:00Z",
+   "deadline": "2026-12-04",
+   "first_seen": "2026-12-03T09:04:55Z",
+   "summary": "Kuşadası Belediyesi Personel A.Ş., Özel Kalem Müdürlüğünde görev yapacak 1 daimi destek personeli alacak. Başvuru 4 Aralık 2026 saat 17.00'ye kadar yalnızca şahsen Cumhuriyet Mahallesi Turgut Özal Bulvarı No: 37A adresine yapılır. Kadın aday olmak, Kuşadası'nda ikamet etmek ve deneyim sahibi olmak gibi şartlar aranıyor.",
+   "provinces": [
+    "09"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "0b5b7695ea9a",
+   "title": "Ankara Etimesgut Belediyesi şirketi ETİMKENT 8 daimi işçi alacak",
+   "url": "https://www.haberankara.com/etimesgut-haberleri/etimesgutta-belediye-sirketine-daimi-8-isci-alinacak-325094",
+   "source": "haberankara.com",
+   "sources": [
+    "haberankara.com"
+   ],
+   "published": "2026-12-03T02:04:00Z",
+   "deadline": null,
+   "first_seen": "2026-12-03T09:04:48Z",
+   "summary": "ETİMKENT 8 daimi işçi alacak: 3 marangoz, 1 ağır vasıta şoförü, 1 sıhhi tesisatçı, 1 loder operatörü, 1 elektrik-elektronik mühendisi ve 1 demir doğramacı. Başvuru, haberde verilen e-posta adresine özgeçmiş gönderilerek yapılır; son başvuru tarihi belirtilmiyor. 18 yaşını doldurmuş olmak, sağlık engeli bulunmamak ve emekli aylığı almamak gerekiyor.",
+   "provinces": [
+    "06"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "a54c86e623cd",
-   "title": "Mersin Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "Mersin Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87157/mersin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -344,7 +464,7 @@
    "published": "2026-12-02T22:25:00Z",
    "deadline": "2026-12-17",
    "first_seen": "2026-12-02T23:09:12Z",
-   "summary": "Mersin Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 03.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 17.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Mersin Üniversitesi öğretim üyesi, öğretim görevlisi ve araştırma görevlisi alacak; kadro sayısı sayfa metninde yok. Son başvuru 17 Aralık 2026; profesör ve doçent adayları Personel Daire Başkanlığına, diğerleri ilgili birimlere başvuruyor. Yalnızca bir kadroya başvurulabiliyor.",
    "provinces": [
     "33"
    ],
@@ -352,7 +472,7 @@
   },
   {
    "id": "a885893c447a",
-   "title": "İstanbul Medeniyet Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "İstanbul Medeniyet Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87156/istanbul-medeniyet-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -361,7 +481,7 @@
    "published": "2026-12-02T22:15:00Z",
    "deadline": "2026-12-17",
    "first_seen": "2026-12-02T23:09:12Z",
-   "summary": "İstanbul Medeniyet Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 03.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 17.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "İstanbul Medeniyet Üniversitesi öğretim üyesi, öğretim görevlisi ve araştırma görevlisi alacak; kadro sayısı sayfada yok. Son başvuru 17 Aralık 2026; başvurular yalnızca UBYS üzerinden yapılıyor. Öğretim elemanları için ALES'ten en az 70 puan isteniyor.",
    "provinces": [
     "34"
    ],
@@ -369,7 +489,7 @@
   },
   {
    "id": "3f103a40ef2b",
-   "title": "Bandırma Onyedi Eylül Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "Bandırma Onyedi Eylül Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87155/bandirma-onyedi-eylul-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -378,7 +498,7 @@
    "published": "2026-12-02T22:05:00Z",
    "deadline": "2026-12-17",
    "first_seen": "2026-12-02T23:09:13Z",
-   "summary": "Bandırma Onyedi Eylül Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 03.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 17.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Bandırma Onyedi Eylül Üniversitesi öğretim üyesi, öğretim görevlisi ve araştırma görevlisi alacak; kadro sayısı sayfada yok. Başvurular 3-17 Aralık 2026 arasında ubys.bandirma.edu.tr adresinden yapılıyor. 657 sayılı Kanun'un 48. maddesindeki şartlar aranıyor.",
    "provinces": [
     "10"
    ],
@@ -412,24 +532,75 @@
    "published": "2026-12-02T21:15:00Z",
    "deadline": "2026-12-17",
    "first_seen": "2026-12-02T23:09:15Z",
-   "summary": "Karayolları Genel Müdürlüğü 14 sözleşmeli personel alacak. İlan Memurlar.net'te 03.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 17.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [
-    "06"
-   ],
+   "summary": "Karayolları Genel Müdürlüğü 14 sözleşmeli (4/B) personel alacak; mühendis, tekniker ve büro personeli gibi kadrolar var. Başvurular 3-17 Aralık 2026 saat 23.59 arasında yalnızca Kariyer Kapısı'ndan yapılıyor. 2026 KPSS'den en az 70 puan isteniyor.",
+   "provinces": [],
    "category": "Memur / KPSS"
   },
   {
+   "id": "670501c8e66f",
+   "title": "İzmir Konak Belediyesi 50 geçici işçi alacak (İŞKUR)",
+   "url": "https://www.yenibakishaber.com/izmir-konak-belediyesi-isci-alacak-basvurular-nereden-ne-zaman-nasil-yapilir",
+   "source": "yenibakishaber.com",
+   "sources": [
+    "yenibakishaber.com"
+   ],
+   "published": "2026-12-02T12:29:00Z",
+   "deadline": "2026-12-07",
+   "first_seen": "2026-12-03T08:04:48Z",
+   "summary": "Konak Belediyesi 5 ay 29 gün süreyle 40 beden işçisi ve 10 yük taşıma şoförü alacak. İŞKUR üzerinden başvurular 7 Aralık 2026'da sona erer. Ön evrak 16-18 Aralık 2026 arasında Konak Belediyesi İnsan Kaynakları Müdürlüğüne elden teslim edilir; kura 24 Aralık, sözlü sınav 29-30 Aralık 2026. Ayrıntılı şartlar haberde belirtilmemiş.",
+   "provinces": [
+    "35"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "bc8ef2f12e80",
+   "title": "İSPER A.Ş. (İBB iştiraki) 50 daimi okul öncesi öğretmeni alacak",
+   "url": "https://www.kamuilantakvimi.com/ilanlar/ibb-50-daimi-okul-oncesi-ogretmeni-alimi-2026",
+   "source": "Kamu İlan Takvimi",
+   "sources": [
+    "Kamu İlan Takvimi",
+    "PersonelMEB"
+   ],
+   "published": "2026-12-02T09:22:00Z",
+   "deadline": "2026-12-09",
+   "first_seen": "2026-12-03T07:06:37Z",
+   "summary": "İstanbul Personel Yönetim A.Ş. 50 daimi okul öncesi öğretmeni alacak. Başvurular 2-9 Aralık 2026 arasında kariyer.ibb.istanbul adresinden yapılıyor. Okul öncesi veya sınıf öğretmenliği lisansı ya da pedagojik formasyonlu çocuk gelişimi lisansı isteniyor.",
+   "provinces": [
+    "34"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "f9840656e521",
+   "title": "Eskişehir Çifteler Belediyesi şirketi 2 sürekli personel alacak",
+   "url": "https://www.eskisehir.net/cifteler-belediyesi-personel-alacak-basvurular-icin-son-tarih-aciklandi",
+   "source": "eskisehir.net",
+   "sources": [
+    "eskisehir.net"
+   ],
+   "published": "2026-12-02T07:50:00Z",
+   "deadline": "2026-12-04",
+   "first_seen": "2026-12-03T08:04:48Z",
+   "summary": "Çifteler Belediyesi personel şirketi 1 görsel iletişim tasarımcısı ve 1 beden işçisi alacak. Başvuru 2-4 Aralık 2026 arasında Çifteler Belediyesine (Sakarya Mahallesi, Hastane Caddesi 32/1) şahsen yapılır; posta ve kargo kabul edilmez. Adayların 18 yaşını doldurmuş ve Çifteler ilçesinde ikamet ediyor olması gerekir.",
+   "provinces": [
+    "26"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "3ced827b82a7",
-   "title": "Mucur Belediyesi 1 Memur Alacak",
+   "title": "Kırşehir Mucur Belediyesi 1 memur alacak",
    "url": "https://ilan.memurlar.net/ilan/87149/mucur-belediyesi-1-memur-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "mansethaber.com"
    ],
    "published": "2026-12-01T22:05:00Z",
-   "deadline": null,
+   "deadline": "2027-01-20",
    "first_seen": "2026-12-01T23:19:28Z",
-   "summary": "Mucur Belediyesi 1 Memur Alacak. İlan Memurlar.net'te 02.12.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Mucur Belediyesi 1 memur alacak. Başvurular 18-20 Ocak 2027 arasında e-postayla, şahsen veya iadeli taahhütlü postayla Yazı İşleri Müdürlüğüne yapılıyor. 2026 KPSS puanı ve en az B sınıfı ehliyet isteniyor.",
    "provinces": [
     "40"
    ],
@@ -437,22 +608,23 @@
   },
   {
    "id": "cac202632559",
-   "title": "Et ve Kurumu 15 Engelli ve Eski Hükümlü İşçi Alacsk",
+   "title": "Et ve Süt Kurumu 15 sürekli işçi alacak",
    "url": "https://ilan.memurlar.net/ilan/87148/et-ve-kurumu-15-engelli-ve-eski-hukumlu-isci-alacsk.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Kamu İlan Takvimi"
    ],
    "published": "2026-12-01T21:55:00Z",
    "deadline": "2026-12-07",
    "first_seen": "2026-12-01T23:19:30Z",
-   "summary": "Et ve Kurumu 15 Engelli ve Eski Hükümlü İşçi Alacsk. İlan Memurlar.net'te 02.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 07.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Et ve Süt Kurumu 15 sürekli işçi alacak; kadrolar içinde engelli, eski hükümlü ve terörle mücadelede yaralananlara ayrılanlar da var. Son başvuru 7 Aralık 2026; başvurular İŞKUR il veya şube müdürlükleri üzerinden yapılıyor. İl dağılımı ve ayrıntılı şartlar sayfa metninde yok.",
    "provinces": [],
    "category": "İşçi"
   },
   {
    "id": "ff18a2e1c480",
-   "title": "Yalova Üniversitesi Öğretim Elemanı Alım İlanı",
+   "title": "Yalova Üniversitesi öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87146/yalova-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -461,7 +633,7 @@
    "published": "2026-12-01T21:42:00Z",
    "deadline": "2026-12-16",
    "first_seen": "2026-12-01T23:19:31Z",
-   "summary": "Yalova Üniversitesi Öğretim Elemanı Alım İlanı. İlan Memurlar.net'te 02.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 16.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Yalova Üniversitesi öğretim görevlisi ve araştırma görevlisi alacak; kadro sayısı sayfada yok. Son başvuru 16 Aralık 2026; başvurular yalnızca ubs.yalova.edu.tr üzerinden yapılıyor. ALES'ten en az 70 ve yabancı dilden en az 50 puan isteniyor.",
    "provinces": [
     "77"
    ],
@@ -469,22 +641,23 @@
   },
   {
    "id": "62fcc0b00515",
-   "title": "MEB, 450 Sözleşmeli Personel Alacak",
+   "title": "Milli Eğitim Akademisi 450 sözleşmeli eğitim personeli alacak",
    "url": "https://ilan.memurlar.net/ilan/87147/meb-450-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Kamu İlan Takvimi"
    ],
    "published": "2026-12-01T21:35:00Z",
    "deadline": "2026-12-04",
    "first_seen": "2026-12-01T23:19:30Z",
-   "summary": "MEB, 450 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 02.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 04.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "MEB Milli Eğitim Akademisi 450 sözleşmeli eğitim personeli alacak. Başvurular 1-4 Aralık 2026 arasında mebakbis.meb.gov.tr/basvuru adresinden yapılıyor. Başvuru kaynağına göre akademik unvan, doktora veya uzman öğretmen/başöğretmen unvanı isteniyor.",
    "provinces": [],
-   "category": "Memur / KPSS"
+   "category": "Eğitim"
   },
   {
    "id": "369c970cff5a",
-   "title": "Necmettin Erbakan Üniversitesi Öğretim Elemanı Alım İlanı",
+   "title": "Necmettin Erbakan Üniversitesi öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87145/necmettin-erbakan-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -493,13 +666,15 @@
    "published": "2026-12-01T21:33:00Z",
    "deadline": "2026-12-16",
    "first_seen": "2026-12-01T21:36:38Z",
-   "summary": "Necmettin Erbakan Üniversitesi Öğretim Elemanı Alım İlanı. İlan Memurlar.net'te 02.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 16.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [],
+   "summary": "Necmettin Erbakan Üniversitesi öğretim elemanı alacak; kadro sayısı sayfa metninde yok. Son başvuru 16 Aralık 2026; akds.erbakan.edu.tr adresinden kayıt sonrası belgeler ilgili birime teslim ediliyor. 657 sayılı Kanun'un 48. maddesindeki şartlar aranıyor.",
+   "provinces": [
+    "42"
+   ],
    "category": "Eğitim"
   },
   {
    "id": "e09df2e600e6",
-   "title": "Çukurova Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "Çukurova Üniversitesi öğretim üyesi ve öğretim görevlisi alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87144/cukurova-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -508,7 +683,7 @@
    "published": "2026-12-01T21:17:00Z",
    "deadline": "2026-12-16",
    "first_seen": "2026-12-01T21:36:39Z",
-   "summary": "Çukurova Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 02.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 16.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Çukurova Üniversitesi öğretim üyesi ve öğretim görevlisi alacak; kadro sayısı sayfada yok. Son başvuru 16 Aralık 2026; öğretim üyeleri absis.cu.edu.tr adresinden, öğretim görevlileri ilgili birime şahsen veya postayla başvuruyor. Öğretim görevlisi için ALES'ten en az 70 puan isteniyor.",
    "provinces": [
     "01"
    ],
@@ -516,7 +691,7 @@
   },
   {
    "id": "da4efd0818a9",
-   "title": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı 11 Alan Uzmanı Alacak",
+   "title": "Yurtdışı Türkler Başkanlığı 11 sözleşmeli alan uzmanı alacak",
    "url": "https://ilan.memurlar.net/ilan/87143/yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-alan-uzmani-alacak.html",
    "source": "Memurlar.net",
    "sources": [
@@ -525,9 +700,77 @@
    "published": "2026-12-01T21:07:00Z",
    "deadline": "2026-12-25",
    "first_seen": "2026-12-01T21:36:39Z",
-   "summary": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı 11 Alan Uzmanı Alacak. İlan Memurlar.net'te 02.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 25.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı en fazla 11 sözleşmeli (4/B) alan uzmanı alacak. Başvurular 2 Aralık 09.00-25 Aralık 2026 18.00 arasında e-Devlet veya Kariyer Kapısı'ndan yapılıyor. Lisans mezuniyeti, 1 Ocak 1991 sonrası doğum ve en az B düzeyi yabancı dil isteniyor.",
    "provinces": [],
-   "category": "Belediye"
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "56e1a35c8988",
+   "title": "Aydın Germencik Belediyesi şirketi 3 personel alacak",
+   "url": "https://www.aydindenge.com.tr/aydin/02/12/2026/aydinda-belediye-sirketlerine-personel-alinacak-son-basvuru-3-ve-4-aralik",
+   "source": "aydindenge.com.tr",
+   "sources": [
+    "aydindenge.com.tr"
+   ],
+   "published": "2026-12-01T21:00:00Z",
+   "deadline": "2026-12-03",
+   "first_seen": "2026-12-03T08:04:48Z",
+   "summary": "Germencik'teki belediye şirketi 1 inşaat mühendisi, en az yüzde 40 engelli kadınlara ayrılan 1 destek personeli ve 1 halkla ilişkiler ve organizasyon personeli alacak. Son başvuru 3 Aralık 2026. Özgeçmiş e-postayla gönderilir ya da Germencik Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne elden verilir. İnşaat mühendisi için en az 1 yıl deneyim isteniyor.",
+   "provinces": [
+    "09"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "09e36de27961",
+   "title": "Muğla Kavaklıdere Belediyesi şirketi 7 sürekli işçi alacak",
+   "url": "https://www.muglagazetesi.com.tr/kavaklidere-haberleri/kavaklidere-belediyesi-isci-alimi-2026-basvurular-4-aralikta-sona-224350h",
+   "source": "muglagazetesi.com.tr",
+   "sources": [
+    "muglagazetesi.com.tr"
+   ],
+   "published": "2026-12-01T11:25:00Z",
+   "deadline": "2026-12-04",
+   "first_seen": "2026-12-03T08:04:48Z",
+   "summary": "Kavaklıdere Belediyesi personel şirketi 5 düz işçi, 1 inşaat ustası ve 1 yük taşıma şoförü alacak. Başvuru 1-4 Aralık 2026 arasında şahsen yapılır, 4 Aralık saat 17.00'de sona erer. Şartlar arasında 18 yaşını doldurmak, son bir yıldır Kavaklıdere'de ikamet etmek ve erkekler için askerliğini yapmış olmak var.",
+   "provinces": [
+    "48"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "1aa817d8f30c",
+   "title": "DBB Personel A.Ş. (Diyarbakır Büyükşehir Belediyesi) 15 işçi alacak",
+   "url": "https://www.diyarbakir.net/diyarbakir/diyarbakir-buyuksehir-belediyesi-15-personel-aliyor-iste-sartlar/407349",
+   "source": "diyarbakir.net",
+   "sources": [
+    "diyarbakir.net"
+   ],
+   "published": "2026-12-01T06:46:00Z",
+   "deadline": "2026-12-03",
+   "first_seen": "2026-12-03T10:04:27Z",
+   "summary": "Diyarbakır Büyükşehir Belediyesi'ne bağlı DBB Personel A.Ş. 5 temizlik görevlisi ve 10 beden işçisi olmak üzere 15 işçi alacak. Başvurular 1 Aralık 2026 saat 08.00 ile 3 Aralık 2026 saat 17.00 arasında yalnızca kariyer.diyarbakir.bel.tr üzerinden alınıyor; görüşmeler 4-10 Aralık 2026 tarihlerinde. Vardiyalı çalışabilme şartı aranıyor; en az okuryazar veya ilkokul mezunu olmak gerekiyor.",
+   "provinces": [
+    "21"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "6e8503ca961a",
+   "title": "Ardahan İl Özel İdaresi Personel A.Ş. 6 geçici beden işçisi alacak",
+   "url": "https://www.ardahanhaber.com.tr/ozel-idare-mulakatla-6-isci-alacak/71515",
+   "source": "Ardahan Haber",
+   "sources": [
+    "Ardahan Haber"
+   ],
+   "published": "2026-12-01T05:08:00Z",
+   "deadline": "2026-12-03",
+   "first_seen": "2026-12-03T10:04:27Z",
+   "summary": "Ardahan İl Özel İdaresi Personel A.Ş. 5 ay 29 gün süreyle 6 geçici beden işçisi alacak. Son başvuru 3 Aralık 2026; fotoğraflı özgeçmiş e-posta ile gönderiliyor, mülakat 4 Aralık 2026 saat 14.00'te şirket binasında. Okuryazar olmak, 18-55 yaş aralığında bulunmak ve en az 6 aydır Ardahan'da ikamet etmek gerekiyor.",
+   "provinces": [
+    "75"
+   ],
+   "category": "İşçi"
   },
   {
    "id": "5b1d886a1112",
@@ -586,7 +829,9 @@
    "url": "https://ilan.memurlar.net/ilan/87139/malatya-motas-30-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "malatyasoz.com",
+    "busabahmalatya.com"
    ],
    "published": "2026-12-01T00:42:00Z",
    "deadline": "2026-12-04",
@@ -767,7 +1012,7 @@
   },
   {
    "id": "cc89403c38e1",
-   "title": "Adana İmamoğlu SYDV Geçici 1 İşçi Alacak",
+   "title": "Adana İmamoğlu SYDV 1 geçici işçi alacak",
    "url": "https://ilan.memurlar.net/ilan/87128/adana-imamoglu-sydv-gecici-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
@@ -776,7 +1021,7 @@
    "published": "2026-12-01T00:09:00Z",
    "deadline": null,
    "first_seen": "2026-12-01T01:07:39Z",
-   "summary": "Adana İmamoğlu SYDV Geçici 1 İşçi Alacak. İlan Memurlar.net'te 01.12.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Adana İmamoğlu Sosyal Yardımlaşma ve Dayanışma Vakfı 1 geçici işçi alacak. Sayfadaki son başvuru tarihi geçersiz yazıldığı için tarih belirtilemiyor. Başvuru yeri ve şartlar sayfa metninde belirtilmemiş; ilan belgesine bakılmalı.",
    "provinces": [
     "01"
    ],
@@ -784,8 +1029,8 @@
   },
   {
    "id": "f7c2de9bce44",
-   "title": "Gelir İdaresi Başkanlığı 40 Uzman Yardımcısı Alacak",
-   "url": "https://ilan.memurlar.net/ilan/87127/gelir-idaresi-baskanligi-40-uzman-yardimcisi-alacak.html",
+   "title": "Gelir İdaresi Başkanlığı 40 devlet gelir uzman yardımcısı alacak",
+   "url": "https://ilan.memurlar.net/ilan/87127/gelir-idaresi-baskanligi-40-devlet-gelir-uzman-yardimcisi-alacak.html",
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net"
@@ -793,39 +1038,43 @@
    "published": "2026-11-30T23:31:00Z",
    "deadline": "2027-01-20",
    "first_seen": "2026-11-30T23:54:08Z",
-   "summary": "Gelir İdaresi Başkanlığı 40 Uzman Yardımcısı Alacak. İlan Memurlar.net'te 01.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 20.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Gelir İdaresi Başkanlığı 40 devlet gelir uzman yardımcısı alacak. Ön başvuru 13-20 Ocak 2027, nihai başvuru 29 Ocak-3 Şubat 2027 arasında ÖSYM üzerinden yapılıyor. İlgili fakülte mezuniyeti, 35 yaşını doldurmamış olmak ve KPSS'den en az 70 puan isteniyor.",
    "provinces": [],
-   "category": "Belediye"
+   "category": "Memur / KPSS"
   },
   {
    "id": "1c6db6cb4b3b",
-   "title": "Türkiye Bilimler Akademisi Başkanlığı 5 İşçi Alacak",
+   "title": "Türkiye Bilimler Akademisi 5 TÜBA uzmanı alacak",
    "url": "https://ilan.memurlar.net/ilan/87126/turkiye-bilimler-akademisi-baskanligi-5-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Kamu İlan Takvimi"
    ],
    "published": "2026-11-30T23:23:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-30T23:54:09Z",
-   "summary": "Türkiye Bilimler Akademisi Başkanlığı 5 İşçi Alacak. İlan Memurlar.net'te 01.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Türkiye Bilimler Akademisi Ankara ve İstanbul için 5 TÜBA uzmanı alacak. Son başvuru 14 Aralık 2026; belgeler Kariyer Kapısı sistemine yükleniyor ve yalnızca bir başvuru kodu seçilebiliyor. Ayrıntılı şartlar sayfada yer almıyor.",
    "provinces": [
-    "06"
+    "06",
+    "34"
    ],
-   "category": "İşçi"
+   "category": "Memur / KPSS"
   },
   {
    "id": "f288b3985259",
-   "title": "Başyayla Belediyesi 1 Sözleşmeli Personel Alacak",
+   "title": "Karaman Başyayla Belediyesi 1 sözleşmeli personel alacak",
    "url": "https://ilan.memurlar.net/ilan/87123/basyayla-belediyesi-1-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "gazeteanadolu.com",
+    "kadroatlasi.com.tr"
    ],
    "published": "2026-11-30T21:15:00Z",
-   "deadline": null,
+   "deadline": "2027-01-08",
    "first_seen": "2026-11-30T21:45:06Z",
-   "summary": "Başyayla Belediyesi 1 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 01.12.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Başyayla Belediyesi 1 tam zamanlı sözleşmeli personel alacak. İlan metnine göre başvurular 6-8 Ocak 2027 arasında e-postayla veya Yazı İşleri Müdürlüğüne yapılıyor; sayfa açıklamasında 14 Aralık yazdığı için tarih teyit edilmeli. 2026 KPSS (P3) puanı ve en az B sınıfı ehliyet isteniyor.",
    "provinces": [
     "70"
    ],
@@ -833,54 +1082,115 @@
   },
   {
    "id": "09bef12fddee",
-   "title": "TÜRASAŞ Genel Müdürlüğü 10 İşçi Alacak",
+   "title": "TÜRASAŞ Sakarya 100 daimi işçi alacak",
    "url": "https://ilan.memurlar.net/ilan/87122/turasas-genel-mudurlugu-10-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Kamu İlan Takvimi",
+    "Bizim Sakarya"
    ],
    "published": "2026-11-30T21:05:00Z",
-   "deadline": null,
+   "deadline": "2026-12-04",
    "first_seen": "2026-11-30T21:45:07Z",
-   "summary": "TÜRASAŞ Genel Müdürlüğü 10 İşçi Alacak. İlan Memurlar.net'te 01.12.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [],
-   "category": "Memur / KPSS"
+   "summary": "TÜRASAŞ Sakarya Bölge Müdürlüğü 100 daimi işçi alacak (elektrikçi, motor teknisyeni, vagon mekanikeri, CNC operatörü, kaloriferci, tren teşkil işçisi, makinist); Memurlar.net başlığında 10 yazıyor, metinde sayı yok. Başvurular 30 Kasım-4 Aralık 2026 arasında İŞKUR üzerinden yapılıyor. En az ortaöğretim mezuniyeti ve 18-30 yaş aralığı isteniyor; kura 11 Ocak 2027'de.",
+   "provinces": [
+    "54"
+   ],
+   "category": "İşçi"
   },
   {
    "id": "6c4f94031d1b",
-   "title": "Eti Maden İşletmesi Genel Müdürlüğü 13 Engelli ve Eski Hükümlü İşçi Alacak",
+   "title": "Eti Maden 13 engelli ve eski hükümlü sürekli işçi alacak",
    "url": "https://ilan.memurlar.net/ilan/87121/eti-maden-isletmesi-genel-mudurlugu-13-engelli-ve-eski-hukumlu-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net"
    ],
    "published": "2026-11-30T20:55:00Z",
-   "deadline": null,
+   "deadline": "2026-12-11",
    "first_seen": "2026-11-30T21:45:08Z",
-   "summary": "Eti Maden İşletmesi Genel Müdürlüğü 13 Engelli ve Eski Hükümlü İşçi Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [],
-   "category": "Memur / KPSS"
+   "summary": "Eti Maden Bandırma, Bigadiç, Kırka ve Emet işletmelerine 7 engelli ve 6 eski hükümlü sürekli işçi alacak. Sayfaya göre başvuru koşulları 7 Aralık 2026'da İŞKUR sitesinde yayımlanacak. Sayfa başlığında son başvuru 11 Aralık 2026 olarak veriliyor.",
+   "provinces": [
+    "10",
+    "26",
+    "43"
+   ],
+   "category": "İşçi"
   },
   {
    "id": "486bc953b446",
-   "title": "İstanbul Su ve Kanalizasyon İdaresi 5 Müfettiş Yardımcısı Alacak",
+   "title": "İSKİ 5 müfettiş yardımcısı alacak",
    "url": "https://ilan.memurlar.net/ilan/87125/istanbul-su-ve-kanalizasyon-idaresi-5-mufettis-yardimcisi-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Kamu İlan Takvimi"
    ],
    "published": "2026-11-30T20:55:00Z",
-   "deadline": "2026-12-29",
+   "deadline": "2026-12-28",
    "first_seen": "2026-11-30T22:57:40Z",
-   "summary": "İstanbul Su ve Kanalizasyon İdaresi 5 Müfettiş Yardımcısı Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 29.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "İSKİ 5 müfettiş yardımcısı alacak. İlan metnine göre başvurular 21-28 Aralık 2026 arasında e-Devlet'ten yapılıyor; sayfa başlığında 29 Aralık yazıyor. 2025 veya 2026 KPSS P48 en az 70 puan ve 1 Ocak 1992 sonrası doğum isteniyor.",
    "provinces": [
     "34"
+   ],
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "10b46e0de440",
+   "title": "Muradiye Belediyesi (Van) 4 personel alacak",
+   "url": "https://www.bolgegazetesivan.com/muradiye-belediyesi-4-farkli-kadroda-personel-alacak-son-gun-yarin",
+   "source": "bolgegazetesivan.com",
+   "sources": [
+    "bolgegazetesivan.com"
+   ],
+   "published": "2026-11-30T20:14:00Z",
+   "deadline": "2026-12-01",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Muradiye Belediyesi dil eğitmeni, müzik eğitmeni, basın yayın personeli ve ziraat mühendisi kadrolarında birer kişi alacak. Başvuru tarihleri 30 Kasım-1 Aralık 2026. Haberde başvuru adresi ve şartlar belirtilmiyor.",
+   "provinces": [
+    "65"
    ],
    "category": "Belediye"
   },
   {
+   "id": "da33a1d1ad50",
+   "title": "Kahramanmaraş Büyükşehir Belediyesi şirketi Akbel 40 geçici beden işçisi alacak",
+   "url": "https://www.marasgundem.com.tr/personel-alim-ilanlari/kahramanmaras-buyuksehir-belediyesi-40-isci-alacak-basvuru-1549246h",
+   "source": "marasgundem.com.tr",
+   "sources": [
+    "marasgundem.com.tr"
+   ],
+   "published": "2026-11-30T12:09:00Z",
+   "deadline": "2026-11-30",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Akbel A.Ş. 5 ay 29 gün süreli 40 genel beden işçisi alacak. Başvurular Dulkadiroğlu'ndaki şirket adresine şahsen yapılır. Sayfada son başvuru için hem 29 Kasım hem 30 Kasım 2026 tarihi geçiyor.",
+   "provinces": [
+    "46"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "ce00b12df35a",
+   "title": "Diyarbakır Kocaköy Belediyesi şirketi 1 kaloriferci alacak",
+   "url": "https://www.ozdiyarbakirgazetesi.com/diyarbakirda-belediye-isci-alimi-yapiyor-son-basvuru-tarihi-aciklandi",
+   "source": "ozdiyarbakirgazetesi.com",
+   "sources": [
+    "ozdiyarbakirgazetesi.com",
+    "diyarbakir.net"
+   ],
+   "published": "2026-11-30T10:11:00Z",
+   "deadline": "2026-12-02",
+   "first_seen": "2026-12-03T08:04:48Z",
+   "summary": "Kocaköy Belediyesi personel şirketi 6 ay deneme süreli 1 kaloriferci alımı duyurdu. Başvurular 30 Kasım - 2 Aralık 2026 arasında Yenişehir Mahallesi Cumhuriyet Caddesi No:3 adresinde şahsen alındı. Kocaköy'de ikamet ve kalorifercilik belgesi isteniyor; mülakat 4 Aralık 2026 saat 10.00'da.",
+   "provinces": [
+    "21"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "10dc61f374a8",
-   "title": "Hakimler ve Savcılar Kurulu 8 Memur Alacak",
+   "title": "Hakimler ve Savcılar Kurulu 8 memur alacak",
    "url": "https://ilan.memurlar.net/ilan/87120/hakimler-ve-savcilar-kurulu-8-memur-alacak.html",
    "source": "Memurlar.net",
    "sources": [
@@ -889,13 +1199,13 @@
    "published": "2026-11-29T23:12:00Z",
    "deadline": "2026-12-18",
    "first_seen": "2026-11-29T23:24:00Z",
-   "summary": "Hakimler ve Savcılar Kurulu 8 Memur Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 18.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Hakimler ve Savcılar Kurulu 1 istatistikçi ve 7 veri hazırlama ve kontrol işletmeni alacak. Başvurular 14-18 Aralık 2026 arasında Kariyer Kapısı'ndan yapılıyor. 2026 KPSS'den en az 70 puan ve ilgili öğrenim veya sertifika isteniyor.",
    "provinces": [],
    "category": "Memur / KPSS"
   },
   {
    "id": "9d2dac0ba80d",
-   "title": "Burdur Mehmet Akif Ersoy Üniversitesi Öğretim Elemanı Alım İlanı",
+   "title": "Burdur Mehmet Akif Ersoy Üniversitesi öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87119/burdur-mehmet-akif-ersoy-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -904,7 +1214,7 @@
    "published": "2026-11-29T23:10:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-29T23:24:01Z",
-   "summary": "Burdur Mehmet Akif Ersoy Üniversitesi Öğretim Elemanı Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Burdur Mehmet Akif Ersoy Üniversitesi öğretim görevlisi ve araştırma görevlisi alacak; kadro sayısı sayfada yok. Başvurular 30 Kasım-14 Aralık 2026 arasında ilgili birime şahsen veya postayla yapılıyor. ALES'ten en az 70, yabancı dilden en az 50 puan isteniyor.",
    "provinces": [
     "15"
    ],
@@ -912,7 +1222,7 @@
   },
   {
    "id": "37257df353d4",
-   "title": "Kütahya Sağlık Bilimleri Üniversitesi Öğretim Üyesi Alım İlanı",
+   "title": "Sağlık Bilimleri Üniversitesi öğretim üyesi alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87118/kutahya-saglik-bilimleri-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -921,15 +1231,13 @@
    "published": "2026-11-29T23:00:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-29T23:24:03Z",
-   "summary": "Kütahya Sağlık Bilimleri Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [
-    "43"
-   ],
-   "category": "Sağlık"
+   "summary": "Profesör, doçent ve doktor öğretim üyesi alınacak; ilan metninde Sağlık Bilimleri Üniversitesi Rektörlüğü geçiyor, Memurlar.net başlığında ise Kütahya Sağlık Bilimleri Üniversitesi yazıyor. Son başvuru 14 Aralık 2026; başvurular akbys.sbu.edu.tr adresinden yapılıyor. Kadro sayıları sayfa metninde yok.",
+   "provinces": [],
+   "category": "Eğitim"
   },
   {
    "id": "66945e03b4ce",
-   "title": "Ordu Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "Ordu Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87117/ordu-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -938,7 +1246,7 @@
    "published": "2026-11-29T22:50:00Z",
    "deadline": null,
    "first_seen": "2026-11-29T23:24:04Z",
-   "summary": "Ordu Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Ordu Üniversitesi öğretim üyesi ve öğretim elemanı alacak; kadro sayısı ve kesin son başvuru tarihi sayfada yok, süre ilanın yayımından itibaren 15 gün. Profesör ve doçent adayları Personel Daire Başkanlığına, diğerleri ilgili birimlere başvuruyor. Öğretim elemanları için ALES'ten en az 70 puan isteniyor.",
    "provinces": [
     "52"
    ],
@@ -946,7 +1254,7 @@
   },
   {
    "id": "2fdecfdc4368",
-   "title": "Kütahya Sağlık Bilimleri Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "Kütahya Sağlık Bilimleri Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87116/kutahya-saglik-bilimleri-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -955,15 +1263,15 @@
    "published": "2026-11-29T22:40:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-29T23:24:04Z",
-   "summary": "Kütahya Sağlık Bilimleri Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Kütahya Sağlık Bilimleri Üniversitesi öğretim üyesi ve öğretim elemanı alacak; kadro sayısı sayfa metninde yok. Başvurular 30 Kasım-14 Aralık 2026 arasında Rektörlük Personel Daire Başkanlığına şahsen veya postayla yapılıyor. Öğretim görevlisi için ALES'ten en az 70 puan ve tezli yüksek lisans isteniyor.",
    "provinces": [
     "43"
    ],
-   "category": "Sağlık"
+   "category": "Eğitim"
   },
   {
    "id": "3e2aaa846c08",
-   "title": "Kütahya Dumlupınar Üniversitesi Öğretim Elemanı Alım İlanı",
+   "title": "Kütahya Dumlupınar Üniversitesi öğretim görevlisi alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87115/kutahya-dumlupinar-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -972,7 +1280,7 @@
    "published": "2026-11-29T22:30:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-29T23:24:05Z",
-   "summary": "Kütahya Dumlupınar Üniversitesi Öğretim Elemanı Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Kütahya Dumlupınar Üniversitesi öğretim görevlisi alacak; kadro sayısı sayfada yok. Başvurular 30 Kasım-14 Aralık 2026 arasında ilan.dpu.edu.tr adresinden yapılıyor. ALES'ten en az 70, yabancı dilden en az 50 puan ve en az tezli yüksek lisans isteniyor.",
    "provinces": [
     "43"
    ],
@@ -980,7 +1288,7 @@
   },
   {
    "id": "668b078c611d",
-   "title": "Bartın Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "Bartın Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87114/bartin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -989,7 +1297,7 @@
    "published": "2026-11-29T22:20:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-29T22:25:16Z",
-   "summary": "Bartın Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Bartın Üniversitesi öğretim üyesi ve öğretim elemanı alacak; kadro sayısı sayfada yok. Son başvuru 14 Aralık 2026; başvurular ubys.bartin.edu.tr adresinden yapılıyor. 657 sayılı Kanun'un 48. maddesindeki şartlar ve üniversitenin atanma ölçütleri aranıyor.",
    "provinces": [
     "74"
    ],
@@ -997,24 +1305,25 @@
   },
   {
    "id": "569f532e695b",
-   "title": "Bandırma Onyedi Eylül Üniversitesi 7 Sözleşmeli Personel Alacak",
+   "title": "Bandırma Onyedi Eylül Üniversitesi 7 sözleşmeli destek personeli alacak",
    "url": "https://ilan.memurlar.net/ilan/87112/bandirma-onyedi-eylul-universitesi-7-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Kamu İlan Takvimi"
    ],
    "published": "2026-11-29T22:00:00Z",
    "deadline": "2026-12-15",
    "first_seen": "2026-11-29T22:25:17Z",
-   "summary": "Bandırma Onyedi Eylül Üniversitesi 7 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 15.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Bandırma Onyedi Eylül Üniversitesi 7 sözleşmeli (4/B) destek personeli alacak. Başvurular 30 Kasım 09.00-15 Aralık 2026 13.00 arasında e-Devlet veya Kariyer Kapısı'ndan yapılıyor. 2026 KPSS (B) puanı ve 657 sayılı Kanun'un 48. maddesindeki şartlar aranıyor.",
    "provinces": [
     "10"
    ],
-   "category": "Eğitim"
+   "category": "Memur / KPSS"
   },
   {
    "id": "09b7ab1c995b",
-   "title": "Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak",
+   "title": "Türk-Alman Üniversitesi 5 sözleşmeli bilişim personeli alacak",
    "url": "https://ilan.memurlar.net/ilan/87111/turk-alman-universitesi-5-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
@@ -1023,15 +1332,15 @@
    "published": "2026-11-29T21:50:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-29T22:25:18Z",
-   "summary": "Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Türk-Alman Üniversitesi 5 sözleşmeli bilişim personeli (ağ ve güvenlik, yazılım geliştirme, sistem uzmanı) alacak. Başvurular 30 Kasım-14 Aralık 2026 arasında yalnızca Kariyer Kapısı'ndan yapılıyor. İlgili bölüm mezuniyeti ve pozisyona göre 3-5 yıl deneyim isteniyor.",
    "provinces": [
     "34"
    ],
-   "category": "Eğitim"
+   "category": "Memur / KPSS"
   },
   {
    "id": "bb4bc6fc0681",
-   "title": "İstiklal Bilim ve Teknoloji Üniversitesi Öğretim Üyesi Alım İlanı",
+   "title": "İstiklal Bilim ve Teknoloji Üniversitesi öğretim üyesi alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87109/istiklal-bilim-ve-teknoloji-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -1040,13 +1349,15 @@
    "published": "2026-11-29T21:30:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-29T22:25:19Z",
-   "summary": "İstiklal Bilim ve Teknoloji Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [],
+   "summary": "İstiklal Bilim ve Teknoloji Üniversitesi profesör, doçent ve doktor öğretim üyesi alacak; kadro sayısı sayfada yok. Son başvuru 14 Aralık 2026; başvurular yalnızca personelilan.istiklal.edu.tr adresinden yapılıyor. Profesör için en az 65, doçent ve doktor öğretim üyesi için en az 55 yabancı dil puanı isteniyor.",
+   "provinces": [
+    "46"
+   ],
    "category": "Eğitim"
   },
   {
    "id": "d0e5e19320c2",
-   "title": "Bursa Büyükşehir Belediyesi 90 Memur Alacak",
+   "title": "Bursa Büyükşehir Belediyesi 90 zabıta memuru alacak",
    "url": "https://ilan.memurlar.net/ilan/87124/bursa-buyuksehir-belediyesi-90-memur-alacak.html",
    "source": "Memurlar.net",
    "sources": [
@@ -1055,7 +1366,7 @@
    "published": "2026-11-29T21:30:00Z",
    "deadline": "2027-01-08",
    "first_seen": "2026-11-30T22:57:40Z",
-   "summary": "Bursa Büyükşehir Belediyesi 90 Memur Alacak. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 08.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Bursa Büyükşehir Belediyesi zabıta memuru alacak; ilan başlığında toplam sayı 90. Başvurular 4-8 Ocak 2027 arasında mesai saatlerinde Ana Hizmet Binası'ndaki evrak teslim birimine şahsen yapılıyor. 2026 KPSS, B sınıfı ehliyet, boy-kilo şartı ve 30 yaşını doldurmamış olmak isteniyor.",
    "provinces": [
     "16"
    ],
@@ -1063,7 +1374,7 @@
   },
   {
    "id": "e8a7da53ec1d",
-   "title": "Konya Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
+   "title": "Konya Teknik Üniversitesi öğretim üyesi alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87108/konya-teknik-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -1072,7 +1383,7 @@
    "published": "2026-11-29T21:20:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-29T21:26:33Z",
-   "summary": "Konya Teknik Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Konya Teknik Üniversitesi öğretim üyesi alacak; kadro sayısı sayfa metninde yok. Son başvuru 14 Aralık 2026; başvuru Personel Daire Başkanlığına şahsen yapılıyor. Adaylarda 2547 sayılı Kanundaki şartlar aranıyor.",
    "provinces": [
     "42"
    ],
@@ -1080,7 +1391,7 @@
   },
   {
    "id": "e3078616ba3a",
-   "title": "Ankara Müzik ve Güzel Sanatlar Üniversitesi Öğretim Üyesi Alım İlanı",
+   "title": "Ankara Müzik ve Güzel Sanatlar Üniversitesi öğretim üyesi alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87107/ankara-muzik-ve-guzel-sanatlar-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -1089,24 +1400,42 @@
    "published": "2026-11-29T21:13:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-29T21:26:34Z",
-   "summary": "Ankara Müzik ve Güzel Sanatlar Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 30.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Ankara Müzik ve Güzel Sanatlar Üniversitesi öğretim üyesi alacak; kadro sayısı sayfa metninde yok. Başvurular 14 Aralık 2026 saat 17.00'ye kadar personelilan.mgu.edu.tr adresinden yapılıyor. Doktor öğretim üyeliği için en az 55, doçent ve profesörlük için en az 60 yabancı dil puanı isteniyor.",
    "provinces": [
     "06"
    ],
    "category": "Eğitim"
   },
   {
+   "id": "ad0180b49142",
+   "title": "Kırklareli Pınarhisar Belediyesi personel şirketi 3 sağlık personeli alacak",
+   "url": "https://www.sonmuhur.com/kpss-sartsiz-belediye-isci-alimi-2026-hangi-belediyeler-isci-ve-personel-aliyor",
+   "source": "sonmuhur.com",
+   "sources": [
+    "sonmuhur.com"
+   ],
+   "published": "2026-11-28T11:02:00Z",
+   "deadline": "2026-12-14",
+   "first_seen": "2026-12-03T09:04:48Z",
+   "summary": "Pınarhisar Belediyesi personel şirketi 1 fizyoterapist ve 2 hasta bakım teknikeri alacak. Son başvuru 14 Aralık 2026 saat 17.30. Haberde başvuru yeri ve şartlar belirtilmiyor.",
+   "provinces": [
+    "39"
+   ],
+   "category": "Sağlık"
+  },
+  {
    "id": "f172ad70f9f4",
-   "title": "Gelir İdaresi Başkanlığı 138 Sözleşmeli Personel Alacak",
+   "title": "Gelir İdaresi Başkanlığı 138 sözleşmeli personel alacak",
    "url": "https://ilan.memurlar.net/ilan/87106/gelir-idaresi-baskanligi-138-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Kamu İlan Takvimi"
    ],
    "published": "2026-11-27T22:31:00Z",
    "deadline": "2026-12-09",
    "first_seen": "2026-11-27T23:28:08Z",
-   "summary": "Gelir İdaresi Başkanlığı 138 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 28.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 09.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Gelir İdaresi Başkanlığı 138 sözleşmeli personel alacak: tekniker, koruma ve güvenlik görevlisi, avukat, şoför ve hizmetli. Başvurular 2-9 Aralık 2026 saat 17.00 arasında e-Devlet veya Kariyer Kapısı'ndan yapılıyor. 35 yaşını doldurmamış olmak ve KPSS'den en az 70 puan isteniyor.",
    "provinces": [],
    "category": "Memur / KPSS"
   },
@@ -1116,37 +1445,53 @@
    "url": "https://ilan.memurlar.net/ilan/87103/saglik-bakanligi-35-mufettis-yardimcisi-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Kamu İlan Takvimi"
    ],
    "published": "2026-11-27T21:03:00Z",
-   "deadline": "2026-12-12",
+   "deadline": "2026-12-31",
    "first_seen": "2026-11-27T21:31:35Z",
-   "summary": "Sağlık Bakanlığı 35 müfettiş yardımcısı alacak. İlan Memurlar.net'te 28.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 12.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [
-    "06"
+   "summary": "Sağlık Bakanlığı Teftiş Kurulu 35 müfettiş yardımcısı alacak. Başvurular 21-31 Aralık 2026 saat 23.59 arasında e-Devlet veya Kariyer Kapısı'ndan yapılıyor; sayfa başlığında 12 Aralık yazdığı için tarih teyit edilmeli. İlgili fakülte mezuniyeti, 1 Ocak 1992 ve sonrası doğum ve KPSS'den en az 80 puan isteniyor.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "869c8ebc4b3e",
+   "title": "Denizli Büyükşehir Belediyesi şirketleri 60 işçi alacak (50 otobüs şoförü dahil)",
+   "url": "https://www.kamu1.net/denizli-buyuksehir-in-sirketlerine-60-isci-alimi-yapilacak",
+   "source": "kamu1.net",
+   "sources": [
+    "kamu1.net"
    ],
-   "category": "Sağlık"
+   "published": "2026-11-27T08:34:00Z",
+   "deadline": "2026-12-31",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Ulaşım A.Ş. için 50 şehir içi otobüs şoförü (son başvuru 19 Aralık) ile 4 oto elektrikçi ve oto tamir teknisyeni (son başvuru 31 Aralık) aranıyor; bu başvurular şahsen yapılıyor. PERAŞ için ayrıca iki ilanda toplam 6 personel (son başvuru 27 ve 30 Kasım, e-posta ile) yer alıyor. Şoför ve tamir kadrolarında 3 yıl deneyim isteniyor.",
+   "provinces": [
+    "20"
+   ],
+   "category": "İşçi"
   },
   {
    "id": "72323f806e22",
-   "title": "Selçuk Üniversitesi 2 Sözleşmeli Personel Alacak",
+   "title": "Selçuk Üniversitesi 2 sözleşmeli bilişim personeli alacak",
    "url": "https://ilan.memurlar.net/ilan/87101/selcuk-universitesi-2-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net"
    ],
    "published": "2026-11-26T22:20:00Z",
-   "deadline": "2026-12-11",
+   "deadline": "2026-12-14",
    "first_seen": "2026-11-26T22:31:31Z",
-   "summary": "Selçuk Üniversitesi 2 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 27.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 11.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Selçuk Üniversitesi 2 sözleşmeli bilişim personeli alacak: biri yazılım geliştirme (frontend, backend, mobil; C#/.NET, React, Vue.js, Angular), biri yapay zekâ alanında (Python, PyTorch, TensorFlow, bilgisayarlı görü); ikisinde de en az 5 yıl deneyim isteniyor. Başvurular 27 Kasım-14 Aralık 2026 saat 23:59 arasında yalnızca e-Devlet üzerinden Kariyer Kapısı'ndan yapılıyor; sayfa başlığında son başvuru 11 Aralık 2026 yazdığı için tarih Kariyer Kapısı'ndan teyit edilmeli. Değerlendirme KPSS P3 puanının %70'i ve YDS puanının %30'u ile yapılıyor; sözlü/uygulamalı sınav 28 Aralık 2026'da.",
    "provinces": [
-    "35"
+    "42"
    ],
-   "category": "Eğitim"
+   "category": "Memur / KPSS"
   },
   {
    "id": "17c0fbf19a8a",
-   "title": "Uşak Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "Uşak Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87100/usak-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -1155,7 +1500,7 @@
    "published": "2026-11-26T22:10:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-26T22:31:32Z",
-   "summary": "Uşak Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 27.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Uşak Üniversitesi Rektörlüğü profesör, doçent, doktor öğretim üyesi ve öğretim görevlisi kadrolarına alım yapacak; kadro sayıları sayfada belirtilmemiş. Son başvuru 14 Aralık 2026 mesai bitimi; profesör ve doçent adayları Rektörlük Personel Daire Başkanlığına, doktor öğretim üyesi adayları ilgili dekanlık/müdürlüğe şahsen başvuruyor. Öğretim elemanı kadroları için ALES en az 70, yabancı dil en az 50 puan ve en az tezli yüksek lisans isteniyor.",
    "provinces": [
     "64"
    ],
@@ -1163,7 +1508,7 @@
   },
   {
    "id": "eafabee377b3",
-   "title": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Öğretim Elemanı Alım İlanı",
+   "title": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi öğretim görevlisi ve araştırma görevlisi alacak",
    "url": "https://ilan.memurlar.net/ilan/87099/gaziantep-islam-bilim-ve-teknoloji-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -1172,7 +1517,7 @@
    "published": "2026-11-26T21:58:00Z",
    "deadline": "2026-12-11",
    "first_seen": "2026-11-26T22:31:34Z",
-   "summary": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Öğretim Elemanı Alım İlanı. İlan Memurlar.net'te 27.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 11.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "summary": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi öğretim görevlisi ve araştırma görevlisi alacak; kadro sayıları sayfada belirtilmemiş. Başvurular 11 Aralık 2026'ya kadar üniversitenin çevrim içi başvuru sistemi üzerinden yapılıyor, şahsen ya da posta ile başvuru kabul edilmiyor. ALES en az 70 ve yabancı dil en az 50 puan, en az tezli yüksek lisans isteniyor; araştırma görevlisi adaylarında 35 yaş sınırı var.",
    "provinces": [
     "27"
    ],
@@ -1180,7 +1525,7 @@
   },
   {
    "id": "ced0d788d15d",
-   "title": "Avrupa Birliği Başkanlığı 5 sözleşmeli personel alacak",
+   "title": "Avrupa Birliği Başkanlığı 5 sözleşmeli şoför alacak",
    "url": "https://ilan.memurlar.net/ilan/87098/avrupa-birligi-baskanligi-5-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
@@ -1189,11 +1534,44 @@
    "published": "2026-11-26T21:48:00Z",
    "deadline": "2026-12-14",
    "first_seen": "2026-11-26T22:31:34Z",
-   "summary": "Avrupa Birliği Başkanlığı 5 sözleşmeli personel alacak. İlan Memurlar.net'te 27.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [
-    "06"
-   ],
+   "summary": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı 5 sözleşmeli destek personeli (şoför) alacak; özel şartlar ilanın Ek-1 tablosunda yer alıyor. Başvurular 27 Kasım-14 Aralık 2026 arasında yalnızca e-Devlet ya da Kariyer Kapısı üzerinden yapılıyor. Yerleştirme sınavsız, KPSS puan sırasına göre yapılıyor; 657 sayılı Kanun'un 48. maddesindeki genel şartlar ve güvenlik soruşturması aranıyor.",
+   "provinces": [],
    "category": "Memur / KPSS"
+  },
+  {
+   "id": "c90043c91eca",
+   "title": "Gülşehri Belediyesi şirketi (Sorgun, Yozgat) 1 şoför alacak",
+   "url": "https://www.ilerigazetesi.com.tr/yozgatta-belediyeye-personel-alinacak",
+   "source": "ilerigazetesi.com.tr",
+   "sources": [
+    "ilerigazetesi.com.tr"
+   ],
+   "published": "2026-11-26T15:05:00Z",
+   "deadline": "2026-11-27",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Sorgun'a bağlı Gülşehri Belediyesi'nin İŞKUR üzerinden yayımlanan ilanıyla geçici süreli 1 şoför alınacak. Başvuru 27 Kasım 2026'da özgeçmişin e-postayla gönderilmesiyle yapılır; değerlendirme aynı gün belediyede. T.C. vatandaşlığı, 18 yaşını doldurmuş olmak ve adli sicil kaydı bulunmamak şartları aranıyor.",
+   "provinces": [
+    "66"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "8d99abfc1f40",
+   "title": "Tekirdağ Büyükşehir Belediyesi Personel A.Ş. 25 personel alacak",
+   "url": "https://www.kamuilantakvimi.com/ilanlar/tekirdag-buyuksehir-belediyesi-25-personel-alimi",
+   "source": "Kamu İlan Takvimi",
+   "sources": [
+    "Kamu İlan Takvimi",
+    "Tekirdağ Yeni Haber"
+   ],
+   "published": "2026-11-26T14:28:00Z",
+   "deadline": "2026-11-27",
+   "first_seen": "2026-11-26T22:03:58Z",
+   "summary": "Tekirdağ Büyükşehir Belediyesi Personel A.Ş. belirsiz süreli 25 personel alacak: 9 yolcu taşıma şoförü, 5 çocuk gelişimi ve eğitimi elemanı, 4 sosyal hizmet uzmanı, 3 beden işçisi, 2 kadın terziliği usta öğreticisi, 1 sosyolog ve 1 diyetisyen. Başvurular 25-27 Kasım 2026 arasında; Kamu İlan Takvimi başvurunun şirket merkezinde şahsen alınacağını yazıyor, kesin başvuru yolu için İŞKUR'daki resmî ilan belgesine bakılmalı. KPSS şartı yok; şoförlerde B sınıfı ehliyet, SRC2, SRC4 ve psikoteknik belgesi, uzman kadrolarında ilgili lisans mezuniyeti isteniyor. Yayın tarihi, aynı ilanı 22 kadro (beden işçileri hariç) olarak veren Tekirdağ Yeni Haber haberinden alındı.",
+   "provinces": [
+    "59"
+   ],
+   "category": "Belediye"
   },
   {
    "id": "70e4e864fcac",
@@ -1554,6 +1932,23 @@
    "category": "Eğitim"
   },
   {
+   "id": "18442cb8aaa3",
+   "title": "Çaldıran Belediyesi Personel A.Ş. (Van) 3 kepçe operatörü alacak",
+   "url": "https://www.vanhabergazetesi.com/van-caldiran-belediyesi-personel-alacak-basvuru-sartlari-belli-oldu",
+   "source": "vanhabergazetesi.com",
+   "sources": [
+    "vanhabergazetesi.com"
+   ],
+   "published": "2026-11-24T13:58:00Z",
+   "deadline": "2026-11-26",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Çaldıran Belediyesi Personel A.Ş. geçici statüde 3 kepçe operatörü alacak. Başvurular Çaldıran Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne şahsen yapılır. G sınıfı sürücü belgesi, en az 1 aylık deneyim ve Çaldıran'da ikamet şartı aranıyor.",
+   "provinces": [
+    "65"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "1b6708c74d73",
    "title": "Tekirdağ Büyükşehir Belediyesi 2 İşçi Alacak",
    "url": "https://ilan.memurlar.net/ilan/87077/tekirdag-buyuksehir-belediyesi-2-isci-alacak.html",
@@ -1725,9 +2120,43 @@
    "category": "Eğitim"
   },
   {
+   "id": "ae0576c0fafd",
+   "title": "Van Tuşba Belediyesi şirketi 40 daimi işçi alacak",
+   "url": "https://www.sehrivangazetesi.com/van-tusba-belediyesi-40-daimi-personel-alimi-yapacak-iste-sartlar-ve-son-basvuru-tarihi",
+   "source": "sehrivangazetesi.com",
+   "sources": [
+    "sehrivangazetesi.com"
+   ],
+   "published": "2026-11-23T11:10:00Z",
+   "deadline": "2026-11-24",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Tuşba Belediyesi Kent Hizmetleri A.Ş. 30 temizlik personeli, 5 park ve bahçe personeli ve 5 teknik/sözel meslek personeli alacak. Başvurular 23-24 Kasım 2026 (saat 16.00'ya kadar) tarihlerinde Tuşba Belediyesi hizmet binasına şahsen yapılır. 20-55 yaş aralığı ve Tuşba, İpekyolu veya Edremit'te ikamet şartı aranıyor.",
+   "provinces": [
+    "65"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "48f17cafa104",
+   "title": "Çanakkale Kentsel Hizmetler A.Ş. 1 oto elektrik/elektromekanik ustası alacak",
+   "url": "https://www.canakkaleolay.com/haber/canakkale-belediyesi-personel-alimi-yapacak-128253",
+   "source": "canakkaleolay.com",
+   "sources": [
+    "canakkaleolay.com"
+   ],
+   "published": "2026-11-23T08:57:00Z",
+   "deadline": "2026-11-27",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Çanakkale Belediyesi şirketi, Destek Hizmetleri Müdürlüğünde çalışacak 1 daimi usta alacağını duyurdu. Başvurular 23-27 Kasım 2026 tarihlerinde İsmet Paşa Mah. Demircioğlu Cad. No:110/A adresine şahsen yapılacaktı. En az B sınıfı ehliyet, ustalık belgesi ve Çanakkale'de ikamet şartı aranıyor.",
+   "provinces": [
+    "17"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "f0b4f026d3b2",
-   "title": "Milli Savunma Bakanlığı Engelli ve TMSY Statüsünde Sürekli İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/87066/milli-savunma-bakanligi-engelli-ve-tmsy-statusunde-surekli-isci-alacak.html",
+   "title": "Milli Savunma Bakanlığı engelli ve TMSY statüsünde sürekli işçi alacak",
+   "url": "https://ilan.memurlar.net/ilan/87066/",
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net"
@@ -1735,10 +2164,8 @@
    "published": "2026-11-22T23:05:00Z",
    "deadline": "2026-12-16",
    "first_seen": "2026-11-22T23:21:15Z",
-   "summary": "Milli Savunma Bakanlığı Engelli ve TMSY Statüsünde Sürekli İşçi Alacak. İlan Memurlar.net'te 23.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 16.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [
-    "06"
-   ],
+   "summary": "Milli Savunma Bakanlığı, engelli ve terörle mücadelede malul sayılmayan yaralı (TMSY) statüsünde sürekli işçi alacak; kadro listesi İŞKUR'da yayımlanan ilanlarda yer alıyor. Adayların 18 yaşını tamamlamış, 36 yaşını doldurmamış olması, askerlikle ilişiğinin bulunmaması ve emeklilik aylığı almaması gerekiyor. Engelli adaylardan en az %40 engel oranlı sağlık kurulu raporu, TMSY adaylarından ilgili belgeler isteniyor; son başvuru 16 Aralık 2026.",
+   "provinces": [],
    "category": "İşçi"
   },
   {
@@ -1811,16 +2238,16 @@
   },
   {
    "id": "07e54f3d02e8",
-   "title": "Düzce Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "Düzce Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87060/duzce-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net"
    ],
    "published": "2026-11-22T22:10:00Z",
-   "deadline": null,
-   "first_seen": "2026-11-26T19:40:04Z",
-   "summary": "Düzce Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 23.11.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "deadline": "2026-12-07",
+   "first_seen": "2026-11-26T07:06:03Z",
+   "summary": "Düzce Üniversitesi öğretim üyesi ve öğretim elemanı alacak; kadro sayıları ve bölümler ilan görsellerinde, sayfa metninde yazmıyor. Başvurular 23 Kasım - 7 Aralık 2026 arasında yalnızca abas.duzce.edu.tr üzerinden yapılacak, tek kadroya başvurulabiliyor. Ön değerlendirme 10 Aralık, giriş sınavı 14 Aralık 2026.",
    "provinces": [
     "81"
    ],
@@ -1862,19 +2289,17 @@
   },
   {
    "id": "3389b3ffaa3e",
-   "title": "Jandarma 9 bin uzman erbaş alacak: Başvurular 7 Aralık'ta bitiyor",
-   "url": "https://ilan.memurlar.net/ilan/87055/jandarma-9-bin-uzman-erbas-alacak-basvurular-7-aralik-ta-bitiyor.html",
+   "title": "Jandarma Genel Komutanlığı 9 bin uzman erbaş alacak",
+   "url": "https://ilan.memurlar.net/ilan/87055/",
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net"
    ],
    "published": "2026-11-22T21:20:00Z",
-   "deadline": null,
+   "deadline": "2026-12-07",
    "first_seen": "2026-11-23T02:48:23Z",
-   "summary": "Jandarma 9 bin uzman erbaş alacak: Başvurular 7 Aralık'ta bitiyor. İlan Memurlar.net'te 23.11.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [
-    "06"
-   ],
+   "summary": "Jandarma Genel Komutanlığı 9.000 uzman erbaş alacak: 8.174 jandarma, 500 lojistik, 200 sıhhiyeci, 100 muhabere ile havacılık, bando, kurbağa adam, at bakıcısı ve bot serdümeni branşları. Başvurular 7 Aralık 2026 saat 23.59'a kadar e-Devlet girişiyle personeltemin.jandarma.gov.tr üzerinden yapılıyor; yalnızca 1999-2007 doğumlu erkek adaylar başvurabiliyor. Çoğu branşta 2025 veya 2026 KPSS'den en az 60 (lojistikte 50) puan, 167-210 cm boy ve sağlık kurulu raporu aranıyor.",
+   "provinces": [],
    "category": "Güvenlik"
   },
   {
@@ -2051,7 +2476,8 @@
    "url": "https://ilan.memurlar.net/ilan/87046/dsyarbakir-kocakoy-gecici-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "amedtv.com"
    ],
    "published": "2026-11-20T21:32:00Z",
    "deadline": "2026-11-24",
@@ -2199,6 +2625,22 @@
    "category": "Eğitim"
   },
   {
+   "id": "5f049bb87adf",
+   "title": "TİGEM 82 personel alacak (KPSS 2026/2 tercihleri)",
+   "url": "https://www.kamuilantakvimi.com/ilanlar/tigem-82-personel-alimi",
+   "source": "Kamu İlan Takvimi",
+   "sources": [
+    "Kamu İlan Takvimi",
+    "İşin Olsa"
+   ],
+   "published": "2026-11-20T16:19:00Z",
+   "deadline": "2026-12-24",
+   "first_seen": "2026-12-03T07:06:37Z",
+   "summary": "Tarım İşletmeleri Genel Müdürlüğü için mühendis, veteriner hekim, tekniker, teknisyen ve idari personel olmak üzere 82 kadro açıklandı. Tercih dönemi 17-24 Aralık 2026 olarak veriliyor; tercihlerin ÖSYM sisteminden yapılması bekleniyor. Kesin şartlar için ÖSYM tercih kılavuzuna bakılmalı.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
+  {
    "id": "584431146bad",
    "title": "Atatürk Üniversitesi öğretim üyesi alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87037/ataturk-universitesi-ogretim-uyesi-alim-ilani.html",
@@ -2300,7 +2742,7 @@
   },
   {
    "id": "1d91578404db",
-   "title": "Bartın Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "title": "Bartın Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/87038/bartin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
@@ -2308,8 +2750,8 @@
    ],
    "published": "2026-11-19T21:30:00Z",
    "deadline": "2026-12-04",
-   "first_seen": "2026-11-26T19:40:05Z",
-   "summary": "Bartın Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 20.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 04.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "first_seen": "2026-11-20T06:03:55Z",
+   "summary": "Bartın Üniversitesi Rektörlüğü öğretim üyesi ve öğretim görevlisi alacak; kadro sayısı ilan metninde belirtilmemiş. Başvurular Resmî Gazete'deki yayından itibaren 15 gün içinde, son tarih 4 Aralık 2026, yalnızca çevrimiçi UBYS üzerinden yapılacak; şahsen ve posta başvurusu kabul edilmeyecek. 657 sayılı Kanun'un 48. maddesindeki şartlar aranıyor; öğretim görevlisi için ALES belgesi ve SGK hizmet dökümü isteniyor.",
    "provinces": [
     "74"
    ],
@@ -2384,6 +2826,23 @@
    "category": "İşçi"
   },
   {
+   "id": "744d1ae5c0a0",
+   "title": "Şefaatli Belediyesi şirketi (Yozgat) 3 geçici işçi alacak",
+   "url": "https://www.ilerigazetesi.com.tr/yozgatta-belediye-3-isci-alacak-basvurular-19-kasimda",
+   "source": "ilerigazetesi.com.tr",
+   "sources": [
+    "ilerigazetesi.com.tr"
+   ],
+   "published": "2026-11-19T09:42:00Z",
+   "deadline": "2026-11-19",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Şefaatli Belediyesi Temizlik İnşaat San. Tic. Ltd. Şti. 2 beden işçisi (temizlik) ve 1 şoför alacak. Başvuru 19 Kasım 2026'da Yeni Mahalle Atatürk Bulvarı No:13/A adresine, mülakat 20 Kasım'da. İstihdam süresi 5 ay 29 gün; Şefaatli merkez veya köylerinde ikamet şartı var.",
+   "provinces": [
+    "66"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "8c2af536af80",
    "title": "Samsun Anakent İmar 2 Greyder Operatörü (işçi) alımı",
    "url": "https://kariyermerkezi.samsun.bel.tr/ilandetay/2052/greyder-operatoru-ilani-kamu",
@@ -2402,8 +2861,8 @@
   },
   {
    "id": "1073ae1c698d",
-   "title": "SGK, 50 Müfettiş Yardımcısı Alacak",
-   "url": "https://ilan.memurlar.net/ilan/87026/sgk-50-mufettis-yardimcisi-alacak.html",
+   "title": "SGK 50 müfettiş yardımcısı alacak",
+   "url": "https://ilan.memurlar.net/ilan/87026/",
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net"
@@ -2411,11 +2870,9 @@
    "published": "2026-11-18T21:35:00Z",
    "deadline": "2026-12-18",
    "first_seen": "2026-11-18T21:42:16Z",
-   "summary": "SGK, 50 Müfettiş Yardımcısı Alacak. İlan Memurlar.net'te 19.11.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 18.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
-   "provinces": [
-    "06"
-   ],
-   "category": "Belediye"
+   "summary": "Sosyal Güvenlik Kurumu 50 müfettiş yardımcısı alacak. Başvurular 7 Aralık 2026'da başlıyor, 18 Aralık 2026'da bitiyor; yalnızca e-Devlet üzerinden Kariyer Kapısı ile yapılır. Hukuk, siyasal bilgiler, iktisat, işletme ve ilgili bölümlerden mezun olmak, 1 Ocak 2027 itibarıyla 35 yaşını doldurmamak ve KPSSP43 veya KPSSP48'den en az 80 puan almak gerekir. Yazılı sınav 16-17 Ocak 2027'de Ankara'da.",
+   "provinces": [],
+   "category": "Memur / KPSS"
   },
   {
    "id": "3b148a554dd0",
@@ -2795,7 +3252,8 @@
    "url": "https://ilan.memurlar.net/ilan/87009/",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "amedtv.com"
    ],
    "published": "2026-11-17T21:13:00Z",
    "deadline": "2026-11-19",
@@ -3133,7 +3591,9 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/diyarbakir-buyuksehir-belediyesi-6-daimi-isci-alimi",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "diyarbakir.net",
+    "amedtv.com"
    ],
    "published": "2026-11-15T21:00:00Z",
    "deadline": "2026-11-18",
@@ -3252,7 +3712,8 @@
    "url": "https://ilan.memurlar.net/ilan/86991/mugla-milas-belediyesi-16-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-13T22:24:00Z",
    "deadline": "2026-11-18",
@@ -3269,7 +3730,8 @@
    "url": "https://ilan.memurlar.net/ilan/86990/edirne-kuplu-belediyesi-gecici-6-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-13T22:21:00Z",
    "deadline": "2026-11-17",
@@ -3286,7 +3748,8 @@
    "url": "https://ilan.memurlar.net/ilan/86989/kirklareli-kiyikoy-belediyesi-gecici-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-13T22:18:00Z",
    "deadline": "2026-11-16",
@@ -3508,7 +3971,8 @@
    "url": "https://ilan.memurlar.net/ilan/86977/afyonkarahisar-disli-belediyesi-5-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "memurlar.net"
    ],
    "published": "2026-11-13T21:41:00Z",
    "deadline": "2026-11-15",
@@ -3555,6 +4019,40 @@
     "73"
    ],
    "category": "Memur / KPSS"
+  },
+  {
+   "id": "a370fe5add69",
+   "title": "Konya Ereğli Belediyesi şirketi Bolkar A.Ş. 30 daimi beden işçisi alacak",
+   "url": "https://www.anadoludabugun.com.tr/konya-haberleri/konyada-belediye-isci-alacak-basvurular-icin-iki-gunluk-sure/423225",
+   "source": "anadoludabugun.com.tr",
+   "sources": [
+    "anadoludabugun.com.tr"
+   ],
+   "published": "2026-11-13T16:16:00Z",
+   "deadline": "2026-11-14",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Ereğli Belediyesi iştiraki Bolkar A.Ş. 30 daimi beden işçisi alacak. Başvurular 13-14 Kasım 2026'da Namık Kemal Mahallesi Anıt Caddesi No:58 adresine şahsen yapılır. T.C. vatandaşlığı, 18 yaşını doldurmak ve en az ilkokul mezuniyeti aranır.",
+   "provinces": [
+    "42"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "7870a26bce73",
+   "title": "Kırklareli Lüleburgaz Belediyesi şirketi 13 personel alacak",
+   "url": "https://marmarahaber.com.tr/luleburgaz-belediyesi-13-personel-alacak",
+   "source": "marmarahaber.com.tr",
+   "sources": [
+    "marmarahaber.com.tr"
+   ],
+   "published": "2026-11-13T07:47:00Z",
+   "deadline": "2026-11-13",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Alınacak 13 kişi 6 temizlik işçisi, 5 silahlı özel güvenlik görevlisi, 1 altyapı kazı elemanı ve 1 beko loder operatöründen oluşuyor. Son başvuru 13 Kasım 2026 saat 17.30'dur; başvuru Lüleburgaz Yıldızları Kadın Akademisi danışma birimine şahsen yapılır.",
+   "provinces": [
+    "39"
+   ],
+   "category": "İşçi"
   },
   {
    "id": "e0d5858e2140",
@@ -3674,6 +4172,23 @@
    "category": "İşçi"
   },
   {
+   "id": "5e10eeb4e585",
+   "title": "Denizli PERAŞ 2 daimi temizlik görevlisi alacak",
+   "url": "https://www.denizli24haber.com/denizli/denizli-buyuksehir-belediyesi-kpsssiz-isci-alacak/78590",
+   "source": "denizli24haber.com",
+   "sources": [
+    "denizli24haber.com"
+   ],
+   "published": "2026-11-12T11:42:00Z",
+   "deadline": "2026-11-13",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Denizli Büyükşehir Belediyesi şirketi PERAŞ 2 daimi temizlik görevlisi alacağını duyurdu. Başvurular 11-13 Kasım 2026 tarihlerinde yalnız e-posta ile kabul edildi. KPSS şartı aranmıyor; Denizli il sınırlarında ikamet isteniyor.",
+   "provinces": [
+    "20"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "8bf53334456c",
    "title": "Samsun Anakent İmar 2 Beko Loder (Kazıcı Yükleyici) Operatörü (işçi) alımı",
    "url": "https://kariyermerkezi.samsun.bel.tr/ilandetay/2040/beko-loder-kazici-yukleyici-operatoru-ilani-kamu",
@@ -3706,6 +4221,23 @@
    "category": "Memur / KPSS"
   },
   {
+   "id": "426854e911e2",
+   "title": "Muğla Büyükşehir Belediyesi şirketi MUTTAŞ 14 daimi şoför alacak",
+   "url": "https://www.muglagazetesi.com.tr/mugla-haberleri/mugla-buyuksehir-belediyesi-14-personel-alacak-basvurular-2-gun-surecek-223301h",
+   "source": "muglagazetesi.com.tr",
+   "sources": [
+    "muglagazetesi.com.tr"
+   ],
+   "published": "2026-11-11T07:25:00Z",
+   "deadline": "2026-11-17",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "MUTTAŞ, Menteşe'de 12 ve Bodrum'da 2 olmak üzere 14 yolcu taşıma şoförü alacak. Başvurular 16-17 Kasım 2026'da Menteşe'de şahsen alınır. E veya D sınıfı ehliyet, SRC 2, psikoteknik belgesi, 40 yaşından küçük olmak ve Muğla'da ikamet şartları aranır.",
+   "provinces": [
+    "48"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "6c9133305058",
    "title": "Şırnak Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://ilan.memurlar.net/ilan/86960/sirnak-universitesi-ogretim-uyesi-alim-ilani.html",
@@ -3723,12 +4255,64 @@
    "category": "Eğitim"
   },
   {
+   "id": "1b84fe945e17",
+   "title": "Manisa Büyükşehir Belediyesi şirketi BESOT 2 öğretmen alacak",
+   "url": "https://www.manisakulishaber.com/manisa-buyuksehir-personel-alacak-basvurular-yarin-bitiyor",
+   "source": "manisakulishaber.com",
+   "sources": [
+    "manisakulishaber.com"
+   ],
+   "published": "2026-11-10T17:30:00Z",
+   "deadline": "2026-11-11",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "BESOT A.Ş. Kula için 1 biyoloji öğretmeni, Soma için 1 rehber öğretmen alacak. Başvuru dönemi 9 Kasım 2026'dan 11 Kasım 2026 saat 17.30'a kadardır. İŞKUR kaydı ve ilgili bölüm mezuniyeti aranır.",
+   "provinces": [
+    "45"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "1a27f73d66d8",
+   "title": "Diyarbakır Büyükşehir ve GABB iştiraki Bil-Yap 2 danışman alacak",
+   "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirda-belediye-istirakinden-personel-alimi-basvurular-online-alinacak/406809",
+   "source": "diyarbakir.net",
+   "sources": [
+    "diyarbakir.net"
+   ],
+   "published": "2026-11-10T12:55:00Z",
+   "deadline": "2026-11-12",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Bil-Yap Ltd. Şti. 2 danışman alacağını duyurdu. Başvurular 10-12 Kasım 2026 tarihlerinde GABB sitesindeki bağlantı üzerinden çevrim içi alındı. En az yüksek lisans, B sınıfı ehliyet ve en az B düzeyinde İngilizce şartı arandı.",
+   "provinces": [
+    "21"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "a77256474a6e",
+   "title": "Diyarbakır Yenişehir Belediyesi şirketi 3 geçici personel alacak (eğitmen ve psikolog)",
+   "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirda-is-arayanlara-firsat-belediye-personel-alimi-icin-ilan-verdi/406807",
+   "source": "diyarbakir.net",
+   "sources": [
+    "diyarbakir.net"
+   ],
+   "published": "2026-11-10T11:27:00Z",
+   "deadline": "2026-11-12",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Yenişehir Belediyesi Personel A.Ş. 1 dikiş eğitmeni, 1 pilates eğitmeni ve 1 psikolog (tümü kadın) için geçici, yarı zamanlı alım duyurdu. Başvurular 10-12 Kasım 2026 tarihlerinde belediye hizmet binasındaki evrak kayıt birimine şahsen yapıldı. 25-45 yaş aralığı, Diyarbakır'da ikamet ve ileri düzeyde Kürtçe (Kurmanci ve/veya Zazaki) bilgisi şartı arandı.",
+   "provinces": [
+    "21"
+   ],
+   "category": "Belediye"
+  },
+  {
    "id": "eda6045778ab",
    "title": "İstanbul Sultangazi Belediyesi 2 İşçi Alacak",
    "url": "https://ilan.memurlar.net/ilan/86957/istanbul-sultangazi-belediyesi-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-09T23:15:00Z",
    "deadline": "2026-11-13",
@@ -3762,7 +4346,8 @@
    "url": "https://ilan.memurlar.net/ilan/86955/antalya-mavi-nar-emlak-10-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-09T23:08:00Z",
    "deadline": "2026-11-11",
@@ -3779,7 +4364,8 @@
    "url": "https://ilan.memurlar.net/ilan/86954/kirbel-kent-hizmetleri-gecici-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-09T23:05:00Z",
    "deadline": "2026-11-13",
@@ -3794,7 +4380,8 @@
    "url": "https://ilan.memurlar.net/ilan/86953/izmir-bornova-belediyesi-10-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-09T23:02:00Z",
    "deadline": "2026-11-13",
@@ -3811,7 +4398,8 @@
    "url": "https://ilan.memurlar.net/ilan/86952/izmir-byndr-turizm-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86952/izmir-byndr-turizm-1-isci-alacak.html"
    ],
    "published": "2026-11-09T22:59:00Z",
    "deadline": "2026-11-12",
@@ -3828,7 +4416,8 @@
    "url": "https://ilan.memurlar.net/ilan/86951/istanbul-cevre-yonetim-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86951/istanbul-cevre-yonetim-2-isci-alacak.html"
    ],
    "published": "2026-11-09T22:57:00Z",
    "deadline": "2026-11-13",
@@ -3845,7 +4434,8 @@
    "url": "https://ilan.memurlar.net/ilan/86950/eskisehir-espark-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86950/eskisehir-espark-3-isci-alacak.html"
    ],
    "published": "2026-11-09T22:54:00Z",
    "deadline": "2026-11-12",
@@ -3862,7 +4452,8 @@
    "url": "https://ilan.memurlar.net/ilan/86949/corum-sunbeton-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86949/corum-sunbeton-1-isci-alacak.html"
    ],
    "published": "2026-11-09T22:51:00Z",
    "deadline": "2026-11-12",
@@ -3896,7 +4487,8 @@
    "url": "https://ilan.memurlar.net/ilan/86947/samsun-asarcik-imar-gecici-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86947/samsun-asarcik-imar-gecici-2-isci-alacak.html"
    ],
    "published": "2026-11-09T22:45:00Z",
    "deadline": "2026-11-12",
@@ -3913,7 +4505,8 @@
    "url": "https://ilan.memurlar.net/ilan/86946/istanbul-arnavutkoy-belediyesi-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86946/istanbul-arnavutkoy-belediyesi-4-isci-alacak.html"
    ],
    "published": "2026-11-09T22:42:00Z",
    "deadline": "2026-11-13",
@@ -3989,6 +4582,23 @@
    "summary": "Sayıştay Başkanlığı 16 sözleşmeli personel alacak: 3 çözümleyici, 9 programcı (lisans), 4 programcı (ön lisans). Başvurular 11-25 Kasım 2026 arasında e-Devlet'teki Kariyer Kapısı üzerinden elektronik ortamda alınır; şahsen veya posta ile başvuru kabul edilmez. 657 sayılı Kanun'un 48. maddesindeki genel şartlar, 2026 KPSS'den lisans için KPSSP1, ön lisans için KPSSP93 puan türünde en az 60 puan ve ilgili alanda diploma aranır. Adaylar KPSS puanına göre sıralanır, kadro sayısının 10 katı aday sözlü sınava çağrılır.",
    "provinces": [],
    "category": "Memur / KPSS"
+  },
+  {
+   "id": "97ef23b33197",
+   "title": "Şefaatli Belediyesi şirketi (Yozgat) 8 geçici işçi alacak",
+   "url": "https://www.yozgatcamlik.com/yasam/yozgatta-belediye-personel-alacak-basvuru-sartlari-ve-mulakat-tarihi-aciklandi-22170229h",
+   "source": "yozgatcamlik.com",
+   "sources": [
+    "yozgatcamlik.com"
+   ],
+   "published": "2026-11-09T12:54:00Z",
+   "deadline": "2026-11-09",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Şefaatli Belediyesi Temizlik İnşaat San. Tic. Ltd. Şti. 7 temizlik işçisi ve 1 büro işçisi alacak. Başvuru Yeni Mahalle Atatürk Bulvarı No:13/A adresine, mülakat 10 Kasım 2026'da. İstihdam süresi 5 ay 29 gün; Şefaatli merkez veya köylerinde ikamet şartı var.",
+   "provinces": [
+    "66"
+   ],
+   "category": "İşçi"
   },
   {
    "id": "763238eb3a97",
@@ -4147,7 +4757,8 @@
    "url": "https://www.kamuilantakvimi.com/haber/ibb-ipa-50-personel-alimi-basvuru-sartlari",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-11-08T17:22:00Z",
    "deadline": "2026-11-11",
@@ -4181,7 +4792,8 @@
    "url": "https://ilan.memurlar.net/ilan/86927/sakarya-karasu-karsas-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-06T22:49:00Z",
    "deadline": "2026-11-11",
@@ -4232,7 +4844,8 @@
    "url": "https://ilan.memurlar.net/ilan/86923/izmir-izenerji-12-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-06T22:39:00Z",
    "deadline": "2026-11-11",
@@ -4283,7 +4896,8 @@
    "url": "https://ilan.memurlar.net/ilan/86920/edirne-enez-belediyesi-10-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-06T22:29:00Z",
    "deadline": "2026-11-09",
@@ -4300,7 +4914,8 @@
    "url": "https://ilan.memurlar.net/ilan/86918/adana-saricam-sydv-gecici-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-06T22:23:00Z",
    "deadline": "2026-11-10",
@@ -4349,7 +4964,8 @@
    "url": "https://www.kamuilantakvimi.com/haber/adalet-bakanligi-15-bin-personel-alimi-sonuclari-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-11-06T11:42:00Z",
    "deadline": null,
@@ -4394,7 +5010,8 @@
    "url": "https://ilan.memurlar.net/ilan/86914/antalya-akseki-belediyesi-1-memur-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "isinolsa.com"
    ],
    "published": "2026-11-05T23:20:00Z",
    "deadline": "2026-11-20",
@@ -4412,7 +5029,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "İşin Olsa"
+    "İşin Olsa",
+    "https://ilan.memurlar.net/ilan/86913/bozkoy-belediyesi-1-irfaiye-eri-alacak.html"
    ],
    "published": "2026-11-05T23:10:00Z",
    "deadline": "2026-12-23",
@@ -4444,7 +5062,8 @@
    "url": "https://ilan.memurlar.net/ilan/86911/sakarya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-05T22:50:00Z",
    "deadline": "2026-11-20",
@@ -4471,6 +5090,23 @@
     "34"
    ],
    "category": "Eğitim"
+  },
+  {
+   "id": "14f7591a6d76",
+   "title": "Marmara Üniversitesi 10 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/86907/marmara-universitesi-10-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-05T22:10:00Z",
+   "deadline": "2026-11-20",
+   "first_seen": "2026-11-10T17:58:50Z",
+   "summary": "Marmara Üniversitesi 4/B sözleşmeli 10 personel alacak. Başvurular 6-20 Kasım 2026 (son gün saat 13.00) arasında Kariyer Kapısı'ndan yapılıp belgeler Göztepe Yerleşkesi Personel Daire Başkanlığı'na elden teslim ediliyor. 2026 KPSS B grubu (lisans P3, önlisans P93) puanı aranıyor; sözlü sınav 17 Aralık 2026.",
+   "provinces": [
+    "34"
+   ],
+   "category": "Memur / KPSS"
   },
   {
    "id": "8e368a33e035",
@@ -4632,7 +5268,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "İşin Olsa"
+    "İşin Olsa",
+    "Memurlar.Net"
    ],
    "published": "2026-11-04T21:50:00Z",
    "deadline": "2026-12-23",
@@ -4642,6 +5279,23 @@
     "48"
    ],
    "category": "Belediye"
+  },
+  {
+   "id": "ff0104c03438",
+   "title": "Necmettin Erbakan Üniversitesi öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86897/necmettin-erbakan-universitesi-ogretim-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-11-04T21:45:00Z",
+   "deadline": "2026-11-19",
+   "first_seen": "2026-11-10T17:58:50Z",
+   "summary": "Necmettin Erbakan Üniversitesi öğretim görevlisi ve araştırma görevlisi alacak; birimler ve sayı sayfada yok. Önce akds.erbakan.edu.tr'de elektronik başvuru, ardından basılı form ve belgelerle ilgili birime şahsen veya posta ile başvuru; son başvuru 19 Kasım 2026. Araştırma görevlisi için 35 yaş altı ve lisansüstü öğrenci olmak aranıyor.",
+   "provinces": [
+    "42"
+   ],
+   "category": "Eğitim"
   },
   {
    "id": "cdec8165e279",
@@ -4681,7 +5335,8 @@
    "url": "https://www.isinolsa.com/turkseker-42-personel-alacak-70-kpss-ile-12-ilde-istihdam/",
    "source": "İşin Olsa",
    "sources": [
-    "İşin Olsa"
+    "İşin Olsa",
+    "İşinOlsa"
    ],
    "published": "2026-11-04T21:08:00Z",
    "deadline": "2026-11-15",
@@ -4730,7 +5385,8 @@
    "url": "https://ilan.memurlar.net/ilan/86891/sakarya-tarakli-belediyesi-gecici-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-04T00:03:00Z",
    "deadline": "2026-11-07",
@@ -4747,7 +5403,8 @@
    "url": "https://ilan.memurlar.net/ilan/86889/mersin-buyuksehir-belediyesi-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-03T23:59:00Z",
    "deadline": "2026-11-11",
@@ -4764,7 +5421,8 @@
    "url": "https://ilan.memurlar.net/ilan/86888/izmir-buca-imar-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:52:00Z",
    "deadline": "2026-11-08",
@@ -4781,7 +5439,8 @@
    "url": "https://ilan.memurlar.net/ilan/86887/izmir-bakircay-madencilik-16-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:49:00Z",
    "deadline": "2026-11-09",
@@ -4798,7 +5457,8 @@
    "url": "https://ilan.memurlar.net/ilan/86886/istanbul-personel-yonetim-as-49-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:46:00Z",
    "deadline": "2026-11-06",
@@ -4815,7 +5475,8 @@
    "url": "https://ilan.memurlar.net/ilan/86885/aksaray-gulagac-belediyesi-gecici-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-03T23:43:00Z",
    "deadline": "2026-11-09",
@@ -4849,7 +5510,8 @@
    "url": "https://ilan.memurlar.net/ilan/86883/kayseri-falahiye-imar-gecici-1-isci-alacak.html?amp=1",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:37:00Z",
    "deadline": "2026-11-06",
@@ -4866,7 +5528,8 @@
    "url": "https://ilan.memurlar.net/ilan/86882/edirne-enez-belediyesi-10-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:34:00Z",
    "deadline": "2026-11-09",
@@ -4883,7 +5546,8 @@
    "url": "https://ilan.memurlar.net/ilan/86880/adana-ceyhan-sydv-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86919/adana-ceyhan-sydv-1-isci-alacak.html"
    ],
    "published": "2026-11-03T23:31:00Z",
    "deadline": "2026-11-11",
@@ -4917,7 +5581,8 @@
    "url": "https://ilan.memurlar.net/ilan/86880/adana-ceyhan-sydv-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-03T23:31:00Z",
    "deadline": "2026-11-11",
@@ -4968,7 +5633,8 @@
    "url": "https://ilan.memurlar.net/ilan/86878/manisa-besot-6-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:25:00Z",
    "deadline": null,
@@ -4985,7 +5651,8 @@
    "url": "https://ilan.memurlar.net/ilan/86877/canakkale-basiskele-kentsel-donusum-gecici-12-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:22:00Z",
    "deadline": "2026-11-05",
@@ -5002,7 +5669,8 @@
    "url": "https://ilan.memurlar.net/ilan/86876/bartin-ulubel-imar-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "milligazete.com.tr"
    ],
    "published": "2026-11-03T23:19:00Z",
    "deadline": "2026-11-06",
@@ -5019,7 +5687,8 @@
    "url": "https://ilan.memurlar.net/ilan/86875/aydin-yenipazar-belediyesi-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:16:00Z",
    "deadline": "2026-11-05",
@@ -5085,6 +5754,40 @@
    "category": "Memur / KPSS"
   },
   {
+   "id": "8cd5bd0911ad",
+   "title": "Çaycuma Belediyesi (Zonguldak) 1 depo görevlisi alacak",
+   "url": "https://www.pusulagazetesi.com.tr/belediye-isci-alacak-basvurular-yarin-basliyor",
+   "source": "pusulagazetesi.com.tr",
+   "sources": [
+    "pusulagazetesi.com.tr"
+   ],
+   "published": "2026-11-03T13:52:00Z",
+   "deadline": "2026-11-06",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Çaycuma Belediyesi İŞKUR aracılığıyla 1 depo görevlisi alacak. Başvurular 4-6 Kasım 2026 tarihlerinde Çaybel bürosuna yapılır. Erkek, lisans mezunu, 40 yaş altı, B sınıfı ehliyetli ve depo/stok yönetimi deneyimli olma şartları aranıyor.",
+   "provinces": [
+    "67"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "cffccbf11b92",
+   "title": "Kilimli Belediyesi (Zonguldak) 1 daimi temizlik işçisi alacak",
+   "url": "https://www.pusulagazetesi.com.tr/belediyeye-daimi-isci-aliniyor-4",
+   "source": "pusulagazetesi.com.tr",
+   "sources": [
+    "pusulagazetesi.com.tr"
+   ],
+   "published": "2026-11-03T00:00:00Z",
+   "deadline": "2026-11-06",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Kilimli Belediyesi İŞKUR aracılığıyla 1 daimi temizlik işçisi alacak. Başvurular 4-6 Kasım 2026 tarihlerinde Yazı İşleri Müdürlüğüne yapılır. Erkek, 25-36 yaş aralığında ve Kilimli merkezde ikamet ediyor olma şartı aranıyor.",
+   "provinces": [
+    "67"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "ce1b5d01d0a8",
    "title": "Artvin Yusufeli Kaçkar Enerji 1 İşçi Alacak",
    "url": "https://ilan.memurlar.net/ilan/86871/artvin-yusufeli-kackar-enerji-1-isci-alacak.html",
@@ -5141,7 +5844,8 @@
    "url": "https://ilan.memurlar.net/ilan/86868/sile-belediyesi-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-02T23:30:00Z",
    "deadline": "2026-11-06",
@@ -5158,7 +5862,8 @@
    "url": "https://ilan.memurlar.net/ilan/86867/kayseri-felahiye-imar-1-isci-alacak.html?amp=1",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-02T23:27:00Z",
    "deadline": null,
@@ -5209,7 +5914,8 @@
    "url": "https://ilan.memurlar.net/ilan/86864/canakkale-basiskele-kentsel-donusum-gecici-12-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-02T23:18:00Z",
    "deadline": null,
@@ -5259,7 +5965,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/milli-savunma-bakanligi-bando-sinifi-muvazzaf-astsubay-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-11-02T22:28:00Z",
    "deadline": "2026-11-23",
@@ -5352,12 +6059,30 @@
    "category": "Sağlık"
   },
   {
+   "id": "353b587f7565",
+   "title": "Kastamonu Belediyesi şirketi 2 personel alacak (inşaat mühendisi ve imalat işçisi)",
+   "url": "https://www.taskoprupostasi.com/kastamonu-belediyesi-personel-alacak-basvurular-3-kasimda",
+   "source": "taskoprupostasi.com",
+   "sources": [
+    "taskoprupostasi.com"
+   ],
+   "published": "2026-11-02T13:25:00Z",
+   "deadline": "2026-11-03",
+   "first_seen": "2026-12-03T10:07:42Z",
+   "summary": "Kastamonu Belediyesi Personel Ltd. Şti. belirsiz süreli iş sözleşmesiyle 1 inşaat mühendisi ve 1 imalat işçisi alacak. Başvurular yalnız 3 Kasım 2026'da 09.00-17.00 arasında www.kastamonu.bel.tr üzerinden alınır.",
+   "provinces": [
+    "37"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "9a1432d8da6d",
    "title": "İzmir Demokrasi Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://ilan.memurlar.net/ilan/86856/izmir-demokrasi-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T22:20:00Z",
    "deadline": "2026-11-16",
@@ -5374,7 +6099,8 @@
    "url": "https://ilan.memurlar.net/ilan/86855/izmir-katip-celebi-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T22:10:00Z",
    "deadline": "2026-11-16",
@@ -5391,7 +6117,8 @@
    "url": "https://ilan.memurlar.net/ilan/86854/yildiz-teknik-universitesi-2-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T22:02:00Z",
    "deadline": "2026-12-01",
@@ -5408,7 +6135,8 @@
    "url": "https://ilan.memurlar.net/ilan/86853/mimar-sinan-guzel-sanatlar-universitesi-1-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:55:00Z",
    "deadline": "2026-11-16",
@@ -5425,7 +6153,8 @@
    "url": "https://ilan.memurlar.net/ilan/86852/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:46:00Z",
    "deadline": "2026-12-06",
@@ -5440,7 +6169,8 @@
    "url": "https://ilan.memurlar.net/ilan/86851/aydin-adnan-menderes-universitesi-8-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:33:00Z",
    "deadline": "2026-11-06",
@@ -5457,7 +6187,8 @@
    "url": "https://ilan.memurlar.net/ilan/86850/jandarma-ve-sahil-guvenlik-akademisi-baskanligi-30-memur-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:23:00Z",
    "deadline": "2026-11-16",
@@ -5472,7 +6203,8 @@
    "url": "https://ilan.memurlar.net/ilan/86849/yok-5-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:13:00Z",
    "deadline": "2026-11-16",
@@ -5519,12 +6251,62 @@
    "category": "Memur / KPSS"
   },
   {
+   "id": "dc0bdcda1011",
+   "title": "Sağlık Bakanlığı 2026 yılı 3. dönem ilk defa ve yeniden atama kurası ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86846/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-29T22:22:00Z",
+   "deadline": "2026-11-05",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Sağlık Bakanlığı, bağlı kuruluşları ve diğer kamu kurumları için tabip, uzman tabip, diş tabibi, uzman diş tabibi, eczacı ve uzman eczacı kadrolarına açıktan atama kurası düzenliyor. Başvurular EKİP (ekip.saglik.gov.tr) üzerinden yapılıyor ve adaylar en fazla on tercih yapabiliyor. Eczacılar için ayrıca TİTCK'ya yabancı dil ve lisansüstü şartlı ayrı bir yerleştirme var.",
+   "provinces": [],
+   "category": "Sağlık"
+  },
+  {
+   "id": "3f0deaff33b9",
+   "title": "Gazi Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86844/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-29T22:05:00Z",
+   "deadline": "2026-11-13",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Gazi Üniversitesi çeşitli birimlerine profesör, doçent, doktor öğretim üyesi ile araştırma görevlisi ve öğretim görevlisi alacak. Başvurular yalnızca personelilan.gazi.edu.tr üzerinden elektronik olarak alınıyor; şahsen veya posta ile başvuru kabul edilmiyor. Sistem son gün saat 17.00'de kapanıyor.",
+   "provinces": [
+    "06"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "9e7120d49c08",
+   "title": "Batman Üniversitesi öğretim üyesi alacak (Prof., Doç., Dr. Öğr. Üyesi)",
+   "url": "https://ilan.memurlar.net/ilan/86843/batman-universitesi-ogretim-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-29T21:55:00Z",
+   "deadline": "2026-11-13",
+   "first_seen": "2026-11-10T17:58:50Z",
+   "summary": "Batman Üniversitesi Rektörlüğü profesör, doçent ve doktor öğretim üyesi alacak. Son başvuru 13 Kasım 2026 (Resmi Gazete tarihinden itibaren 15 gün). Profesör ve doçent adayları Personel Daire Başkanlığına, doktor öğretim üyesi adayları ilgili birime şahsen veya posta ile başvurur. Isinolsa özetinde başlıkta 18 kadro, metinde toplam 35 kadro yazıyor (tutarsız); birim listesi görsel olarak yayımlanmış.",
+   "provinces": [
+    "72"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "3da03ca5c0d5",
    "title": "Boğaziçi Üniversitesi öğretim görevlisi alım ilanı (Yabancı Diller Yüksekokulu)",
    "url": "https://ilan.memurlar.net/ilan/86842/bogazici-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-29T21:44:00Z",
    "deadline": "2026-11-13",
@@ -5536,12 +6318,30 @@
    "category": "Eğitim"
   },
   {
+   "id": "a2f0089a7d2a",
+   "title": "Kayseri Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86841/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-29T21:36:00Z",
+   "deadline": "2026-11-13",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Kayseri Üniversitesi, 2547 ve 657 sayılı kanunlar kapsamında öğretim üyesi ve öğretim elemanı alacak; kadro tablosu ilanın görselinde yer alıyor. Adaylardan ALES'ten en az 70 puan ve üniversitenin atama ölçütlerini sağlamaları isteniyor. Başvurular Talas'taki 15 Temmuz Yerleşkesi Rektörlük Evrak Kayıt Birimi'ne şahsen veya posta ile yapılıyor; her aday tek kadroya başvurabiliyor.",
+   "provinces": [
+    "38"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "6e00470ff302",
    "title": "Nükleer Düzenleme Kurumu 8 Sözleşmeli Personel Alacak",
    "url": "https://ilan.memurlar.net/ilan/86840/nukleer-duzenleme-kurumu-8-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-29T21:26:00Z",
    "deadline": "2026-11-23",
@@ -5603,7 +6403,8 @@
    "url": "https://ilan.memurlar.net/ilan/86838/sanliurfa-eyyubiye-belediyesi-9-zabita-memuru-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "kadroatlasi.com.tr"
    ],
    "published": "2026-10-28T21:15:00Z",
    "deadline": "2026-12-10",
@@ -5620,7 +6421,9 @@
    "url": "https://ilan.memurlar.net/ilan/86837/gaziosmanpasa-belediyesi-36-zabita-memuru-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net",
+    "isinolsa.com"
    ],
    "published": "2026-10-28T21:04:00Z",
    "deadline": "2026-12-11",
@@ -5671,7 +6474,8 @@
    "url": "https://ilan.memurlar.net/ilan/86834/mersin-buyuksehir-belediyesi-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-27T22:58:00Z",
    "deadline": "2026-10-30",
@@ -5773,7 +6577,8 @@
    "url": "https://ilan.memurlar.net/ilan/86828/adana-imamoglu-belediyesi-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-27T22:00:00Z",
    "deadline": "2026-11-11",
@@ -5842,7 +6647,9 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "Karşıyaka Belediyesi"
+    "Karşıyaka Belediyesi",
+    "Memurlar.Net",
+    "isinolsa.com"
    ],
    "published": "2026-10-26T22:20:00Z",
    "deadline": "2026-12-02",
@@ -5859,7 +6666,9 @@
    "url": "https://ilan.memurlar.net/ilan/86821/karatay-belediyesi-9-memur-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net",
+    "pusulahaber.com.tr"
    ],
    "published": "2026-10-26T22:10:00Z",
    "deadline": "2026-12-18",
@@ -5893,7 +6702,9 @@
    "url": "https://ilan.memurlar.net/ilan/86819/izmir-bergama-belediyesi-4-memur-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net",
+    "isinolsa.com"
    ],
    "published": "2026-10-26T21:47:00Z",
    "deadline": "2026-12-11",
@@ -5996,12 +6807,28 @@
    "category": "Güvenlik"
   },
   {
+   "id": "90b00e003bc8",
+   "title": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86813/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-25T22:00:00Z",
+   "deadline": "2026-11-09",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi çeşitli birimlerine öğretim üyesi alacak; kadro sayısı metinde belirtilmemiş. Başvurular yalnızca ÜBYS (ubys.tibu.edu.tr) üzerinden çevrim içi yapılıyor; diploma, özgeçmiş, adli sicil ve hizmet belgesi gibi belgeler elektronik olarak yükleniyor.",
+   "provinces": [],
+   "category": "Eğitim"
+  },
+  {
    "id": "416c05f080b8",
    "title": "Nevşehir Hacı Bektaş Veli Üniversitesi öğretim üyesi alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/86812/nevsehir-haci-bektas-veli-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-10-25T21:50:00Z",
    "deadline": "2026-11-09",
@@ -6030,6 +6857,23 @@
    "category": "Eğitim"
   },
   {
+   "id": "bba5cfab7274",
+   "title": "Fırat Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86811/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-25T21:30:00Z",
+   "deadline": "2026-11-09",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Fırat Üniversitesi, 2547 sayılı Kanun kapsamında profesör, doçent ve doktor öğretim üyesi kadrolarına alım yapacak. Başvurular Rektörlük Personel Dairesi Başkanlığı'na şahsen veya posta yoluyla yapılıyor. İlanda ALES'ten en az 70 puan gibi şartlar yer alıyor.",
+   "provinces": [
+    "23"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "3625082745e0",
    "title": "Dokuz Eylül Üniversitesi 9 Öğretim Elemanı Alımı",
    "url": "https://www.kamuilantakvimi.com/ilanlar/dokuz-eylul-universitesi-9-ogretim-elemani-alimi-2026",
@@ -6052,7 +6896,8 @@
    "url": "https://ilan.memurlar.net/ilan/86809/dokuz-eylul-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-25T21:20:00Z",
    "deadline": "2026-11-10",
@@ -6103,7 +6948,8 @@
    "url": "https://ilan.memurlar.net/ilan/86805/istanbul-bilisim-akilli-kent-teknolojileri-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-23T21:36:00Z",
    "deadline": "2026-10-30",
@@ -6120,7 +6966,8 @@
    "url": "https://ilan.memurlar.net/ilan/86804/istanbul-personel-yonetim-as-24-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-23T21:33:00Z",
    "deadline": "2026-10-28",
@@ -6188,7 +7035,8 @@
    "url": "https://ilan.memurlar.net/ilan/86798/istanbul-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-22T22:25:00Z",
    "deadline": "2026-11-06",
@@ -6205,7 +7053,8 @@
    "url": "https://ilan.memurlar.net/ilan/86795/cankiri-karatekin-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-22T21:59:00Z",
    "deadline": "2026-11-08",
@@ -6213,6 +7062,23 @@
    "summary": "Çankırı Karatekin Üniversitesi Rektörlüğü öğretim üyesi kadroları için ilan yayımladı; kadro sayısı metinde belirtilmemiş (görsellerde). İlan metninde başvuru 23/10/2026 - 08/11/2026 arasında yalnızca online olarak https://ilan.karatekin.edu.tr üzerinden yapılır (sayfa başlığındaki tarih bu tarihle çelişiyor). Adayların üniversitenin Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi'ndeki asgari koşulları ve 657 sayılı Kanun'un 48/A maddesindeki şartları taşıması gerekir; en fazla bir kadroya başvurulabilir.",
    "provinces": [
     "18"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "0c4d350b9c66",
+   "title": "Adıyaman Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86794/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-22T21:49:00Z",
+   "deadline": null,
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Adıyaman Üniversitesi devamlı statüde profesör, doçent ve doktor öğretim üyesi alacak; kadro sayısı belirtilmemiş. Başvurular yalnızca çevrim içi yapılıyor ve belgeler PDF olarak yükleniyor. Sayfadaki son başvuru tarihi (6 Ekim 2026) yayın tarihinden önce olduğu için tarih kayda alınmadı; ilan metni başvuru süresini 15 gün olarak veriyor.",
+   "provinces": [
+    "02"
    ],
    "category": "Eğitim"
   },
@@ -6237,7 +7103,8 @@
    "url": "https://www.isinolsa.com/pdf-ilan/adiyaman-universitesi-10-ogretim-uyesi-alimi-son-basvuru-07-11-2026/",
    "source": "İşin Olsa",
    "sources": [
-    "İşin Olsa"
+    "İşin Olsa",
+    "İşinOlsa"
    ],
    "published": "2026-10-22T21:33:00Z",
    "deadline": "2026-11-07",
@@ -6273,7 +7140,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "Memurlar.Net"
    ],
    "published": "2026-10-22T21:29:00Z",
    "deadline": "2026-11-06",
@@ -6306,7 +7174,8 @@
    "url": "https://ilan.memurlar.net/ilan/86791/kultur-ve-turizm-bakanligi-162-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86791/kultur-ve-turizm-bakanligi-162-sozlesmeli-personel-alacak.html"
    ],
    "published": "2026-10-22T21:19:00Z",
    "deadline": "2026-11-16",
@@ -6321,7 +7190,8 @@
    "url": "https://ilan.memurlar.net/ilan/86790/kahramanmaras-sutcu-imam-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-22T21:09:00Z",
    "deadline": null,
@@ -6336,14 +7206,18 @@
    "id": "f0943fe5da1a",
    "title": "İzmir Büyükşehir Belediyesi 90 zabıta memuru alacak",
    "url": "https://ilan.memurlar.net/ilan/86799/izmir-buyuksehir-belediyesi-90-zabita-memuru-alacak.html",
-   "source": "Memurlar.net",
+   "source": "Memurlar.Net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net",
+    "izmir.bel.tr",
+    "Yeni Asır",
+    "isinolsa.com"
    ],
    "published": "2026-10-22T21:03:00Z",
    "deadline": "2026-12-04",
-   "first_seen": "2026-11-26T14:14:48Z",
-   "summary": "İzmir Büyükşehir Belediyesi 90 zabıta memuru alacak. İlan Memurlar.net'te 23.10.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 04.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "first_seen": "2026-11-10T17:58:50Z",
+   "summary": "İzmir Büyükşehir Belediyesi 90 zabıta memuru alacak (54 erkek, 36 kadın, haberdeki bilgiye göre). Başvurular 30 Kasım - 4 Aralık 2026 arasında yalnızca şahsen, Zabıta Dairesi Başkanlığı'na (Yenidoğan, 2225 Sokak No:2 Konak) yapılır. Şartlar: 2026 KPSS (B) en az 65 puan, 30 yaşından küçük olmak, en az B sınıfı ehliyet, boy 1,67 m (erkek) / 1,60 m (kadın).",
    "provinces": [
     "35"
    ],
@@ -6356,7 +7230,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "İşin Olsa"
+    "İşin Olsa",
+    "Memurlar.Net"
    ],
    "published": "2026-10-21T22:25:00Z",
    "deadline": "2026-12-11",
@@ -6373,7 +7248,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/tarim-ve-orman-bakanligi-13-sozlesmeli-bilisim-personeli-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-21T22:15:00Z",
    "deadline": "2026-11-06",
@@ -6388,7 +7264,8 @@
    "url": "https://ilan.memurlar.net/ilan/86784/bogazici-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-21T21:50:00Z",
    "deadline": "2026-11-05",
@@ -6405,7 +7282,8 @@
    "url": "https://ilan.memurlar.net/ilan/86783/bolu-abant-izzet-baysal-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-21T21:40:00Z",
    "deadline": "2026-11-06",
@@ -6423,7 +7301,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "Memurlar.Net"
    ],
    "published": "2026-10-21T21:30:00Z",
    "deadline": "2026-11-05",
@@ -6440,7 +7319,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/strateji-ve-butce-baskanligi-7-sozlesmeli-bilisim-personeli-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-21T21:10:00Z",
    "deadline": "2026-11-05",
@@ -6472,7 +7352,8 @@
    "url": "https://ilan.memurlar.net/ilan/86777/malatya-doganyol-belediyesi-2-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-20T21:45:00Z",
    "deadline": "2026-12-04",
@@ -6489,7 +7370,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/roketsan-itfaiye-eri-alimi-basvuru-sartlari",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "https://www.kamuilantakvimi.com/ilanlar/roketsan-itfaiye-eri-alimi-basvuru-sartlari"
    ],
    "published": "2026-10-20T21:00:00Z",
    "deadline": "2026-12-31",
@@ -6507,7 +7389,8 @@
    "url": "https://ilan.memurlar.net/ilan/86772/tekirdag-tekdas-6-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-20T20:36:00Z",
    "deadline": null,
@@ -6541,7 +7424,8 @@
    "url": "https://ilan.memurlar.net/ilan/86769/igdir-halfeli-belediyesi-9-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-20T20:22:00Z",
    "deadline": null,
@@ -6643,7 +7527,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/akdeniz-universitesi-29-ogretim-elemani-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-19T21:40:00Z",
    "deadline": "2026-11-05",
@@ -6709,7 +7594,8 @@
    "url": "https://ilan.memurlar.net/ilan/86761/kocaeli-derince-personel-anonim-gecici-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-19T19:58:00Z",
    "deadline": null,
@@ -6726,7 +7612,8 @@
    "url": "https://ilan.memurlar.net/ilan/86750/izmir-bakircay-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-18T22:15:00Z",
    "deadline": "2026-11-02",
@@ -6774,12 +7661,30 @@
    "category": "Memur / KPSS"
   },
   {
+   "id": "624bfc1a782c",
+   "title": "Kırıkkale Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86747/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-18T21:45:00Z",
+   "deadline": "2026-11-02",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Kırıkkale Üniversitesi belirtilen birimlerine öğretim üyesi alacak; kadro ayrıntıları ilan tablosunda. Başvurular yalnızca pdbilan.kku.edu.tr üzerinden çevrim içi yapılıyor, şahsen veya posta ile başvuru kabul edilmiyor. Adaylardan 657 sayılı Kanun'un 48. maddesindeki şartlar aranıyor.",
+   "provinces": [
+    "71"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "b85b8a0f727f",
    "title": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu 13 Uzman Yardımcısı alımı",
    "url": "https://www.kamuilantakvimi.com/ilanlar/kamu-gozetimi-muhasebe-ve-denetim-standartlari-kurumu-13-uzman-yardimcisi-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-18T21:35:00Z",
    "deadline": "2026-11-02",
@@ -6803,7 +7708,8 @@
    "sources": [
     "İşin Olsa",
     "Memurlar.net",
-    "Yeni Bakış Haber"
+    "Yeni Bakış Haber",
+    "İşinOlsa"
    ],
    "first_seen": "2026-11-12T17:05:09Z"
   },
@@ -6813,7 +7719,8 @@
    "url": "https://ilan.memurlar.net/ilan/86740/ardahan-il-ozel-idaresi-gecici-5-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-16T01:52:00Z",
    "deadline": "2026-10-21",
@@ -6864,7 +7771,8 @@
    "url": "https://ilan.memurlar.net/ilan/86737/tekirdag-buyuksehir-belediyesi-9-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-16T01:43:00Z",
    "deadline": "2026-10-18",
@@ -6898,7 +7806,8 @@
    "url": "https://ilan.memurlar.net/ilan/86733/mugla-buyuksehir-belediyesi-9-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-16T01:31:00Z",
    "deadline": "2026-10-21",
@@ -6949,7 +7858,8 @@
    "url": "https://ilan.memurlar.net/ilan/86728/istanbul-esenler-belediyesi-50-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-16T01:18:00Z",
    "deadline": "2026-10-18",
@@ -7017,7 +7927,8 @@
    "url": "https://ilan.memurlar.net/ilan/86723/istanbul-bakirkoy-personel-hizmetleri-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-16T01:03:00Z",
    "deadline": "2026-10-19",
@@ -7034,7 +7945,8 @@
    "url": "https://ilan.memurlar.net/ilan/86722/kocaeli-saglik-ve-teknoloji-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-15T22:15:00Z",
    "deadline": "2026-10-30",
@@ -7068,7 +7980,8 @@
    "url": "https://ilan.memurlar.net/ilan/86714/inonu-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-14T22:05:00Z",
    "deadline": "2026-10-29",
@@ -7137,7 +8050,8 @@
    "url": "https://ilan.memurlar.net/ilan/86710/aksaray-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-10-14T21:18:00Z",
    "deadline": "2026-10-29",
@@ -7154,7 +8068,8 @@
    "url": "https://ilan.memurlar.net/ilan/86702/duzce-universitesi-153-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-13T21:15:00Z",
    "deadline": "2026-10-28",
@@ -7188,7 +8103,8 @@
    "url": "https://ilan.memurlar.net/ilan/86697/istanbul-beltas-13-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-12T22:47:00Z",
    "deadline": "2026-10-20",
@@ -7222,7 +8138,8 @@
    "url": "https://ilan.memurlar.net/ilan/86695/istanbul-teknik-universitesi-25-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-12T21:35:00Z",
    "deadline": "2026-10-27",
@@ -7294,7 +8211,8 @@
    "url": "https://ilan.memurlar.net/ilan/86693/necmettin-erbakan-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-12T21:10:00Z",
    "deadline": "2026-10-27",
@@ -7311,7 +8229,8 @@
    "url": "https://ilan.memurlar.net/ilan/86690/kesan-belediyesi-2-memur-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-11T22:15:00Z",
    "deadline": "2026-11-19",
@@ -7340,6 +8259,23 @@
    "category": "Güvenlik"
   },
   {
+   "id": "6e5d84e01a3b",
+   "title": "Nevşehir Ortahisar Belediyesi 1 memur alacak",
+   "url": "https://ilan.memurlar.net/ilan/86691/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-11T22:05:00Z",
+   "deadline": null,
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Nevşehir'deki Ortahisar Belediyesi açıktan atama yoluyla 1 memur alacak; KPSS (B) puanı, ilgili öğrenim ve B sınıfı sürücü belgesi şartı aranıyor. İlan metnindeki başvuru aralığı (30 Eylül-2 Ekim 2026) yayın tarihinden önce olduğu ve sayfa başlığında 2 Kasım yazdığı için son başvuru tarihi kayda alınmadı. Sözlü sınav 25 Kasım 2026'da belediye binasında yapılacak.",
+   "provinces": [
+    "50"
+   ],
+   "category": "Belediye"
+  },
+  {
    "id": "5c6224331fca",
    "title": "Şırnak Üniversitesi öğretim üyesi ve öğretim elemanı alacak",
    "url": "https://ilan.memurlar.net/ilan/86687/sirnak-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
@@ -7362,7 +8298,8 @@
    "url": "https://ilan.memurlar.net/ilan/86686/istanbul-kalkinma-ajansi-5-uzman-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-11T21:37:00Z",
    "deadline": "2026-11-22",
@@ -7379,7 +8316,8 @@
    "url": "https://ilan.memurlar.net/ilan/86682/ardahan-hanak-belediyesi-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-09T22:01:00Z",
    "deadline": null,
@@ -7430,7 +8368,8 @@
    "url": "https://ilan.memurlar.net/ilan/86678/osmaniye-yarbasi-personel-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-09T21:48:00Z",
    "deadline": null,
@@ -7476,6 +8415,23 @@
    "category": "Belediye"
   },
   {
+   "id": "31b2f6cb4335",
+   "title": "Hatay Erzin Belediyesi 1 İşçi Alacak (10 Ekim ilanı)",
+   "url": "https://ilan.memurlar.net/ilan/86672/hatay-erzin-belediyesi-1-isci-alacak.html",
+   "source": "Memurlar.net İlan",
+   "sources": [
+    "Memurlar.net İlan"
+   ],
+   "published": "2026-10-09T21:32:00Z",
+   "deadline": null,
+   "first_seen": "2026-11-10T17:58:50Z",
+   "summary": "Hatay Erzin Belediyesi 1 işçi alacak; ilan 10 Ekim 2026'da yayımlanmış. Sayfadaki son başvuru tarihi (14 Eylül 2026) yayın tarihinden önce olduğundan tutarsız görünüyor, bu yüzden son başvuru tarihi boş bırakıldı. Başvuru yeri ve şartlar belirtilmemiş.",
+   "provinces": [
+    "31"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "ea3b67a313c6",
    "title": "Artvin Belediyesi 16 İşçi Alacak",
    "url": "https://ilan.memurlar.net/ilan/86671/artvin-belediyesi-16-isci-alacak.html",
@@ -7513,7 +8469,8 @@
    "url": "https://ilan.memurlar.net/ilan/86668/bandirma-onyedi-eylul-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-08T22:05:00Z",
    "deadline": "2026-10-23",
@@ -7547,7 +8504,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/savunma-sanayii-baskanligi-22-uzman-yardimcisi-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-08T21:08:00Z",
    "deadline": "2026-10-26",
@@ -7562,7 +8520,8 @@
    "url": "https://ilan.memurlar.net/ilan/86662/malatya-hekimhan-taahhut-insaat-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-07T21:52:00Z",
    "deadline": "2026-10-14",
@@ -7579,7 +8538,8 @@
    "url": "https://ilan.memurlar.net/ilan/86661/manisa-sehzadeler-sydv-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-07T21:49:00Z",
    "deadline": "2026-10-12",
@@ -7628,7 +8588,8 @@
    "url": "https://ilan.memurlar.net/ilan/86653/siirt-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-06T21:50:00Z",
    "deadline": "2026-10-21",
@@ -7711,7 +8672,8 @@
    "url": "https://ilan.memurlar.net/ilan/86645/hatay-erzin-belediyesi-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-05T22:29:00Z",
    "deadline": "2026-10-14",
@@ -7728,7 +8690,8 @@
    "url": "https://ilan.memurlar.net/ilan/86642/denizli-buyuksehir-belediyesi-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-05T22:23:00Z",
    "deadline": "2026-10-14",
@@ -7779,7 +8742,8 @@
    "url": "https://ilan.memurlar.net/ilan/86613/ardahan-posof-belediyesi-1-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-01T22:40:00Z",
    "deadline": "2026-11-04",
@@ -7791,12 +8755,30 @@
    "category": "Belediye"
   },
   {
+   "id": "5502a57e2056",
+   "title": "Uşak Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86612/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-01T22:33:00Z",
+   "deadline": "2026-10-19",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Uşak Üniversitesi profesör, doçent ve doktor öğretim üyesi kadrolarına alım yapacak; kadro sayısı belirtilmemiş. Profesör ve doçent adayları Rektörlük Personel Daire Başkanlığı'na, doktor öğretim üyesi adayları ilgili dekanlık veya müdürlüğe şahsen başvuruyor. Son başvuru ilan metninde 19 Ekim 2026 mesai bitimi, sayfa başlığında 16 Ekim 2026 olarak geçiyor.",
+   "provinces": [
+    "64"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "c27e37ff7da8",
    "title": "Süleyman Demirel Üniversitesi öğretim üyesi alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/86611/suleyman-demirel-universitesi-ogretim-uyesi-alim-ilani.html?amp=1",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-01T22:22:00Z",
    "deadline": "2026-10-16",
@@ -7808,12 +8790,30 @@
    "category": "Eğitim"
   },
   {
+   "id": "2aff26e87044",
+   "title": "Adıyaman Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86606/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-10-01T21:46:00Z",
+   "deadline": "2026-10-16",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Adıyaman Üniversitesi devamlı statüde profesör, doçent ve doktor öğretim üyesi alacak; kadro sayısı belirtilmemiş. Başvurular yalnızca basvuruilan.adiyaman.edu.tr üzerinden çevrim içi alınıyor, şahsen veya posta ile başvuru kabul edilmiyor. Yabancı diplomalar için YÖK denklik onayı isteniyor.",
+   "provinces": [
+    "02"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "67ea9db25f0e",
    "title": "Van Yüzüncü Yıl Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://ilan.memurlar.net/ilan/86604/van-yuzuncu-yil-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-01T21:26:00Z",
    "deadline": "2026-10-16",
@@ -7830,7 +8830,8 @@
    "url": "https://ilan.memurlar.net/ilan/86603/balikesir-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-01T21:16:00Z",
    "deadline": "2026-10-16",
@@ -7847,7 +8848,8 @@
    "url": "https://ilan.memurlar.net/ilan/86602/cankiri-karatekin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-01T21:06:00Z",
    "deadline": "2026-10-16",
@@ -7915,7 +8917,8 @@
    "url": "https://ilan.memurlar.net/ilan/86589/isparta-uygulamali-bilimler-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-09-29T21:55:00Z",
    "deadline": "2026-10-14",
@@ -7932,7 +8935,8 @@
    "url": "https://ilan.memurlar.net/ilan/86580/denizli-buyuksehir-belediyesi-8-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-09-29T20:12:00Z",
    "deadline": "2026-10-14",
@@ -7944,12 +8948,30 @@
    "category": "İşçi"
   },
   {
+   "id": "9010091f085a",
+   "title": "Tokat Gaziosmanpaşa Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86578/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-28T21:50:00Z",
+   "deadline": "2026-10-13",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Tokat Gaziosmanpaşa Üniversitesi profesör, doçent, doktor öğretim üyesi ile araştırma görevlisi dahil öğretim elemanı kadrolarına alım yapacak; kadro sayıları belirtilmemiş. Başvurular basvuru.gop.edu.tr üzerinden e-Devlet şifresiyle çevrim içi yapılıyor. Son başvuru ilan metninde 13 Ekim 2026, sayfa başlığında 13 Kasım 2026 olarak geçiyor.",
+   "provinces": [
+    "60"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "6ed2dd3fd0c8",
    "title": "Iğdır Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://ilan.memurlar.net/ilan/86576/igdir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-09-28T21:40:00Z",
    "deadline": "2026-10-13",
@@ -7966,7 +8988,8 @@
    "url": "https://ilan.memurlar.net/ilan/86570/adana-imar-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-09-28T21:02:00Z",
    "deadline": "2026-11-04",
@@ -8000,7 +9023,8 @@
    "url": "https://ilan.memurlar.net/ilan/86559/hatay-mustafa-kemal-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-09-27T22:45:00Z",
    "deadline": "2026-10-28",
@@ -8012,12 +9036,30 @@
    "category": "Eğitim"
   },
   {
+   "id": "9a9c4f7dd246",
+   "title": "Düzce Üniversitesi 2 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/86558/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-27T22:35:00Z",
+   "deadline": "2026-10-12",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Düzce Üniversitesi 4/B kapsamında 2 sözleşmeli personel alacak; değerlendirme 2024 KPSS (B) puan sırasına göre yapılıyor. Başvurular e-Devlet üzerinden Kariyer Kapısı ile çevrim içi alınıyor. Önlisans mezunları için 2024 KPSS (B) P93 puanı ve olumlu arşiv araştırması aranıyor.",
+   "provinces": [
+    "81"
+   ],
+   "category": "Memur / KPSS"
+  },
+  {
    "id": "07b81939fd2c",
    "title": "Balıkesir Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
    "url": "https://ilan.memurlar.net/ilan/86557/balikesir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-09-27T22:30:00Z",
    "deadline": null,
@@ -8061,6 +9103,23 @@
     "61"
    ],
    "category": "İşçi"
+  },
+  {
+   "id": "c4f2b8fc90dc",
+   "title": "Niğde Ömer Halisdemir Üniversitesi 29 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/86506/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-23T21:07:00Z",
+   "deadline": "2026-10-09",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Niğde Ömer Halisdemir Üniversitesi 4/B kapsamında 20 destek personeli ve 9 sağlık teknikeri olmak üzere 29 sözleşmeli personel alacak; değerlendirme 2024 KPSS (B) P93 ve P94 puanlarıyla yapılıyor. Başvurular Kariyer Kapısı üzerinden yapılıyor, aday başvuru bilgileri belgesi Personel Daire Başkanlığı'na şahsen teslim ediliyor. Son başvuru ilan metninde 9 Ekim 2026 saat 13.00.",
+   "provinces": [
+    "51"
+   ],
+   "category": "Memur / KPSS"
   },
   {
    "title": "Atalan Belediyesi 1 Sözleşmeli Personel Alacak",
@@ -8151,7 +9210,8 @@
    "url": "https://ilan.memurlar.net/ilan/86469/",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-09-21T22:05:00Z",
    "deadline": "2026-11-02",
@@ -8193,6 +9253,74 @@
    "category": "Güvenlik"
   },
   {
+   "id": "e63a3ff7bd18",
+   "title": "Van Muradiye SYDV geçici 3 işçi alacak",
+   "url": "https://ilan.memurlar.net/ilan/86449/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-17T23:33:00Z",
+   "deadline": "2026-09-22",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Van Muradiye Sosyal Yardımlaşma ve Dayanışma Vakfı, İŞKUR üzerinden geçici statüde 3 işçi alacak. Başvuru yeri ve şartlar ilanın İŞKUR belgesinde yer alıyor.",
+   "provinces": [
+    "65"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "dd2a36de4522",
+   "title": "Kilis Polateli SYDV geçici 2 işçi alacak",
+   "url": "https://ilan.memurlar.net/ilan/86446/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-17T23:24:00Z",
+   "deadline": "2026-09-23",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Kilis Polateli Sosyal Yardımlaşma ve Dayanışma Vakfı, İŞKUR üzerinden geçici statüde 2 işçi alacak. Başvuru yeri ve şartlar ilanın İŞKUR belgesinde yer alıyor.",
+   "provinces": [
+    "79"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "b863e44038ef",
+   "title": "Niğde Ömer Halisdemir Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86433/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-17T22:10:00Z",
+   "deadline": "2026-10-05",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Niğde Ömer Halisdemir Üniversitesi profesör, doçent ve doktor öğretim üyesi kadrolarına alım yapacak. Başvurular dosyalarla birlikte Personel Daire Başkanlığı'na şahsen veya posta ile yapılıyor; yabancı dil puanı şartı aranıyor. Son başvuru ilan bitiş alanında 5 Ekim, sayfa başlığında 2 Ekim 2026 olarak geçiyor.",
+   "provinces": [
+    "51"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "14b7750ff821",
+   "title": "Tokat Gaziosmanpaşa Üniversitesi 93 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/86430/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-17T21:42:00Z",
+   "deadline": "2026-10-02",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Tokat Gaziosmanpaşa Üniversitesi 4/B kapsamında çeşitli birimlerde 93 sözleşmeli personel istihdam edecek; yerleştirme sınavsız, 2024 KPSS puan sırasına göre yapılıyor. Başvurular yalnızca Kariyer Kapısı üzerinden alınıyor. İlgili KPSS (B) puanı, diploma ve bazı kadrolarda YDS belgesi isteniyor.",
+   "provinces": [
+    "60"
+   ],
+   "category": "Memur / KPSS"
+  },
+  {
    "id": "ef6c120a3afe",
    "title": "Niğde Çukurkuyu Belediyesi 1 Zabıta Memuru Alacak",
    "url": "https://ilan.memurlar.net/ilan/86425/cukurkuyu-belediyesi-1-memur-alacak.html",
@@ -8210,13 +9338,31 @@
    "category": "Memur / KPSS"
   },
   {
+   "id": "4771babb4c11",
+   "title": "Kastamonu SYDV geçici 3 işçi alacak",
+   "url": "https://ilan.memurlar.net/ilan/86411/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-15T20:32:00Z",
+   "deadline": "2026-09-18",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Kastamonu Sosyal Yardımlaşma ve Dayanışma Vakfı, İŞKUR üzerinden geçici statüde 3 işçi alacak. Başvuru yeri ve şartlar ilanın İŞKUR belgesinde yer alıyor.",
+   "provinces": [
+    "37"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "4bf058237e74",
    "title": "Bolu Gerede Belediyesi 1 sözleşmeli mühendis alacak",
    "url": "https://www.gerede.bel.tr/duyuru/1/66/sozlesmeli-personel-alimi-ilani-2026",
    "source": "Gerede Belediyesi",
    "sources": [
     "Gerede Belediyesi",
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-09-14T22:11:00Z",
    "deadline": "2026-10-22",
@@ -8296,6 +9442,57 @@
    "category": "Memur / KPSS"
   },
   {
+   "id": "b093b172820e",
+   "title": "Nevşehir Hacı Bektaş Veli Üniversitesi öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86373/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-13T23:33:00Z",
+   "deadline": "2026-09-28",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Nevşehir Hacı Bektaş Veli Üniversitesi öğretim elemanı kadrolarına alım yapacak; kadro ayrıntıları ilan ekinde. Başvurular ilgili birimlere şahsen veya posta ile yapılıyor, internetten yapılan başvurular değerlendirilmiyor. ALES ve yabancı dil puanı ile onaylı belgeler isteniyor.",
+   "provinces": [
+    "50"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "07680da3d22c",
+   "title": "Kütahya Sağlık Bilimleri Üniversitesi öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86372/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-13T23:22:00Z",
+   "deadline": "2026-09-28",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Kütahya Sağlık Bilimleri Üniversitesi öğretim görevlisi kadrolarına alım yapacak. Başvurular Kütahya Meslek Yüksekokulu'na şahsen veya posta ile yapılıyor. ALES'ten en az 70 puan ve en az tezli yüksek lisans şartı aranıyor.",
+   "provinces": [
+    "43"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "64393faf7d46",
+   "title": "Kırıkkale Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86371/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-13T23:14:00Z",
+   "deadline": "2026-09-28",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Kırıkkale Üniversitesi çeşitli birimlerine öğretim üyesi alacak; kadro sayısı belirtilmemiş. Başvurular yalnızca pdbilan.kku.edu.tr üzerinden çevrim içi yapılıyor. Adaylardan 657 sayılı Kanun'un 48. maddesindeki şartlar aranıyor.",
+   "provinces": [
+    "71"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "2c5d92be0c2b",
    "title": "Hakkari Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://ilan.memurlar.net/ilan/86370/hakkari-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
@@ -8309,6 +9506,23 @@
    "summary": "Hakkari Üniversitesi Rektörlüğü öğretim üyesi (Profesör, Doçent, Doktor Öğretim Üyesi) ve öğretim görevlisi alımı yapacak (Resmî Gazete). Kadro sayıları ilan görsellerinde yer alıyor. Başvuru şahsen, posta veya kargo ile ilgili birime yapılır; 657 sayılı Kanun'un 48. maddesi ve 2547 sayılı Kanun'un ilgili maddelerindeki şartlar aranır. Sayfa başlığındaki son başvuru 28 Eylül 2026'dır.",
    "provinces": [
     "30"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "2f887691e301",
+   "title": "Amasya Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86363/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-13T21:47:00Z",
+   "deadline": "2026-09-28",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Amasya Üniversitesi çeşitli birimlerine öğretim üyesi alacak; kadro ayrıntıları ilan görsellerinde. Başvurular basvuru.amasya.edu.tr üzerinden alınıyor, şahsen veya posta ile başvuru kabul edilmiyor.",
+   "provinces": [
+    "05"
    ],
    "category": "Eğitim"
   },
@@ -8347,6 +9561,40 @@
    "category": "Belediye"
   },
   {
+   "id": "6f26617589d6",
+   "title": "Kastamonu Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86343/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-10T22:44:00Z",
+   "deadline": null,
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Kastamonu Üniversitesi öğretim üyesi ve öğretim görevlisi kadrolarına alım yapacak; başvurular UBYS üzerinden elektronik olarak alınıyor ve her aday tek kadroya başvurabiliyor. Öğretim görevlisi adaylarında ALES'ten en az 70, yabancı dilden en az 50 puan ve tezli yüksek lisans şartı aranıyor. Sayfada son başvuru tarihi yer almıyor.",
+   "provinces": [
+    "37"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "b29eba188811",
+   "title": "Karabük Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86342/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-10T22:36:00Z",
+   "deadline": "2026-09-25",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Karabük Üniversitesi çeşitli birimlerine öğretim üyesi alacak; unvan ve birimler ilan görsellerinde yer alıyor. Başvurular çevrim içi yapılıyor, ayrıntılar karabuk.edu.tr'de. Adaylardan 2547 sayılı Kanun ve 657 sayılı Kanun'un 48. maddesindeki şartlar aranıyor.",
+   "provinces": [
+    "78"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "7f8f60c8eb72",
    "title": "Taşkesti Belediyesi 1 sözleşmeli personel alacak",
    "url": "https://ilan.memurlar.net/ilan/86324/taskesti-belediyesi-1-sozlesmeli-personel-alacak.html",
@@ -8379,6 +9627,23 @@
    "category": "Güvenlik",
    "id": "a5d1aa7c846d",
    "first_seen": "2026-11-11T05:06:30Z"
+  },
+  {
+   "id": "815b27ec35cd",
+   "title": "Nevşehir Hacı Bektaş Veli Üniversitesi öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86316/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-08T22:15:00Z",
+   "deadline": "2026-09-23",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Nevşehir Hacı Bektaş Veli Üniversitesi öğretim görevlisi kadrolarına alım yapacak. Başvurular ilgili birimlere şahsen veya posta ile yapılıyor. ALES'ten en az 70, yabancı dilden en az 50 (bazı birimlerde 85) puan ve tezli yüksek lisans şartı aranıyor.",
+   "provinces": [
+    "50"
+   ],
+   "category": "Eğitim"
   },
   {
    "id": "224a6ba4e514",
@@ -8415,6 +9680,23 @@
    "category": "İşçi"
   },
   {
+   "id": "17d7740d8647",
+   "title": "Kütahya Sağlık Bilimleri Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86275/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-09-06T21:35:00Z",
+   "deadline": "2026-09-21",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Kütahya Sağlık Bilimleri Üniversitesi çeşitli birimlerine öğretim üyesi alacak; kadro sayısı belirtilmemiş. Başvurular Personel Daire Başkanlığı'na elden veya posta ile yapılıyor. Adaylardan 657 sayılı Kanun'un 48. maddesi ile 2547 sayılı Kanun'un 23, 24 ve 26. maddelerindeki şartlar aranıyor.",
+   "provinces": [
+    "43"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "1ba12b7e59e0",
    "title": "Bilecik Gölpazarı Gölpark 1 İşçi Alacak",
    "url": "https://ilan.memurlar.net/ilan/86267/bilecik-golpazari-golpark-1-isci-alacak.html",
@@ -8430,6 +9712,23 @@
     "11"
    ],
    "category": "İşçi"
+  },
+  {
+   "id": "780f75a87f8b",
+   "title": "Kırıkkale Üniversitesi 133 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/86181/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-08-30T21:37:00Z",
+   "deadline": "2026-09-11",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Kırıkkale Üniversitesi 4/B kapsamında 133 sözleşmeli personel alacak. Pozisyonların çoğunda KPSS (B) puan sıralaması, eczacı pozisyonunda mezuniyet notu esas alınıyor. Başvuru yöntemi ve şartlar ilan tablolarında yer alıyor.",
+   "provinces": [
+    "71"
+   ],
+   "category": "Memur / KPSS"
   },
   {
    "id": "030bfcc8aec4",
@@ -8464,6 +9763,23 @@
     "24"
    ],
    "category": "İşçi"
+  },
+  {
+   "id": "162ae17dac9e",
+   "title": "Adıyaman Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/86154/",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-08-27T22:00:00Z",
+   "deadline": "2026-09-11",
+   "first_seen": "2026-11-27T01:47:26Z",
+   "summary": "Adıyaman Üniversitesi devamlı statüde öğretim üyesi ve araştırma görevlisi alacak; kadro sayısı belirtilmemiş. Profesör ve doçent başvuruları Personel Daire Başkanlığı'na, diğerleri ilgili birimlere şahsen veya posta ile yapılıyor. ALES'ten en az 70, yabancı dilden en az 50 puan aranıyor.",
+   "provinces": [
+    "02"
+   ],
+   "category": "Eğitim"
   },
   {
    "id": "ff2108092c48",
