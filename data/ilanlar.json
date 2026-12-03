@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T20:15:05Z",
- "count": 586,
+ "updated": "2026-12-03T22:04:49Z",
+ "count": 589,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,55 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "a82bee80bfbd",
+   "title": "Selçuk Üniversitesi 18 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/87162/selcuk-universitesi-18-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-03T21:55:00Z",
+   "deadline": "2026-12-18",
+   "first_seen": "2026-12-03T22:04:50Z",
+   "summary": "Selçuk Üniversitesi 18 sözleşmeli personel alacak. İlan Memurlar.net'te 04.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 18.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "35"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "ddbf3c68d9c3",
+   "title": "Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87159/kuzey-anadolu-kalkinma-ajansi-4-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-03T21:25:00Z",
+   "deadline": "2027-01-14",
+   "first_seen": "2026-12-03T22:04:51Z",
+   "summary": "Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak. İlan Memurlar.net'te 04.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "37"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "e6a3f83c47bb",
+   "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-03T21:15:00Z",
+   "deadline": "2026-12-13",
+   "first_seen": "2026-12-03T22:04:52Z",
+   "summary": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 04.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 13.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
   {
    "id": "c1ba14f6d7c9",
    "title": "Bolu Gerede Belediyesi 1 zabıta memuru alacak",
@@ -10353,6 +10402,8 @@
   "87105",
   "87110",
   "87113",
-  "87153"
+  "87153",
+  "87160",
+  "87161"
  ]
 }
