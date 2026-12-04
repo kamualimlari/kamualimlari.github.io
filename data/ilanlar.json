@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T10:00:20Z",
- "count": 610,
+ "updated": "2026-12-04T10:07:17Z",
+ "count": 614,
  "provinces": [
   {
    "plaka": "01",
@@ -334,6 +334,41 @@
  "hatalar": [],
  "items": [
   {
+   "id": "31c615e8f915",
+   "title": "Diyarbakır Eğil Belediyesi şirketi 1 daimi beden işçisi alacak",
+   "url": "https://www.mucadelegazetesi.com.tr/diyarbakirdaki-belediyeden-personel-alimi-iste-detaylari",
+   "source": "mucadelegazetesi.com.tr",
+   "sources": [
+    "mucadelegazetesi.com.tr",
+    "diyarbakir.net"
+   ],
+   "published": "2026-12-04T07:01:00Z",
+   "deadline": "2026-12-08",
+   "first_seen": "2026-12-04T08:03:47Z",
+   "summary": "Eğil Belediyesi (Diyarbakır) bünyesinde çalışacak 1 daimi beden işçisi alınacak; başvuru Eğil Belediyesi Hizmet Binası'na dilekçeyle şahsen yapılır ve son gün 8 Aralık 2026. Haberler başvuru günlerini (4 ve 8 Aralık ya da 7-8 Aralık) ve öğrenim şartını (en az okur-yazar ya da en az ortaokul) farklı aktarıyor; başvurmadan önce belediyeden teyit edilmeli. En az 18 yaşında olmak ve Diyarbakır'da ikamet etmek gerekiyor.",
+   "provinces": [
+    "21"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "66383651d514",
+   "title": "Kastamonu Pınarbaşı Belediyesi şirketi 3 geçici beden işçisi alacak",
+   "url": "https://www.kastamonuistiklal.com/pinarbasi-belediyesi-gecici-beden-iscisi-alacak",
+   "source": "kastamonuistiklal.com",
+   "sources": [
+    "kastamonuistiklal.com"
+   ],
+   "published": "2026-12-04T06:24:00Z",
+   "deadline": "2026-12-04",
+   "first_seen": "2026-12-04T08:03:47Z",
+   "summary": "Pınarbaşı Belediyesi Personel Limited Şirketi haftada 30 saat çalışacak 3 geçici beden işçisi alacak; başvurular 3-4 Aralık 2026 tarihlerinde belediyeye şahsen yapılır, mülakat 7 Aralık 2026 saat 13.50'de. Şartlar: erkek aday olmak, en az ilkokul mezuniyeti, Pınarbaşı'da ikamet ve SGK kaydıyla belgelenen en az 3 ay beden işçiliği deneyimi.",
+   "provinces": [
+    "37"
+   ],
+   "category": "İşçi"
+  },
+  {
    "id": "44badb53cfe8",
    "title": "Gerede Belediyesi 1 Zabıta Memuru Alacak",
    "url": "https://ilan.memurlar.net/ilan/87169/gerede-belediyesi-1-zabita-memuru-alacak.html",
@@ -373,7 +408,8 @@
    "url": "https://ilan.memurlar.net/ilan/87167/karamanoglu-mehmetbey-universitesi-ogretim-uyesi-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-12-03T22:55:00Z",
    "deadline": "2026-12-18",
@@ -388,7 +424,8 @@
    "url": "https://ilan.memurlar.net/ilan/87166/karadeniz-teknik-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-12-03T22:45:00Z",
    "deadline": "2026-12-18",
@@ -403,7 +440,8 @@
    "url": "https://ilan.memurlar.net/ilan/87165/giresun-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-12-03T22:25:00Z",
    "deadline": "2026-12-18",
@@ -420,7 +458,8 @@
    "url": "https://ilan.memurlar.net/ilan/87164/batman-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-12-03T22:15:00Z",
    "deadline": "2026-12-18",
@@ -437,7 +476,8 @@
    "url": "https://ilan.memurlar.net/ilan/87162/selcuk-universitesi-18-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-12-03T21:55:00Z",
    "deadline": "2026-12-18",
@@ -454,7 +494,8 @@
    "url": "https://ilan.memurlar.net/ilan/87159/kuzey-anadolu-kalkinma-ajansi-4-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-12-03T21:25:00Z",
    "deadline": "2027-01-14",
@@ -471,7 +512,8 @@
    "url": "https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-12-03T21:15:00Z",
    "deadline": "2026-12-13",
@@ -479,6 +521,23 @@
    "summary": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 04.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 13.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
    "provinces": [],
    "category": "Memur / KPSS"
+  },
+  {
+   "id": "c6c2d8817040",
+   "title": "Manisa Polisevi Şube Müdürlüğü 14 sürekli işçi alacak (İŞKUR)",
+   "url": "https://kadroatlasi.com.tr/ilan/polisevi-sube-mudurlugu-2026-12-04-isk9925798",
+   "source": "kadroatlasi.com.tr",
+   "sources": [
+    "kadroatlasi.com.tr"
+   ],
+   "published": "2026-12-03T21:00:00Z",
+   "deadline": "2026-12-08",
+   "first_seen": "2026-12-04T09:04:04Z",
+   "summary": "Manisa Yunusemre'deki Polisevi Şube Müdürlüğü, İŞKUR üzerinden 14 sürekli işçi alacak: 4 garson, 3 aşçı, 2 yemekhane servis işçisi, 2 bulaşıkçı, 1 aşçı yardımcısı, 1 erkek berberi ve 1 bahçe bakım elemanı. Son başvuru tarihi 8 Aralık 2026. Kadroya göre mesleki belge veya deneyim aranıyor; seçim kura ile sözlü ve/veya uygulamalı sınavla yapılacak.",
+   "provinces": [
+    "45"
+   ],
+   "category": "İşçi"
   },
   {
    "id": "3f2480832297",
@@ -572,7 +631,8 @@
    "source": "ilerigazetesi.com.tr",
    "sources": [
     "ilerigazetesi.com.tr",
-    "Memurlar.net"
+    "Memurlar.net",
+    "memurlar.net"
    ],
    "published": "2026-12-03T09:33:00Z",
    "deadline": "2027-01-08",
@@ -1193,7 +1253,8 @@
    "url": "https://ilan.memurlar.net/ilan/87133/bursa-izbel-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-12-01T00:24:00Z",
    "deadline": "2026-12-02",
@@ -1451,6 +1512,23 @@
    "category": "Diğer"
   },
   {
+   "id": "6f1c5840e006",
+   "title": "Datça Belediyesi şirketi 2 personel alacak (inşaat mühendisi ve büro memuru)",
+   "url": "https://www.muglagazetesi.com.tr/datca-haberleri/datca-belediyesi-personel-alacak-insaat-muhendisi-ve-buro-memuru-icin-224299h",
+   "source": "muglagazetesi.com.tr",
+   "sources": [
+    "muglagazetesi.com.tr"
+   ],
+   "published": "2026-11-30T11:25:00Z",
+   "deadline": "2026-12-01",
+   "first_seen": "2026-12-04T10:06:50Z",
+   "summary": "Datça Belediyesi Personel Ltd. Şti., 1 daimi inşaat mühendisi ve 6 ay süreli 1 büro memuru alımı duyurdu. Başvurular 30 Kasım - 1 Aralık 2026 tarihlerinde İskele Mahallesi Çevreyolu Caddesi No:1/A, Datça adresinde şahsen alınacak şekilde belirlendi; mülakat tarihi 2 Aralık 2026. Muğla'da ikamet ve 18 yaşını doldurmuş olmak aranan şartlar arasında; iki kadro için de en az 2 yıl deneyim isteniyor.",
+   "provinces": [
+    "48"
+   ],
+   "category": "Belediye"
+  },
+  {
    "id": "ce00b12df35a",
    "title": "Diyarbakır Kocaköy Belediyesi şirketi 1 kaloriferci alacak",
    "url": "https://www.ozdiyarbakirgazetesi.com/diyarbakirda-belediye-isci-alimi-yapiyor-son-basvuru-tarihi-aciklandi",
@@ -1460,7 +1538,8 @@
     "diyarbakir.net",
     "Memurlar.net",
     "Mücadele Gazetesi",
-    "Amed Haber"
+    "Amed Haber",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-30T10:11:00Z",
    "deadline": "2026-12-02",
@@ -1647,7 +1726,9 @@
     "Memurlar.net",
     "yildirimgazetesi.com",
     "Kamu İlan Takvimi",
-    "isinolsa"
+    "isinolsa",
+    "kamuilantakvimi.com",
+    "isinolsa.com"
    ],
    "published": "2026-11-29T21:30:00Z",
    "deadline": "2027-01-08",
@@ -2023,7 +2104,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-25T23:22:00Z",
    "deadline": "2026-11-30",
@@ -2057,7 +2139,8 @@
    "url": "https://ilan.memurlar.net/ilan/87093/istanbul-personel-yonetim-as-5-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-25T23:00:00Z",
    "deadline": "2026-11-29",
@@ -2505,7 +2588,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "kpss.digital"
+    "kpss.digital",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-23T23:39:00Z",
    "deadline": "2026-11-26",
@@ -2524,7 +2608,8 @@
    "sources": [
     "Memurlar.net",
     "Kamu İlan Takvimi",
-    "kpss.digital"
+    "kpss.digital",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-23T23:36:00Z",
    "deadline": "2026-11-27",
@@ -2577,7 +2662,9 @@
    "sources": [
     "sehrivangazetesi.com",
     "bolgegazetesivan.com",
-    "vanolay.com"
+    "vanolay.com",
+    "van65haber.com",
+    "vanhabergazetesi.com"
    ],
    "published": "2026-11-23T11:10:00Z",
    "deadline": "2026-11-24",
@@ -2844,7 +2931,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "kpss.digital"
+    "kpss.digital",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-20T21:51:00Z",
    "deadline": "2026-11-23",
@@ -2898,7 +2986,8 @@
    "url": "https://ilan.memurlar.net/ilan/87050/izmir-izenerji-gecici-15-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-20T21:45:00Z",
    "deadline": "2026-11-22",
@@ -2915,7 +3004,8 @@
    "url": "https://ilan.memurlar.net/ilan/87049/istanbul-personel-yonetim-as-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-20T21:42:00Z",
    "deadline": "2026-11-22",
@@ -2933,7 +3023,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "kpss.digital"
+    "kpss.digital",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-20T21:35:00Z",
    "deadline": "2026-11-24",
@@ -2952,7 +3043,8 @@
    "sources": [
     "Memurlar.net",
     "amedtv.com",
-    "kpss.digital"
+    "kpss.digital",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-20T21:32:00Z",
    "deadline": "2026-11-24",
@@ -3004,7 +3096,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "kpss.digital"
+    "kpss.digital",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-20T21:23:00Z",
    "deadline": "2026-11-24",
@@ -3021,7 +3114,8 @@
    "url": "https://ilan.memurlar.net/ilan/87042/bolu-boltur-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-20T21:20:00Z",
    "deadline": "2026-11-23",
@@ -3039,7 +3133,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "kpss.digital"
+    "kpss.digital",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-20T21:17:00Z",
    "deadline": "2026-11-24",
@@ -3579,7 +3674,8 @@
    "url": "https://ilan.memurlar.net/ilan/87018/",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-17T21:39:00Z",
    "deadline": "2026-11-20",
@@ -3732,7 +3828,8 @@
    "url": "https://ilan.memurlar.net/ilan/87011/",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-17T21:18:00Z",
    "deadline": "2026-11-22",
@@ -4192,7 +4289,8 @@
    "url": "https://ilan.memurlar.net/ilan/86993/sivas-ozbelsan-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-13T22:30:00Z",
    "deadline": "2026-11-15",
@@ -4227,7 +4325,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "Muğla Gazetesi"
+    "Muğla Gazetesi",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-13T22:24:00Z",
    "deadline": "2026-11-18",
@@ -4244,7 +4343,8 @@
    "url": "https://ilan.memurlar.net/ilan/86990/edirne-kuplu-belediyesi-gecici-6-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-13T22:21:00Z",
    "deadline": "2026-11-17",
@@ -4261,7 +4361,8 @@
    "url": "https://ilan.memurlar.net/ilan/86989/kirklareli-kiyikoy-belediyesi-gecici-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-13T22:18:00Z",
    "deadline": "2026-11-16",
@@ -4483,7 +4584,8 @@
    "url": "https://ilan.memurlar.net/ilan/86977/afyonkarahisar-disli-belediyesi-5-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "memurlar.net"
    ],
    "published": "2026-11-13T21:41:00Z",
    "deadline": "2026-11-15",
@@ -4537,7 +4639,8 @@
    "url": "https://www.anadoludabugun.com.tr/konya-haberleri/konyada-belediye-isci-alacak-basvurular-icin-iki-gunluk-sure/423225",
    "source": "anadoludabugun.com.tr",
    "sources": [
-    "anadoludabugun.com.tr"
+    "anadoludabugun.com.tr",
+    "konyayenigun.com"
    ],
    "published": "2026-11-13T16:16:00Z",
    "deadline": "2026-11-14",
@@ -4913,7 +5016,8 @@
    "url": "https://ilan.memurlar.net/ilan/86957/istanbul-sultangazi-belediyesi-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-09T23:15:00Z",
    "deadline": "2026-11-13",
@@ -4947,7 +5051,8 @@
    "url": "https://ilan.memurlar.net/ilan/86955/antalya-mavi-nar-emlak-10-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-09T23:08:00Z",
    "deadline": "2026-11-11",
@@ -4964,7 +5069,8 @@
    "url": "https://ilan.memurlar.net/ilan/86954/kirbel-kent-hizmetleri-gecici-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-09T23:05:00Z",
    "deadline": "2026-11-13",
@@ -4979,7 +5085,8 @@
    "url": "https://ilan.memurlar.net/ilan/86953/izmir-bornova-belediyesi-10-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-09T23:02:00Z",
    "deadline": "2026-11-13",
@@ -4996,7 +5103,8 @@
    "url": "https://ilan.memurlar.net/ilan/86952/izmir-byndr-turizm-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86952/izmir-byndr-turizm-1-isci-alacak.html"
    ],
    "published": "2026-11-09T22:59:00Z",
    "deadline": "2026-11-12",
@@ -5013,7 +5121,8 @@
    "url": "https://ilan.memurlar.net/ilan/86951/istanbul-cevre-yonetim-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86951/istanbul-cevre-yonetim-2-isci-alacak.html"
    ],
    "published": "2026-11-09T22:57:00Z",
    "deadline": "2026-11-13",
@@ -5030,7 +5139,8 @@
    "url": "https://ilan.memurlar.net/ilan/86950/eskisehir-espark-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86950/eskisehir-espark-3-isci-alacak.html"
    ],
    "published": "2026-11-09T22:54:00Z",
    "deadline": "2026-11-12",
@@ -5047,7 +5157,8 @@
    "url": "https://ilan.memurlar.net/ilan/86949/corum-sunbeton-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86949/corum-sunbeton-1-isci-alacak.html"
    ],
    "published": "2026-11-09T22:51:00Z",
    "deadline": "2026-11-12",
@@ -5081,7 +5192,8 @@
    "url": "https://ilan.memurlar.net/ilan/86947/samsun-asarcik-imar-gecici-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86947/samsun-asarcik-imar-gecici-2-isci-alacak.html"
    ],
    "published": "2026-11-09T22:45:00Z",
    "deadline": "2026-11-12",
@@ -5098,7 +5210,8 @@
    "url": "https://ilan.memurlar.net/ilan/86946/istanbul-arnavutkoy-belediyesi-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86946/istanbul-arnavutkoy-belediyesi-4-isci-alacak.html"
    ],
    "published": "2026-11-09T22:42:00Z",
    "deadline": "2026-11-13",
@@ -5364,7 +5477,8 @@
    "url": "https://www.kamuilantakvimi.com/haber/ibb-ipa-50-personel-alimi-basvuru-sartlari",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-11-08T17:22:00Z",
    "deadline": "2026-11-11",
@@ -5398,7 +5512,8 @@
    "url": "https://ilan.memurlar.net/ilan/86927/sakarya-karasu-karsas-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-06T22:49:00Z",
    "deadline": "2026-11-11",
@@ -5449,7 +5564,9 @@
    "url": "https://ilan.memurlar.net/ilan/86923/izmir-izenerji-12-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-06T22:39:00Z",
    "deadline": "2026-11-11",
@@ -5501,7 +5618,8 @@
    "url": "https://ilan.memurlar.net/ilan/86920/edirne-enez-belediyesi-10-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-06T22:29:00Z",
    "deadline": "2026-11-09",
@@ -5518,7 +5636,8 @@
    "url": "https://ilan.memurlar.net/ilan/86919/adana-ceyhan-sydv-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "https://ilan.memurlar.net/ilan/86919/adana-ceyhan-sydv-1-isci-alacak.html"
    ],
    "published": "2026-11-06T22:26:00Z",
    "deadline": "2026-11-11",
@@ -5535,7 +5654,8 @@
    "url": "https://ilan.memurlar.net/ilan/86918/adana-saricam-sydv-gecici-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-06T22:23:00Z",
    "deadline": "2026-11-10",
@@ -5584,7 +5704,8 @@
    "url": "https://www.kamuilantakvimi.com/haber/adalet-bakanligi-15-bin-personel-alimi-sonuclari-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-11-06T11:42:00Z",
    "deadline": null,
@@ -5650,7 +5771,8 @@
    "sources": [
     "Memurlar.net",
     "İşin Olsa",
-    "kpss.digital"
+    "kpss.digital",
+    "https://ilan.memurlar.net/ilan/86913/bozkoy-belediyesi-1-irfaiye-eri-alacak.html"
    ],
    "published": "2026-11-05T23:10:00Z",
    "deadline": "2026-12-23",
@@ -5682,7 +5804,8 @@
    "url": "https://ilan.memurlar.net/ilan/86911/sakarya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-05T22:50:00Z",
    "deadline": "2026-11-20",
@@ -5891,7 +6014,8 @@
    "sources": [
     "Memurlar.net",
     "İşin Olsa",
-    "kpss.digital"
+    "kpss.digital",
+    "Memurlar.Net"
    ],
    "published": "2026-11-04T21:50:00Z",
    "deadline": "2026-12-23",
@@ -5957,7 +6081,8 @@
    "url": "https://www.isinolsa.com/turkseker-42-personel-alacak-70-kpss-ile-12-ilde-istihdam/",
    "source": "İşin Olsa",
    "sources": [
-    "İşin Olsa"
+    "İşin Olsa",
+    "İşinOlsa"
    ],
    "published": "2026-11-04T21:08:00Z",
    "deadline": "2026-11-15",
@@ -5989,7 +6114,8 @@
    "url": "https://ilan.memurlar.net/ilan/86892/sivas-sizirbelsan-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-04T00:06:00Z",
    "deadline": "2026-11-09",
@@ -6006,7 +6132,8 @@
    "url": "https://ilan.memurlar.net/ilan/86891/sakarya-tarakli-belediyesi-gecici-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-04T00:03:00Z",
    "deadline": "2026-11-07",
@@ -6023,7 +6150,8 @@
    "url": "https://ilan.memurlar.net/ilan/86889/mersin-buyuksehir-belediyesi-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-03T23:59:00Z",
    "deadline": "2026-11-11",
@@ -6040,7 +6168,8 @@
    "url": "https://ilan.memurlar.net/ilan/86888/izmir-buca-imar-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:52:00Z",
    "deadline": "2026-11-08",
@@ -6057,7 +6186,8 @@
    "url": "https://ilan.memurlar.net/ilan/86887/izmir-bakircay-madencilik-16-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:49:00Z",
    "deadline": "2026-11-09",
@@ -6074,7 +6204,8 @@
    "url": "https://ilan.memurlar.net/ilan/86886/istanbul-personel-yonetim-as-49-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:46:00Z",
    "deadline": "2026-11-06",
@@ -6091,7 +6222,8 @@
    "url": "https://ilan.memurlar.net/ilan/86885/aksaray-gulagac-belediyesi-gecici-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-03T23:43:00Z",
    "deadline": "2026-11-09",
@@ -6125,7 +6257,10 @@
    "url": "https://ilan.memurlar.net/ilan/86883/kayseri-falahiye-imar-gecici-1-isci-alacak.html?amp=1",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net",
+    "ilan.memurlar.net",
+    "milligazete.com.tr"
    ],
    "published": "2026-11-03T23:37:00Z",
    "deadline": "2026-11-06",
@@ -6142,7 +6277,8 @@
    "url": "https://ilan.memurlar.net/ilan/86882/edirne-enez-belediyesi-10-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:34:00Z",
    "deadline": "2026-11-09",
@@ -6193,7 +6329,8 @@
    "url": "https://ilan.memurlar.net/ilan/86880/adana-ceyhan-sydv-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-11-03T23:31:00Z",
    "deadline": "2026-11-11",
@@ -6244,7 +6381,8 @@
    "url": "https://ilan.memurlar.net/ilan/86878/manisa-besot-6-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:25:00Z",
    "deadline": null,
@@ -6261,7 +6399,8 @@
    "url": "https://ilan.memurlar.net/ilan/86877/canakkale-basiskele-kentsel-donusum-gecici-12-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:22:00Z",
    "deadline": "2026-11-05",
@@ -6296,7 +6435,8 @@
    "url": "https://ilan.memurlar.net/ilan/86875/aydin-yenipazar-belediyesi-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-03T23:16:00Z",
    "deadline": "2026-11-05",
@@ -6452,7 +6592,8 @@
    "url": "https://ilan.memurlar.net/ilan/86868/sile-belediyesi-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-02T23:30:00Z",
    "deadline": "2026-11-06",
@@ -6469,7 +6610,8 @@
    "url": "https://ilan.memurlar.net/ilan/86867/kayseri-felahiye-imar-1-isci-alacak.html?amp=1",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-02T23:27:00Z",
    "deadline": null,
@@ -6520,7 +6662,8 @@
    "url": "https://ilan.memurlar.net/ilan/86864/canakkale-basiskele-kentsel-donusum-gecici-12-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-02T23:18:00Z",
    "deadline": null,
@@ -6539,7 +6682,8 @@
    "sources": [
     "Memurlar.net",
     "isinolsa.com",
-    "guncelantalya.com"
+    "guncelantalya.com",
+    "ilan.memurlar.net"
    ],
    "published": "2026-11-02T23:15:00Z",
    "deadline": "2026-11-06",
@@ -6571,7 +6715,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/milli-savunma-bakanligi-bando-sinifi-muvazzaf-astsubay-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-11-02T22:28:00Z",
    "deadline": "2026-11-23",
@@ -6704,7 +6849,8 @@
    "url": "https://ilan.memurlar.net/ilan/86856/izmir-demokrasi-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T22:20:00Z",
    "deadline": "2026-11-16",
@@ -6721,7 +6867,8 @@
    "url": "https://ilan.memurlar.net/ilan/86855/izmir-katip-celebi-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T22:10:00Z",
    "deadline": "2026-11-16",
@@ -6738,7 +6885,8 @@
    "url": "https://ilan.memurlar.net/ilan/86854/yildiz-teknik-universitesi-2-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T22:02:00Z",
    "deadline": "2026-12-01",
@@ -6755,7 +6903,8 @@
    "url": "https://ilan.memurlar.net/ilan/86853/mimar-sinan-guzel-sanatlar-universitesi-1-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:55:00Z",
    "deadline": "2026-11-16",
@@ -6772,7 +6921,8 @@
    "url": "https://ilan.memurlar.net/ilan/86852/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:46:00Z",
    "deadline": "2026-12-06",
@@ -6787,7 +6937,8 @@
    "url": "https://ilan.memurlar.net/ilan/86851/aydin-adnan-menderes-universitesi-8-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:33:00Z",
    "deadline": "2026-11-06",
@@ -6804,7 +6955,8 @@
    "url": "https://ilan.memurlar.net/ilan/86850/jandarma-ve-sahil-guvenlik-akademisi-baskanligi-30-memur-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:23:00Z",
    "deadline": "2026-11-16",
@@ -6819,7 +6971,8 @@
    "url": "https://ilan.memurlar.net/ilan/86849/yok-5-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-11-01T21:13:00Z",
    "deadline": "2026-11-16",
@@ -6920,7 +7073,8 @@
    "url": "https://ilan.memurlar.net/ilan/86842/bogazici-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-29T21:44:00Z",
    "deadline": "2026-11-13",
@@ -6954,7 +7108,8 @@
    "url": "https://ilan.memurlar.net/ilan/86840/nukleer-duzenleme-kurumu-8-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-29T21:26:00Z",
    "deadline": "2026-11-23",
@@ -7041,7 +7196,8 @@
     "Memurlar.net",
     "isinolsa.com",
     "timeturk.com",
-    "kpss.digital"
+    "kpss.digital",
+    "Memurlar.Net"
    ],
    "published": "2026-10-28T21:04:00Z",
    "deadline": "2026-12-11",
@@ -7092,7 +7248,8 @@
    "url": "https://ilan.memurlar.net/ilan/86834/mersin-buyuksehir-belediyesi-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-27T22:58:00Z",
    "deadline": "2026-10-30",
@@ -7195,7 +7352,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "kpss.digital"
+    "kpss.digital",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-27T22:00:00Z",
    "deadline": "2026-11-11",
@@ -7267,7 +7425,8 @@
     "Memurlar.net",
     "Karşıyaka Belediyesi",
     "isinolsa.com",
-    "kpss.digital"
+    "kpss.digital",
+    "Memurlar.Net"
    ],
    "published": "2026-10-26T22:20:00Z",
    "deadline": "2026-12-02",
@@ -7286,7 +7445,8 @@
    "sources": [
     "Memurlar.net",
     "pusulahaber.com.tr",
-    "kpss.digital"
+    "kpss.digital",
+    "Memurlar.Net"
    ],
    "published": "2026-10-26T22:10:00Z",
    "deadline": "2026-12-18",
@@ -7324,7 +7484,8 @@
    "sources": [
     "Memurlar.net",
     "isinolsa.com",
-    "kpss.digital"
+    "kpss.digital",
+    "Memurlar.Net"
    ],
    "published": "2026-10-26T21:47:00Z",
    "deadline": "2026-12-11",
@@ -7450,7 +7611,8 @@
    "url": "https://ilan.memurlar.net/ilan/86812/nevsehir-haci-bektas-veli-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-10-25T21:50:00Z",
    "deadline": "2026-11-09",
@@ -7518,7 +7680,8 @@
    "url": "https://ilan.memurlar.net/ilan/86809/dokuz-eylul-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-25T21:20:00Z",
    "deadline": "2026-11-10",
@@ -7569,7 +7732,8 @@
    "url": "https://ilan.memurlar.net/ilan/86805/istanbul-bilisim-akilli-kent-teknolojileri-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-23T21:36:00Z",
    "deadline": "2026-10-30",
@@ -7586,7 +7750,8 @@
    "url": "https://ilan.memurlar.net/ilan/86804/istanbul-personel-yonetim-as-24-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-23T21:33:00Z",
    "deadline": "2026-10-28",
@@ -7654,7 +7819,8 @@
    "url": "https://ilan.memurlar.net/ilan/86798/istanbul-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-22T22:25:00Z",
    "deadline": "2026-11-06",
@@ -7671,7 +7837,8 @@
    "url": "https://ilan.memurlar.net/ilan/86795/cankiri-karatekin-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-22T21:59:00Z",
    "deadline": "2026-11-08",
@@ -7720,7 +7887,8 @@
    "url": "https://www.isinolsa.com/pdf-ilan/adiyaman-universitesi-10-ogretim-uyesi-alimi-son-basvuru-07-11-2026/",
    "source": "İşin Olsa",
    "sources": [
-    "İşin Olsa"
+    "İşin Olsa",
+    "İşinOlsa"
    ],
    "published": "2026-10-22T21:33:00Z",
    "deadline": "2026-11-07",
@@ -7756,7 +7924,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "Memurlar.Net"
    ],
    "published": "2026-10-22T21:29:00Z",
    "deadline": "2026-11-06",
@@ -7790,7 +7959,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "https://ilan.memurlar.net/ilan/86791/kultur-ve-turizm-bakanligi-162-sozlesmeli-personel-alacak.html"
    ],
    "published": "2026-10-22T21:19:00Z",
    "deadline": "2026-11-16",
@@ -7805,7 +7975,8 @@
    "url": "https://ilan.memurlar.net/ilan/86790/kahramanmaras-sutcu-imam-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-22T21:09:00Z",
    "deadline": null,
@@ -7826,7 +7997,8 @@
     "izmir.bel.tr",
     "Yeni Asır",
     "isinolsa.com",
-    "yeniasir.com.tr"
+    "yeniasir.com.tr",
+    "Memurlar.Net"
    ],
    "published": "2026-10-22T21:03:00Z",
    "deadline": "2026-12-04",
@@ -7847,7 +8019,9 @@
     "İşin Olsa",
     "kpss.digital",
     "isinolsa.com",
-    "Manisa Aktif Haber"
+    "Manisa Aktif Haber",
+    "Memurlar.Net",
+    "manisakulishaber.com"
    ],
    "published": "2026-10-21T22:25:00Z",
    "deadline": "2026-12-11",
@@ -7864,7 +8038,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/tarim-ve-orman-bakanligi-13-sozlesmeli-bilisim-personeli-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-21T22:15:00Z",
    "deadline": "2026-11-06",
@@ -7879,7 +8054,8 @@
    "url": "https://ilan.memurlar.net/ilan/86784/bogazici-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-21T21:50:00Z",
    "deadline": "2026-11-05",
@@ -7896,7 +8072,8 @@
    "url": "https://ilan.memurlar.net/ilan/86783/bolu-abant-izzet-baysal-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-21T21:40:00Z",
    "deadline": "2026-11-06",
@@ -7914,7 +8091,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "Memurlar.Net"
    ],
    "published": "2026-10-21T21:30:00Z",
    "deadline": "2026-11-05",
@@ -7931,7 +8109,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/strateji-ve-butce-baskanligi-7-sozlesmeli-bilisim-personeli-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-21T21:10:00Z",
    "deadline": "2026-11-05",
@@ -7965,7 +8144,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "kpss.digital"
+    "kpss.digital",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-20T21:45:00Z",
    "deadline": "2026-12-04",
@@ -7982,7 +8162,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/roketsan-itfaiye-eri-alimi-basvuru-sartlari",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "https://www.kamuilantakvimi.com/ilanlar/roketsan-itfaiye-eri-alimi-basvuru-sartlari"
    ],
    "published": "2026-10-20T21:00:00Z",
    "deadline": "2026-12-31",
@@ -8000,7 +8181,8 @@
    "url": "https://ilan.memurlar.net/ilan/86772/tekirdag-tekdas-6-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-20T20:36:00Z",
    "deadline": null,
@@ -8034,7 +8216,8 @@
    "url": "https://ilan.memurlar.net/ilan/86769/igdir-halfeli-belediyesi-9-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-20T20:22:00Z",
    "deadline": null,
@@ -8136,7 +8319,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/akdeniz-universitesi-29-ogretim-elemani-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-19T21:40:00Z",
    "deadline": "2026-11-05",
@@ -8202,7 +8386,8 @@
    "url": "https://ilan.memurlar.net/ilan/86761/kocaeli-derince-personel-anonim-gecici-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-19T19:58:00Z",
    "deadline": null,
@@ -8219,7 +8404,8 @@
    "url": "https://ilan.memurlar.net/ilan/86750/izmir-bakircay-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-18T22:15:00Z",
    "deadline": "2026-11-02",
@@ -8289,7 +8475,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/kamu-gozetimi-muhasebe-ve-denetim-standartlari-kurumu-13-uzman-yardimcisi-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-18T21:35:00Z",
    "deadline": "2026-11-02",
@@ -8315,7 +8502,8 @@
     "Memurlar.net",
     "Yeni Bakış Haber",
     "kpss.digital",
-    "yenibakishaber.com"
+    "yenibakishaber.com",
+    "İşinOlsa"
    ],
    "first_seen": "2026-11-12T17:05:09Z"
   },
@@ -8325,7 +8513,8 @@
    "url": "https://ilan.memurlar.net/ilan/86740/ardahan-il-ozel-idaresi-gecici-5-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-16T01:52:00Z",
    "deadline": "2026-10-21",
@@ -8376,7 +8565,8 @@
    "url": "https://ilan.memurlar.net/ilan/86737/tekirdag-buyuksehir-belediyesi-9-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-16T01:43:00Z",
    "deadline": "2026-10-18",
@@ -8410,7 +8600,8 @@
    "url": "https://ilan.memurlar.net/ilan/86733/mugla-buyuksehir-belediyesi-9-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-16T01:31:00Z",
    "deadline": "2026-10-21",
@@ -8461,7 +8652,8 @@
    "url": "https://ilan.memurlar.net/ilan/86728/istanbul-esenler-belediyesi-50-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-16T01:18:00Z",
    "deadline": "2026-10-18",
@@ -8529,7 +8721,8 @@
    "url": "https://ilan.memurlar.net/ilan/86723/istanbul-bakirkoy-personel-hizmetleri-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-16T01:03:00Z",
    "deadline": "2026-10-19",
@@ -8546,7 +8739,8 @@
    "url": "https://ilan.memurlar.net/ilan/86722/kocaeli-saglik-ve-teknoloji-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-15T22:15:00Z",
    "deadline": "2026-10-30",
@@ -8580,7 +8774,8 @@
    "url": "https://ilan.memurlar.net/ilan/86714/inonu-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-14T22:05:00Z",
    "deadline": "2026-10-29",
@@ -8650,7 +8845,8 @@
    "url": "https://ilan.memurlar.net/ilan/86710/aksaray-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-10-14T21:18:00Z",
    "deadline": "2026-10-29",
@@ -8667,7 +8863,8 @@
    "url": "https://ilan.memurlar.net/ilan/86702/duzce-universitesi-153-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-13T21:15:00Z",
    "deadline": "2026-10-28",
@@ -8701,7 +8898,8 @@
    "url": "https://ilan.memurlar.net/ilan/86697/istanbul-beltas-13-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-12T22:47:00Z",
    "deadline": "2026-10-20",
@@ -8735,7 +8933,8 @@
    "url": "https://ilan.memurlar.net/ilan/86695/istanbul-teknik-universitesi-25-sozlesmeli-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-12T21:35:00Z",
    "deadline": "2026-10-27",
@@ -8807,7 +9006,8 @@
    "url": "https://ilan.memurlar.net/ilan/86693/necmettin-erbakan-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-12T21:10:00Z",
    "deadline": "2026-10-27",
@@ -8825,7 +9025,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "kpss.digital"
+    "kpss.digital",
+    "Memurlar.Net"
    ],
    "published": "2026-10-11T22:15:00Z",
    "deadline": "2026-11-19",
@@ -8894,7 +9095,8 @@
    "url": "https://ilan.memurlar.net/ilan/86686/istanbul-kalkinma-ajansi-5-uzman-personel-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-11T21:37:00Z",
    "deadline": "2026-11-22",
@@ -8911,7 +9113,8 @@
    "url": "https://ilan.memurlar.net/ilan/86682/ardahan-hanak-belediyesi-2-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-09T22:01:00Z",
    "deadline": null,
@@ -8962,7 +9165,8 @@
    "url": "https://ilan.memurlar.net/ilan/86678/osmaniye-yarbasi-personel-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-09T21:48:00Z",
    "deadline": null,
@@ -9013,7 +9217,8 @@
    "url": "https://ilan.memurlar.net/ilan/86672/hatay-erzin-belediyesi-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-09T21:32:00Z",
    "deadline": null,
@@ -9062,7 +9267,8 @@
    "url": "https://ilan.memurlar.net/ilan/86668/bandirma-onyedi-eylul-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-08T22:05:00Z",
    "deadline": "2026-10-23",
@@ -9096,7 +9302,8 @@
    "url": "https://www.kamuilantakvimi.com/ilanlar/savunma-sanayii-baskanligi-22-uzman-yardimcisi-alimi-2026",
    "source": "Kamu İlan Takvimi",
    "sources": [
-    "Kamu İlan Takvimi"
+    "Kamu İlan Takvimi",
+    "kamuilantakvimi.com"
    ],
    "published": "2026-10-08T21:08:00Z",
    "deadline": "2026-10-26",
@@ -9111,7 +9318,8 @@
    "url": "https://ilan.memurlar.net/ilan/86662/malatya-hekimhan-taahhut-insaat-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-07T21:52:00Z",
    "deadline": "2026-10-14",
@@ -9128,7 +9336,8 @@
    "url": "https://ilan.memurlar.net/ilan/86661/manisa-sehzadeler-sydv-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-07T21:49:00Z",
    "deadline": "2026-10-12",
@@ -9177,7 +9386,8 @@
    "url": "https://ilan.memurlar.net/ilan/86653/siirt-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-06T21:50:00Z",
    "deadline": "2026-10-21",
@@ -9260,7 +9470,8 @@
    "url": "https://ilan.memurlar.net/ilan/86645/hatay-erzin-belediyesi-1-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-10-05T22:29:00Z",
    "deadline": "2026-10-14",
@@ -9277,7 +9488,8 @@
    "url": "https://ilan.memurlar.net/ilan/86642/denizli-buyuksehir-belediyesi-4-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-05T22:23:00Z",
    "deadline": "2026-10-14",
@@ -9329,7 +9541,8 @@
    "source": "Memurlar.net",
    "sources": [
     "Memurlar.net",
-    "kpss.digital"
+    "kpss.digital",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-01T22:40:00Z",
    "deadline": "2026-11-04",
@@ -9363,7 +9576,8 @@
    "url": "https://ilan.memurlar.net/ilan/86611/suleyman-demirel-universitesi-ogretim-uyesi-alim-ilani.html?amp=1",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-01T22:22:00Z",
    "deadline": "2026-10-16",
@@ -9397,7 +9611,8 @@
    "url": "https://ilan.memurlar.net/ilan/86604/van-yuzuncu-yil-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-01T21:26:00Z",
    "deadline": "2026-10-16",
@@ -9414,7 +9629,8 @@
    "url": "https://ilan.memurlar.net/ilan/86603/balikesir-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-10-01T21:16:00Z",
    "deadline": "2026-10-16",
@@ -9431,7 +9647,8 @@
    "url": "https://ilan.memurlar.net/ilan/86602/cankiri-karatekin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-10-01T21:06:00Z",
    "deadline": "2026-10-16",
@@ -9499,7 +9716,8 @@
    "url": "https://ilan.memurlar.net/ilan/86589/isparta-uygulamali-bilimler-universitesi-ogretim-uyesi-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-09-29T21:55:00Z",
    "deadline": "2026-10-14",
@@ -9516,7 +9734,8 @@
    "url": "https://ilan.memurlar.net/ilan/86580/denizli-buyuksehir-belediyesi-8-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-09-29T20:12:00Z",
    "deadline": "2026-10-14",
@@ -9550,7 +9769,8 @@
    "url": "https://ilan.memurlar.net/ilan/86576/igdir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net İlan"
    ],
    "published": "2026-09-28T21:40:00Z",
    "deadline": "2026-10-13",
@@ -9567,7 +9787,8 @@
    "url": "https://ilan.memurlar.net/ilan/86570/adana-imar-3-isci-alacak.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-09-28T21:02:00Z",
    "deadline": "2026-11-04",
@@ -9601,7 +9822,8 @@
    "url": "https://ilan.memurlar.net/ilan/86559/hatay-mustafa-kemal-universitesi-ogretim-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.net İlan"
    ],
    "published": "2026-09-27T22:45:00Z",
    "deadline": "2026-10-28",
@@ -9635,7 +9857,8 @@
    "url": "https://ilan.memurlar.net/ilan/86557/balikesir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-09-27T22:30:00Z",
    "deadline": null,
@@ -9789,7 +10012,8 @@
    "url": "https://ilan.memurlar.net/ilan/86469/",
    "source": "Memurlar.net",
    "sources": [
-    "Memurlar.net"
+    "Memurlar.net",
+    "ilan.memurlar.net"
    ],
    "published": "2026-09-21T22:05:00Z",
    "deadline": "2026-11-02",
@@ -9940,7 +10164,8 @@
    "source": "Gerede Belediyesi",
    "sources": [
     "Gerede Belediyesi",
-    "Memurlar.net"
+    "Memurlar.net",
+    "Memurlar.Net"
    ],
    "published": "2026-09-14T22:11:00Z",
    "deadline": "2026-10-22",
