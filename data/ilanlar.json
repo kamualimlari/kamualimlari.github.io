@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T21:26:37Z",
- "count": 621,
+ "updated": "2026-12-06T22:25:38Z",
+ "count": 623,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,38 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "ed5fe7aafbe2",
+   "title": "Gebze Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87179/gebze-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-06T21:44:00Z",
+   "deadline": "2026-12-21",
+   "first_seen": "2026-12-06T22:25:38Z",
+   "summary": "Gebze Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 21.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "41"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "a3dc81fc6249",
+   "title": "Akdeniz Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87178/akdeniz-universitesi-ogretim-uyesi-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-06T21:36:00Z",
+   "deadline": "2026-12-21",
+   "first_seen": "2026-12-06T22:25:39Z",
+   "summary": "Akdeniz Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 21.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Eğitim"
+  },
   {
    "id": "4878fd5097ea",
    "title": "Tarım ve Orman Bakanlığı 24 Uzman Yardımcısı Alacak",
@@ -11000,6 +11032,7 @@
   "87160",
   "87161",
   "87163",
-  "87177"
+  "87177",
+  "87180"
  ]
 }
