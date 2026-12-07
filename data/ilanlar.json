@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T21:35:41Z",
- "count": 633,
+ "updated": "2026-12-07T22:37:53Z",
+ "count": 637,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,70 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "c3a409facbcb",
+   "title": "Bozköy Belediyesi 1 Zabıta Memuru Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87196/bozkoy-belediyesi-1-zabita-memuru-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T22:25:00Z",
+   "deadline": "2027-01-20",
+   "first_seen": "2026-12-07T22:37:54Z",
+   "summary": "Bozköy Belediyesi 1 Zabıta Memuru Alacak. İlan Memurlar.net'te 08.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 20.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "51"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "977e315be1b1",
+   "title": "Sivas Bilim ve Teknoloji Üniversitesi 2 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/87194/sivas-bilim-ve-teknoloji-universitesi-2-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T22:05:00Z",
+   "deadline": "2026-12-22",
+   "first_seen": "2026-12-07T22:37:55Z",
+   "summary": "Sivas Bilim ve Teknoloji Üniversitesi 2 sözleşmeli personel alacak. İlan Memurlar.net'te 08.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 22.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "58"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "36cd4f2634e0",
+   "title": "TCDD İşletmesi Genel Müdürlüğü 3 Müfettiş Yardımcısı Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87193/tcdd-isletmesi-genel-mudurlugu-3-mufettis-yardimcisi-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T21:55:00Z",
+   "deadline": "2027-01-08",
+   "first_seen": "2026-12-07T22:37:56Z",
+   "summary": "TCDD İşletmesi Genel Müdürlüğü 3 Müfettiş Yardımcısı Alacak. İlan Memurlar.net'te 08.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 08.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "445bca37a878",
+   "title": "Kültür ve Turizm Bakanlığı 6 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/87192/kultur-ve-turizm-bakanligi-6-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T21:42:00Z",
+   "deadline": "2026-12-30",
+   "first_seen": "2026-12-07T22:37:57Z",
+   "summary": "Kültür ve Turizm Bakanlığı 6 sözleşmeli personel alacak. İlan Memurlar.net'te 08.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 30.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
   {
    "id": "12d606cffb05",
    "title": "Bursa Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
@@ -11205,6 +11269,7 @@
   "87163",
   "87177",
   "87180",
-  "87191"
+  "87191",
+  "87195"
  ]
 }
