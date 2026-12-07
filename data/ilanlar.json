@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T20:27:23Z",
- "count": 623,
+ "updated": "2026-12-07T21:35:41Z",
+ "count": 633,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,177 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "12d606cffb05",
+   "title": "Bursa Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87190/bursa-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T21:24:00Z",
+   "deadline": "2026-12-22",
+   "first_seen": "2026-12-07T21:35:42Z",
+   "summary": "Bursa Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 08.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 22.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "16"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "c32c0127a738",
+   "title": "Alanya Alaaddin Keykubat Üniversitesi 23 Sözleşmeli Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87189/alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T21:12:00Z",
+   "deadline": "2026-12-22",
+   "first_seen": "2026-12-07T21:35:43Z",
+   "summary": "Alanya Alaaddin Keykubat Üniversitesi 23 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 08.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 22.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "07"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "1384a883db5f",
+   "title": "Kayseri Kay-Tur 9 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87188/kayseri-kay-tur-9-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T20:42:00Z",
+   "deadline": "2026-12-15",
+   "first_seen": "2026-12-07T21:35:43Z",
+   "summary": "Kayseri Kay-Tur 9 İşçi Alacak. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 15.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "38"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "6f542f063960",
+   "title": "Tekirdağ Saraykent Turizm 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87187/tekirdag-saraykent-turizm-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T20:39:00Z",
+   "deadline": null,
+   "first_seen": "2026-12-07T21:35:44Z",
+   "summary": "Tekirdağ Saraykent Turizm 1 İşçi Alacak. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "59",
+    "66"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "55a11fb0da5a",
+   "title": "Kırklareli Pınarhisar Belediyesi 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87186/kirklareli-pinarhisar-belediyesi-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T20:36:00Z",
+   "deadline": "2026-12-14",
+   "first_seen": "2026-12-07T21:35:45Z",
+   "summary": "Kırklareli Pınarhisar Belediyesi 1 İşçi Alacak. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "39"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "28edf59e6e16",
+   "title": "İstanbul Bilişim Akıllı Kent Teknolojileri 5 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87185/istanbul-bilisim-akilli-kent-teknolojileri-5-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T20:33:00Z",
+   "deadline": "2026-12-12",
+   "first_seen": "2026-12-07T21:35:46Z",
+   "summary": "İstanbul Bilişim Akıllı Kent Teknolojileri 5 İşçi Alacak. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 12.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "34"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "fc0de4901268",
+   "title": "Antalya Elmalı SYDV Geçici 4 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87184/antalya-elmali-sydv-gecici-4-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T20:32:00Z",
+   "deadline": "2026-12-15",
+   "first_seen": "2026-12-07T21:35:47Z",
+   "summary": "Antalya Elmalı SYDV Geçici 4 İşçi Alacak. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 15.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "07"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "e166ae27eb53",
+   "title": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87183/denizli-buyuksehir-belediyesi-50-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T20:29:00Z",
+   "deadline": "2026-12-19",
+   "first_seen": "2026-12-07T21:35:47Z",
+   "summary": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 19.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "20"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "05a686e72e5f",
+   "title": "Kocaeli Darıca Kent İnşaat 3 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87182/kocaeli-darica-kent-insaat-3-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T20:26:00Z",
+   "deadline": "2026-12-09",
+   "first_seen": "2026-12-07T21:35:48Z",
+   "summary": "Kocaeli Darıca Kent İnşaat 3 İşçi Alacak. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 09.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "41"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "e375f09e8170",
+   "title": "Konya Beyşehir SYDV 7 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87181/konya-beysehir-sydv-7-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-07T20:23:00Z",
+   "deadline": "2026-12-14",
+   "first_seen": "2026-12-07T21:35:49Z",
+   "summary": "Konya Beyşehir SYDV 7 İşçi Alacak. İlan Memurlar.net'te 07.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "42"
+   ],
+   "category": "İşçi"
+  },
   {
    "id": "ed5fe7aafbe2",
    "title": "Gebze Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
@@ -11033,6 +11204,7 @@
   "87161",
   "87163",
   "87177",
-  "87180"
+  "87180",
+  "87191"
  ]
 }
