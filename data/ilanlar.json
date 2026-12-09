@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T21:24:19Z",
- "count": 640,
+ "updated": "2026-12-09T22:43:52Z",
+ "count": 645,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,91 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "e4fee67ab4a3",
+   "title": "Sinop Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87206/sinop-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-09T22:30:00Z",
+   "deadline": "2026-12-24",
+   "first_seen": "2026-12-09T22:43:53Z",
+   "summary": "Sinop Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 10.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 24.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "57"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "85147a183203",
+   "title": "Alanya Alaaddin Keykubat Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87204/alanya-alaaddin-keykubat-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-09T22:10:00Z",
+   "deadline": "2026-12-24",
+   "first_seen": "2026-12-09T22:43:54Z",
+   "summary": "Alanya Alaaddin Keykubat Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 10.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 24.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "07"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "b22abe891cdc",
+   "title": "Nükleer Düzenleme Kurumu 14 Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87203/nukleer-duzenleme-kurumu-14-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-09T22:00:00Z",
+   "deadline": "2026-12-31",
+   "first_seen": "2026-12-09T22:43:55Z",
+   "summary": "Nükleer Düzenleme Kurumu 14 Personel Alacak. İlan Memurlar.net'te 10.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 31.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "06"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "1ca7eae36692",
+   "title": "İstanbul Sağlık ve Sosyal Bilimler Meslek Yüksekokulu Öğretim Elemanı Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87202/istanbul-saglik-ve-sosyal-bilimler-meslek-yuksekokulu-ogretim-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-09T21:51:00Z",
+   "deadline": "2026-12-24",
+   "first_seen": "2026-12-09T22:43:55Z",
+   "summary": "İstanbul Sağlık ve Sosyal Bilimler Meslek Yüksekokulu Öğretim Elemanı Alım İlanı. İlan Memurlar.net'te 10.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 24.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "34"
+   ],
+   "category": "Sağlık"
+  },
+  {
+   "id": "127caf32390f",
+   "title": "Bursa Teknik Üniversitesi 2 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/87201/bursa-teknik-universitesi-2-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-09T21:41:00Z",
+   "deadline": "2026-12-28",
+   "first_seen": "2026-12-09T22:43:56Z",
+   "summary": "Bursa Teknik Üniversitesi 2 sözleşmeli personel alacak. İlan Memurlar.net'te 10.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 28.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "16"
+   ],
+   "category": "Eğitim"
+  },
   {
    "id": "674fb7020c26",
    "title": "Munzur Üniversitesi 10 sözleşmeli personel alacak",
@@ -11318,6 +11403,7 @@
   "87180",
   "87191",
   "87195",
-  "87198"
+  "87198",
+  "87205"
  ]
 }
