@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T14:48:19Z",
- "count": 645,
+ "updated": "2026-12-10T16:05:13Z",
+ "count": 658,
  "provinces": [
   {
    "plaka": "01",
@@ -351,6 +351,23 @@
    "category": "Eğitim"
   },
   {
+   "id": "160528f4be90",
+   "title": "Kocaeli Sağlık ve Teknoloji Üniversitesi öğretim üyesi ve öğretim elemanı alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/87205/kocaeli-saglik-ve-teknoloji-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "source": "Memurlar.Net",
+   "sources": [
+    "Memurlar.Net"
+   ],
+   "published": "2026-12-09T22:20:00Z",
+   "deadline": "2026-12-24",
+   "first_seen": "2026-12-10T07:30:00Z",
+   "summary": "Kocaeli Sağlık ve Teknoloji Üniversitesi (Başiskele) profesör, doçent, doktor öğretim üyesi ve araştırma görevlisi kadrolarına alım yapacak; kadro sayısı ilanda belirtilmemiş. Başvuru süresi Resmi Gazete'deki yayından itibaren 15 gündür, son gün 24 Aralık 2026. Profesör ve doçent adayları Personel Daire Başkanlığı'na, doktor öğretim üyesi adayları ilgili dekanlığa başvurur.",
+   "provinces": [
+    "41"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "85147a183203",
    "title": "Alanya Alaaddin Keykubat Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://ilan.memurlar.net/ilan/87204/alanya-alaaddin-keykubat-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
@@ -466,6 +483,38 @@
    "category": "Eğitim"
   },
   {
+   "id": "c185fb452b90",
+   "title": "Kara Kuvvetleri Komutanlığı 2026/5 dönem uzman erbaş alımı yapacak",
+   "url": "https://www.kamuilantakvimi.com/ilanlar/kara-kuvvetleri-2026-5-donem-uzman-erbas-alimi",
+   "source": "Kamu İlan Takvimi",
+   "sources": [
+    "Kamu İlan Takvimi",
+    "Karaman Haber Al"
+   ],
+   "published": "2026-12-08T21:00:00Z",
+   "deadline": "2026-12-28",
+   "first_seen": "2026-12-10T11:30:00Z",
+   "summary": "Millî Savunma Bakanlığı Kara Kuvvetleri Komutanlığı 2026/5 dönem uzman erbaş alımı yapıyor. Başvuru 9 Aralık 2026'da başladı, son başvuru 28 Aralık 2026 saat 23.59; sınav ücreti 250 TL ve son ödeme 29 Aralık 2026 saat 23.30. Başvuru, e-Devlet girişiyle MSB Personel Temin sisteminden (personeltemin.msb.gov.tr) çevrimiçi yapılır. Kadro sayısı kaynaklarda belirtilmemiş; ayrıntılar resmî ilan kılavuzunda. Piyade/Komando branşı için en az ilkokul, genel sınıflar için en az lise mezunu olmak aranıyor; KPSS şartı yok, erkek ve T.C. vatandaşı olmak gerekiyor.",
+   "provinces": [],
+   "category": "Güvenlik"
+  },
+  {
+   "id": "7e9fb044c24b",
+   "title": "Kara Kuvvetleri Komutanlığı 2026/3 dönem sözleşmeli er alımı yapacak",
+   "url": "https://www.kamuilantakvimi.com/ilanlar/kara-kuvvetleri-komutanligi-2026-3-donem-sozlesmeli-er-alimi",
+   "source": "Kamu İlan Takvimi",
+   "sources": [
+    "Kamu İlan Takvimi",
+    "Karaman Haber Al"
+   ],
+   "published": "2026-12-08T21:00:00Z",
+   "deadline": "2026-12-28",
+   "first_seen": "2026-12-10T11:30:00Z",
+   "summary": "Millî Savunma Bakanlığı Kara Kuvvetleri Komutanlığı 2026/3 dönem sözleşmeli er alımı yapıyor. Başvuru 9 Aralık 2026'da başladı, son başvuru 28 Aralık 2026 saat 23.59; sınav ücreti 250 TL ve son ödeme 29 Aralık 2026 saat 23.30. Başvuru, e-Devlet girişiyle MSB Personel Temin sisteminden (personeltemin.msb.gov.tr) çevrimiçi yapılır. Kadro sayısı kaynaklarda belirtilmemiş; ayrıntılar resmî ilan kılavuzunda. En az ilköğretim mezunu olmak aranıyor; KPSS puanı aranmıyor.",
+   "provinces": [],
+   "category": "Güvenlik"
+  },
+  {
    "id": "c3a409facbcb",
    "title": "Bozköy Belediyesi 1 Zabıta Memuru Alacak",
    "url": "https://ilan.memurlar.net/ilan/87196/bozkoy-belediyesi-1-zabita-memuru-alacak.html",
@@ -527,6 +576,24 @@
    "first_seen": "2026-12-07T22:37:57Z",
    "summary": "Kültür ve Turizm Bakanlığı 6 sözleşmeli personel alacak. İlan Memurlar.net'te 08.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 30.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
    "provinces": [],
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "e6a307dd8220",
+   "title": "Kültür ve Turizm Bakanlığı 6 sözleşmeli restoratör alacak",
+   "url": "https://ilan.memurlar.net/ilan/87192/kultur-ve-turizm-bakanligi-6-sozlesmeli-restorator-alacak.html",
+   "source": "Memurlar.Net",
+   "sources": [
+    "Memurlar.Net"
+   ],
+   "published": "2026-12-07T21:42:00Z",
+   "deadline": "2026-12-30",
+   "first_seen": "2026-12-10T07:30:00Z",
+   "summary": "Kültür ve Turizm Bakanlığı 4/B kapsamında 6 sözleşmeli restoratör alacak: 3'ü Muğla'da, 3'ü Ankara'da. Başvurular 16-30 Aralık 2026 arasında e-Devlet Kariyer Kapısı üzerinden yapılır; konservasyon-restorasyon mezunu olmak ve belgeli deneyim şartı aranır. Mesleki uygulama sınavı yapılacak, sınav tarihi sonra duyurulacak.",
+   "provinces": [
+    "48",
+    "06"
+   ],
    "category": "Memur / KPSS"
   },
   {
@@ -848,6 +915,22 @@
    "category": "Belediye"
   },
   {
+   "id": "97d5ce298552",
+   "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 10 sözleşmeli avukat alacak",
+   "url": "https://www.isinolsa.com/tarim-bakanligi-dkmp-10-avukat-alimi-sartlar-ve-taban-kpss/",
+   "source": "İşin Olsa",
+   "sources": [
+    "İşin Olsa",
+    "Kamu İlan Takvimi"
+   ],
+   "published": "2026-12-04T10:59:00Z",
+   "deadline": "2026-12-13",
+   "first_seen": "2026-12-10T08:03:36Z",
+   "summary": "Tarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü, İstanbul, Şanlıurfa, Muğla, Burdur, Konya, Sinop, Samsun, Rize, Erzurum ve Malatya il müdürlüklerinde birer olmak üzere 10 sözleşmeli avukat alacak. Başvurular 4-13 Aralık 2026 arasında Kariyer Kapısı üzerinden e-Devlet ile yapılır. Hukuk fakültesi mezunu olmak, 2026 KPSS-B Lisans KPSSP3 puanından en az 70 almak ve geçerli avukatlık ruhsatına sahip olmak gerekir; sınav ya da mülakat yoktur, yerleştirme KPSS sırasına göre yapılır.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
+  {
    "id": "31c615e8f915",
    "title": "Diyarbakır Eğil Belediyesi şirketi 1 daimi beden işçisi alacak",
    "url": "https://www.mucadelegazetesi.com.tr/diyarbakirdaki-belediyeden-personel-alimi-iste-detaylari",
@@ -932,6 +1015,23 @@
    "category": "Eğitim"
   },
   {
+   "id": "334fad63b4b8",
+   "title": "Karamanoğlu Mehmetbey Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/87167/",
+   "source": "Memurlar.Net",
+   "sources": [
+    "Memurlar.Net"
+   ],
+   "published": "2026-12-03T22:55:00Z",
+   "deadline": "2026-12-18",
+   "first_seen": "2026-12-04T01:04:52Z",
+   "summary": "Karamanoğlu Mehmetbey Üniversitesi çeşitli birimlerine öğretim üyesi alacak; son başvuru 18 Aralık 2026. Başvuru önce üniversitenin internet sitesinden yapılır, ardından doktor öğretim üyesi adayları ilgili birimlere, doçent ve profesör adayları Personel Daire Başkanlığına şahsen ya da postayla başvurur. 657 sayılı Kanunun 48. maddesindeki şartlar aranır.",
+   "provinces": [
+    "70"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "78c24da69a91",
    "title": "Karadeniz Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://ilan.memurlar.net/ilan/87166/karadeniz-teknik-universitesi-ogretim-uyesi-alim-ilani.html",
@@ -947,6 +1047,23 @@
    "category": "Eğitim"
   },
   {
+   "id": "8862e958c712",
+   "title": "Karadeniz Teknik Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/87166/",
+   "source": "Memurlar.Net",
+   "sources": [
+    "Memurlar.Net"
+   ],
+   "published": "2026-12-03T22:45:00Z",
+   "deadline": "2026-12-18",
+   "first_seen": "2026-12-04T01:04:52Z",
+   "summary": "Karadeniz Teknik Üniversitesi profesör, doçent ve doktor öğretim üyesi alacak; sayfada son başvuru 18 Aralık 2026 olarak yazıyor. Başvuru akademikbasvuru.ktu.edu.tr üzerinden yapılır ve basılı belgeler Personel Daire Başkanlığına postayla gönderilir. Doktor öğretim üyesi adaylarından YDS 65 ya da eşdeğeri istenir.",
+   "provinces": [
+    "61"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "9466d1d6ecf6",
    "title": "Giresun Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://ilan.memurlar.net/ilan/87165/giresun-universitesi-ogretim-uyesi-alim-ilani.html",
@@ -958,6 +1075,23 @@
    "deadline": "2026-12-18",
    "first_seen": "2026-12-04T00:00:36Z",
    "summary": "Giresun Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 04.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 18.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "28"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "562910df61a8",
+   "title": "Giresun Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/87165/",
+   "source": "Memurlar.Net",
+   "sources": [
+    "Memurlar.Net"
+   ],
+   "published": "2026-12-03T22:25:00Z",
+   "deadline": "2026-12-18",
+   "first_seen": "2026-12-04T01:04:52Z",
+   "summary": "Giresun Üniversitesi profesör, doçent ve doktor öğretim üyesi alacak; son başvuru 18 Aralık 2026. Profesör ve doçent adayları Personel Daire Başkanlığına, doktor öğretim üyesi adayları ilgili fakülte ya da yüksekokula şahsen başvurur. 2547 sayılı Kanundaki asgari koşullar aranır.",
    "provinces": [
     "28"
    ],
@@ -981,6 +1115,23 @@
    "category": "Eğitim"
   },
   {
+   "id": "be3872eff27e",
+   "title": "Batman Üniversitesi öğretim üyesi alım ilanı",
+   "url": "https://ilan.memurlar.net/ilan/87164/",
+   "source": "Memurlar.Net",
+   "sources": [
+    "Memurlar.Net"
+   ],
+   "published": "2026-12-03T22:15:00Z",
+   "deadline": "2026-12-18",
+   "first_seen": "2026-12-04T01:04:52Z",
+   "summary": "Batman Üniversitesi profesör, doçent ve doktor öğretim üyesi alacak; son başvuru 18 Aralık 2026. Profesör ve doçent adayları Personel Daire Başkanlığına, doktor öğretim üyesi adayları ilanda belirtilen birimlere şahsen ya da postayla başvurur. 657 sayılı Kanunun 48. maddesindeki şartlar aranır.",
+   "provinces": [
+    "72"
+   ],
+   "category": "Eğitim"
+  },
+  {
    "id": "a82bee80bfbd",
    "title": "Selçuk Üniversitesi 18 sözleşmeli personel alacak",
    "url": "https://ilan.memurlar.net/ilan/87162/selcuk-universitesi-18-sozlesmeli-personel-alacak.html",
@@ -996,6 +1147,23 @@
     "35"
    ],
    "category": "Eğitim"
+  },
+  {
+   "id": "704bd0366e04",
+   "title": "Selçuk Üniversitesi 18 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/87162/",
+   "source": "Memurlar.Net",
+   "sources": [
+    "Memurlar.Net"
+   ],
+   "published": "2026-12-03T21:55:00Z",
+   "deadline": "2026-12-21",
+   "first_seen": "2026-12-04T01:04:52Z",
+   "summary": "Selçuk Üniversitesi 2026 KPSS (B) puanıyla 18 sözleşmeli (4/B) personel alacak. İlan metnine göre başvurular 4-21 Aralık 2026 arasında (son gün 13:00) yalnızca Kariyer Kapısı üzerinden yapılır; sayfa başlığında son başvuru 18 Aralık 2026 yazdığı için resmi ilandan kontrol edilmelidir. KPSS en az 60 puan ve başvuru son günü 35 yaşını doldurmamış olmak gerekir.",
+   "provinces": [
+    "42"
+   ],
+   "category": "Memur / KPSS"
   },
   {
    "id": "ddbf3c68d9c3",
@@ -1015,6 +1183,25 @@
    "category": "Belediye"
   },
   {
+   "id": "63eb9da33a55",
+   "title": "Kuzey Anadolu Kalkınma Ajansı 4 uzman personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/87159/",
+   "source": "Memurlar.Net",
+   "sources": [
+    "Memurlar.Net"
+   ],
+   "published": "2026-12-03T21:25:00Z",
+   "deadline": "2027-01-14",
+   "first_seen": "2026-12-04T01:04:52Z",
+   "summary": "Kastamonu, Çankırı ve Sinop'u kapsayan Kuzey Anadolu Kalkınma Ajansı 4 uzman personel alacak; son başvuru 14 Ocak 2027. En az dört yıllık lisans mezuniyeti ve ilanda belirtilen KPSS puan türlerinden en az 80 puan gerekir. Sözlü sınav Kastamonu'daki ajans hizmet binasında yapılacak.",
+   "provinces": [
+    "37",
+    "18",
+    "57"
+   ],
+   "category": "Memur / KPSS"
+  },
+  {
    "id": "e6a3f83c47bb",
    "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak",
    "url": "https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html",
@@ -1026,6 +1213,21 @@
    "deadline": "2026-12-13",
    "first_seen": "2026-12-03T22:04:52Z",
    "summary": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 04.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 13.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "2863329a0e8e",
+   "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 sözleşmeli personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/87158/gelir-idaresi.html",
+   "source": "Memurlar.Net",
+   "sources": [
+    "Memurlar.Net"
+   ],
+   "published": "2026-12-03T21:15:00Z",
+   "deadline": "2026-12-13",
+   "first_seen": "2026-12-04T01:04:52Z",
+   "summary": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü 4/B statüsünde 406 sözleşmeli personel alacak (destek personeli, orman muhafaza memuru, mühendis, koruma ve güvenlik görevlisi, veteriner hekim ve diğer kadrolar). Başvurular 4 Aralık 2026 10:00 ile 13 Aralık 2026 23:59 arasında Kariyer Kapısı üzerinden çevrim içi yapılır. 2026 KPSS'den ortaöğretim için P94 en az 50, ön lisans için P93 ve lisans için P3 en az 70 puan gerekir; adaylar tek pozisyon ve hizmet birimi seçebilir.",
    "provinces": [],
    "category": "Memur / KPSS"
   },
@@ -8384,6 +8586,21 @@
    "deadline": "2026-11-16",
    "first_seen": "2026-11-11T21:03:25Z",
    "summary": "Kültür ve Turizm Bakanlığı taşra teşkilatı birimlerine 162 sözleşmeli kütüphaneci alınacak; sözlü sınavla yapılacak alımda başvurular 2 Kasım 2026 ile 16 Kasım 2026 arasında e-Devlet üzerinden Kariyer Kapısı'ndan (kariyerkapisi.gov.tr/isealim) alınacak ve yalnızca bir il için başvuru yapılabilecek. Adayların Bilgi ve Belge Yönetimi, Kütüphanecilik, Arşivcilik, Dokümantasyon veya Enformasyon bölümlerinden lisans mezunu olması ve 2026 KPSS (B grubu) KPSSP3 puan türünden en az 70 puan alması gerekiyor. İlan sayfasının başlığında 16 Ekim 2026 yazsa da ilan metnindeki başvuru tarihleri esas alınmıştır.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "cd8f9e7b254f",
+   "title": "Kültür ve Turizm Bakanlığı 162 Sözleşmeli Kütüphaneci Alımı",
+   "url": "https://www.kamuilantakvimi.com/ilanlar/kultur-turizm-bakanligi-162-sozlesmeli-kutuphaneci-alimi",
+   "source": "Kamu İlan Takvimi",
+   "sources": [
+    "Kamu İlan Takvimi"
+   ],
+   "published": "2026-10-22T21:19:00Z",
+   "deadline": "2026-11-16",
+   "first_seen": "2026-11-10T17:42:25Z",
+   "summary": "Kültür ve Turizm Bakanlığı taşra teşkilatı için 162 sözleşmeli kütüphaneci alıyor. Başvuru 2-16 Kasım 2026'da Kariyer Kapısı'ndan; aday yalnızca bir ile başvurabiliyor. Şartlar: ilgili lisans bölümü mezunu olmak, 2026 KPSS (B) P3 puanından en az 70. Alım sözlü sınavla yapılacak.",
    "provinces": [],
    "category": "Memur / KPSS"
   },
