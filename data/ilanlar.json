@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T12:19:32Z",
- "count": 663,
+ "updated": "2026-12-12T05:58:06Z",
+ "count": 672,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,155 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "add76f903a54",
+   "title": "Ağrı SYDV Geçici 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87223/agri-sydv-gecici-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-11T21:59:00Z",
+   "deadline": "2026-12-16",
+   "first_seen": "2026-12-12T05:58:06Z",
+   "summary": "Ağrı SYDV Geçici 1 İşçi Alacak. İlan Memurlar.net'te 12.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 16.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "İşçi"
+  },
+  {
+   "id": "db3aa5b7c3d1",
+   "title": "Samsun CNK Kültür Geçici 5 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-11T21:55:00Z",
+   "deadline": "2026-12-16",
+   "first_seen": "2026-12-12T05:58:07Z",
+   "summary": "Samsun CNK Kültür Geçici 5 İşçi Alacak. İlan Memurlar.net'te 12.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 16.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "55"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "489970f40df8",
+   "title": "Muğla Menteşe Belediyesi 5 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87221/mugla-mentese-belediyesi-5-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-11T21:52:00Z",
+   "deadline": "2026-12-15",
+   "first_seen": "2026-12-12T05:58:09Z",
+   "summary": "Muğla Menteşe Belediyesi 5 İşçi Alacak. İlan Memurlar.net'te 12.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 15.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "48"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "7726c7f3867d",
+   "title": "KDZ Ereğli Belediyesi 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87220/kdz-eregli-belediyesi-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-11T21:49:00Z",
+   "deadline": "2026-12-14",
+   "first_seen": "2026-12-12T05:58:09Z",
+   "summary": "KDZ Ereğli Belediyesi 1 İşçi Alacak. İlan Memurlar.net'te 12.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 14.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Belediye"
+  },
+  {
+   "id": "f8fa9251ce8a",
+   "title": "İstanbul Hamidiye Kaynak Suları 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87219/istanbul-hamidiye-kaynak-sulari-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-11T21:46:00Z",
+   "deadline": "2026-12-18",
+   "first_seen": "2026-12-12T05:58:10Z",
+   "summary": "İstanbul Hamidiye Kaynak Suları 1 İşçi Alacak. İlan Memurlar.net'te 12.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 18.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "34"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "505008f8112c",
+   "title": "Balıkesir Edremit Belediyesi 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87218/balikesir-edremit-belediyesi-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-11T21:42:00Z",
+   "deadline": "2026-12-16",
+   "first_seen": "2026-12-12T05:58:11Z",
+   "summary": "Balıkesir Edremit Belediyesi 1 İşçi Alacak. İlan Memurlar.net'te 12.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 16.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "10"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "95d0b5673424",
+   "title": "Çanakkale Kentsel Hizmetler 4 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87217/canakkale-kentsel-hizmetler-4-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-11T21:39:00Z",
+   "deadline": "2026-12-16",
+   "first_seen": "2026-12-12T05:58:12Z",
+   "summary": "Çanakkale Kentsel Hizmetler 4 İşçi Alacak. İlan Memurlar.net'te 12.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 16.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "17"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "d725c6d2cbec",
+   "title": "Başiskele Kentsel Dönüşüm 4 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87216/basiskele-kentsel-donusum-4-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-11T21:36:00Z",
+   "deadline": "2026-12-16",
+   "first_seen": "2026-12-12T05:58:12Z",
+   "summary": "Başiskele Kentsel Dönüşüm 4 İşçi Alacak. İlan Memurlar.net'te 12.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 16.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "41"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "614537b2ddf2",
+   "title": "Kırklareli Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87214/kirklareli-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-11T21:15:00Z",
+   "deadline": "2026-12-25",
+   "first_seen": "2026-12-12T05:58:13Z",
+   "summary": "Kırklareli Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 12.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 25.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "39"
+   ],
+   "category": "Eğitim"
+  },
   {
    "id": "f23cdfa73b3e",
    "title": "Türk İşbirliği ve Koordinasyon Ajansı 20 sözleşmeli personel alacak",
