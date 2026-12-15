@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T15:50:00Z",
- "count": 680,
+ "updated": "2026-12-15T12:22:56Z",
+ "count": 685,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,85 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "76f3814be55d",
+   "title": "Orta Doğu Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87242/orta-dogu-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-14T22:15:00Z",
+   "deadline": "2026-12-29",
+   "first_seen": "2026-12-15T12:22:57Z",
+   "summary": "Orta Doğu Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 15.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 29.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Eğitim"
+  },
+  {
+   "id": "3b8ca3004a32",
+   "title": "Mardin Artuklu Üniversitesi 2 Sözleşmeli Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87239/mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-14T21:55:00Z",
+   "deadline": "2026-12-29",
+   "first_seen": "2026-12-15T12:22:58Z",
+   "summary": "Mardin Artuklu Üniversitesi 2 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 15.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 29.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "47"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "d743dad93cdb",
+   "title": "Hacettepe Üniversitesi 3 Sözleşmeli Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87236/hacettepe-universitesi-3-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-14T21:29:00Z",
+   "deadline": "2026-12-29",
+   "first_seen": "2026-12-15T12:22:59Z",
+   "summary": "Hacettepe Üniversitesi 3 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 15.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 29.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Eğitim"
+  },
+  {
+   "id": "43dee5f392f4",
+   "title": "Giresun Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87235/giresun-universitesi-ogretim-uyesi-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-14T21:18:00Z",
+   "deadline": "2026-12-29",
+   "first_seen": "2026-12-15T12:23:00Z",
+   "summary": "Giresun Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 15.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 29.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "28"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "c6687d28947a",
+   "title": "Adalet Bakanlığı 40 Sözleşmeli Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87234/adalet-bakanligi-40-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-14T21:09:00Z",
+   "deadline": "2026-12-29",
+   "first_seen": "2026-12-15T12:23:01Z",
+   "summary": "Adalet Bakanlığı 40 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 15.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 29.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
   {
    "id": "ad3cc25767ce",
    "title": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alacak",
@@ -11973,6 +12052,9 @@
   "87198",
   "87205",
   "87212",
-  "87213"
+  "87213",
+  "87238",
+  "87240",
+  "87241"
  ]
 }
