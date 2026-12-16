@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T17:19:09Z",
- "count": 709,
+ "updated": "2026-12-16T23:27:59Z",
+ "count": 715,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,106 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "a4abb77e95d1",
+   "title": "Adıyaman Belediyesi 3 Mimar Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-16T22:12:00Z",
+   "deadline": "2027-01-27",
+   "first_seen": "2026-12-16T23:27:59Z",
+   "summary": "Adıyaman Belediyesi 3 Mimar Alacak. İlan Memurlar.net'te 17.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 27.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "02"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "ab20595914ef",
+   "title": "Samsun Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87276/samsun-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-16T22:05:00Z",
+   "deadline": "2026-12-31",
+   "first_seen": "2026-12-16T23:28:00Z",
+   "summary": "Samsun Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. İlan Memurlar.net'te 17.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 31.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "55"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "4ac49867cabe",
+   "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 8 Sözleşmeli Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87273/doga-koruma-ve-milli-parklar-genel-mudurlugu-8-sozlesmeli-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-16T21:39:00Z",
+   "deadline": "2026-12-27",
+   "first_seen": "2026-12-16T23:28:01Z",
+   "summary": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 8 Sözleşmeli Personel Alacak. İlan Memurlar.net'te 17.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 27.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "06"
+   ],
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "37efee46cd4f",
+   "title": "Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-16T21:28:00Z",
+   "deadline": "2027-01-04",
+   "first_seen": "2026-12-16T23:28:02Z",
+   "summary": "Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alacak. İlan Memurlar.net'te 17.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 04.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Sağlık"
+  },
+  {
+   "id": "e2929c5712bf",
+   "title": "Diyanet 20 Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87270/diyanet-20-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-16T21:19:00Z",
+   "deadline": "2026-12-28",
+   "first_seen": "2026-12-16T23:28:04Z",
+   "summary": "Diyanet 20 Personel Alacak. İlan Memurlar.net'te 17.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 28.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "06"
+   ],
+   "category": "Memur / KPSS"
+  },
+  {
+   "id": "9fdb3d293f17",
+   "title": "Hazine ve Maliye Bakanlığı 100 Personel Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87271/hazine-ve-maliye-bakanligi-100-personel-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-16T21:11:00Z",
+   "deadline": "2027-03-12",
+   "first_seen": "2026-12-16T23:28:03Z",
+   "summary": "Hazine ve Maliye Bakanlığı 100 Personel Alacak. İlan Memurlar.net'te 17.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 12.03.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "06"
+   ],
+   "category": "Memur / KPSS"
+  },
   {
    "id": "38f93591b8fe",
    "title": "Konya Büyükşehir Belediyesi 246 memur, mühendis ve itfaiye eri alacak",
@@ -12461,6 +12561,9 @@
   "87240",
   "87241",
   "87265",
-  "87266"
+  "87266",
+  "87274",
+  "87275",
+  "87277"
  ]
 }
