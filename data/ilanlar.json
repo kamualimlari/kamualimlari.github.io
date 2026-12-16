@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T06:06:14Z",
- "count": 708,
+ "updated": "2026-12-16T17:19:09Z",
+ "count": 709,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,23 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "38f93591b8fe",
+   "title": "Konya Büyükşehir Belediyesi 246 memur, mühendis ve itfaiye eri alacak",
+   "url": "https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-16T13:32:00Z",
+   "deadline": null,
+   "first_seen": "2026-12-16T17:19:10Z",
+   "summary": "Konya Büyükşehir Belediyesi 246 memur, mühendis ve itfaiye eri alacak. İlan Memurlar.net'te 16.12.2026 tarihinde yayımlandı. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "42"
+   ],
+   "category": "Belediye"
+  },
   {
    "id": "30b962a48250",
    "title": "Emirdağ Belediyesi 2 Sözleşmeli Personel Alacak",
