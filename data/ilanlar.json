@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T10:28:38Z",
- "count": 715,
+ "updated": "2026-12-17T16:53:44Z",
+ "count": 716,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,23 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "2ac6272a7df5",
+   "title": "İstanbul Kadıköy Belediyesi 31 zabıta memuru alacak",
+   "url": "https://ilan.memurlar.net/ilan/87279/istanbul-kadikoy-belediyesi-31-zabita-memuru-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-17T10:30:00Z",
+   "deadline": "2027-03-19",
+   "first_seen": "2026-12-17T16:53:44Z",
+   "summary": "İstanbul Kadıköy Belediyesi 31 zabıta memuru alacak. İlan Memurlar.net'te 17.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 19.03.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "34"
+   ],
+   "category": "Belediye"
+  },
   {
    "id": "a4abb77e95d1",
    "title": "Adıyaman Belediyesi 3 Mimar Alacak",
