@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T20:53:28Z",
- "count": 716,
+ "updated": "2026-12-18T00:05:42Z",
+ "count": 722,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,109 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "46e25caafa11",
+   "title": "Kadıköy Belediyesi 31 Zabıta Memuru Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87286/kadikoy-belediyesi-31-zabita-memuru-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-17T22:11:00Z",
+   "deadline": "2027-03-19",
+   "first_seen": "2026-12-18T00:05:43Z",
+   "summary": "Kadıköy Belediyesi 31 Zabıta Memuru Alacak. İlan Memurlar.net'te 18.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 19.03.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "34"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "dfd30cb3fca5",
+   "title": "İzmir Yüksek Teknoloji Enstitüsü Öğretim Üyesi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87285/izmir-yuksek-teknoloji-enstitusu-ogretim-uyesi-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-17T22:04:00Z",
+   "deadline": "2027-01-01",
+   "first_seen": "2026-12-18T00:05:44Z",
+   "summary": "İzmir Yüksek Teknoloji Enstitüsü Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 18.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 01.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "35"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "ecc5276cec3e",
+   "title": "Erzincan Binali Yıldırım Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87283/erzincan-binali-yildirim-universitesi-ogretim-uyesi-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-17T21:41:00Z",
+   "deadline": "2027-01-01",
+   "first_seen": "2026-12-18T00:05:45Z",
+   "summary": "Erzincan Binali Yıldırım Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 18.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 01.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "16",
+    "24"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "9f02b6deb74d",
+   "title": "Bursa Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87281/bursa-teknik-universitesi-ogretim-uyesi-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-17T21:24:00Z",
+   "deadline": "2027-01-01",
+   "first_seen": "2026-12-18T00:05:46Z",
+   "summary": "Bursa Teknik Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 18.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 01.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "16"
+   ],
+   "category": "Eğitim"
+  },
+  {
+   "id": "0dec27a34cfa",
+   "title": "Konya Yunak Belediyesi 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87287/konya-yunak-belediyesi-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-17T21:17:00Z",
+   "deadline": "2026-12-22",
+   "first_seen": "2026-12-18T00:05:42Z",
+   "summary": "Konya Yunak Belediyesi 1 İşçi Alacak. İlan Memurlar.net'te 18.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 22.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "42"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "87239be82c7e",
+   "title": "Gaziantep Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/87280/gaziantep-universitesi-ogretim-uyesi-alim-ilani.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-17T21:17:00Z",
+   "deadline": "2027-01-01",
+   "first_seen": "2026-12-18T00:05:47Z",
+   "summary": "Gaziantep Üniversitesi Öğretim Üyesi Alım İlanı. İlan Memurlar.net'te 18.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 01.01.2027 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "27"
+   ],
+   "category": "Eğitim"
+  },
   {
    "id": "2ac6272a7df5",
    "title": "İstanbul Kadıköy Belediyesi 31 zabıta memuru alacak",
@@ -12581,6 +12684,8 @@
   "87266",
   "87274",
   "87275",
-  "87277"
+  "87277",
+  "87282",
+  "87284"
  ]
 }
