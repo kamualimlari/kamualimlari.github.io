@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T20:55:24Z",
- "count": 722,
+ "updated": "2026-12-19T00:01:47Z",
+ "count": 723,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,21 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "5f792475d892",
+   "title": "Tarım ve Orman Bakanlığı 3 sözleşmeli gemi adamı alacak",
+   "url": "https://ilan.memurlar.net/ilan/87288/tarim-ve-orman-bakanligi-3-sozlesmeli-gemi-adami-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-18T21:11:00Z",
+   "deadline": "2026-12-27",
+   "first_seen": "2026-12-19T00:01:48Z",
+   "summary": "Tarım ve Orman Bakanlığı 3 sözleşmeli gemi adamı alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 27.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [],
+   "category": "Memur / KPSS"
+  },
   {
    "id": "46e25caafa11",
    "title": "Kadıköy Belediyesi 31 Zabıta Memuru Alacak",
