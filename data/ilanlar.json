@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T00:01:47Z",
- "count": 723,
+ "updated": "2026-12-19T05:19:54Z",
+ "count": 734,
  "provinces": [
   {
    "plaka": "01",
@@ -333,6 +333,193 @@
  },
  "hatalar": [],
  "items": [
+  {
+   "id": "807336d8cbfb",
+   "title": "Tunceli Gemişgezek Belediyesi 2 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87299/tunceli-gemisgezek-belediyesi-2-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T01:26:00Z",
+   "deadline": "2026-12-23",
+   "first_seen": "2026-12-19T05:19:55Z",
+   "summary": "Tunceli Gemişgezek Belediyesi 2 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 23.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "62"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "e04a687d325b",
+   "title": "Zonguldak Merkez SYDV Geçici 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87298/zonguldak-merkez-sydv-gecici-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T01:23:00Z",
+   "deadline": "2026-12-23",
+   "first_seen": "2026-12-19T05:19:56Z",
+   "summary": "Zonguldak Merkez SYDV Geçici 1 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 23.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "67"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "fe538e953baa",
+   "title": "Adana Yüreğir SYDV Geçici 2 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87297/adana-yuregir-sydv-gecici-2-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T01:19:00Z",
+   "deadline": "2026-12-21",
+   "first_seen": "2026-12-19T05:19:57Z",
+   "summary": "Adana Yüreğir SYDV Geçici 2 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 21.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "01"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "7e63390e3156",
+   "title": "Sivas Şarkışla Köylere Hizmet Götürme Birliği Geçici 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87296/sivas-sarkisla-koylere-hizmet-goturme-birligi-gecici-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T01:16:00Z",
+   "deadline": "2026-12-23",
+   "first_seen": "2026-12-19T05:19:57Z",
+   "summary": "Sivas Şarkışla Köylere Hizmet Götürme Birliği Geçici 1 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 23.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "58"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "0b9ac4af82f3",
+   "title": "Hatay Payas SYDV Geçici 3 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87295/hatay-payas-sydv-gecici-3-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T01:13:00Z",
+   "deadline": "2026-12-23",
+   "first_seen": "2026-12-19T05:19:58Z",
+   "summary": "Hatay Payas SYDV Geçici 3 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 23.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "31"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "92fb1f6729bc",
+   "title": "Muğla Büyükşehir Belediyesi 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87294/mugla-buyuksehir-belediyesi-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T01:10:00Z",
+   "deadline": "2026-12-22",
+   "first_seen": "2026-12-19T05:19:59Z",
+   "summary": "Muğla Büyükşehir Belediyesi 1 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 22.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "48"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "fc9e2a41eeb4",
+   "title": "Mersin İl Sağlık Müdürlüğü Geçici 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87293/mersin-il-saglik-mudurlugu-gecici-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T01:07:00Z",
+   "deadline": "2026-12-20",
+   "first_seen": "2026-12-19T05:20:00Z",
+   "summary": "Mersin İl Sağlık Müdürlüğü Geçici 1 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 20.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "33"
+   ],
+   "category": "Sağlık"
+  },
+  {
+   "id": "8b5579a3c4eb",
+   "title": "İzmir Karaburun Belediyesi 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87292/izmir-karaburun-belediyesi-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T01:04:00Z",
+   "deadline": "2026-12-22",
+   "first_seen": "2026-12-19T05:20:01Z",
+   "summary": "İzmir Karaburun Belediyesi 1 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 22.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "35"
+   ],
+   "category": "Belediye"
+  },
+  {
+   "id": "d83a5616e136",
+   "title": "Kahramanmaraş Dulkadiroğlu SYDV Geçici 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87291/kahramanmaras-dulkadiroglu-sydv-gecici-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T01:01:00Z",
+   "deadline": "2026-12-23",
+   "first_seen": "2026-12-19T05:20:01Z",
+   "summary": "Kahramanmaraş Dulkadiroğlu SYDV Geçici 1 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 23.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "46"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "0ae132067a8d",
+   "title": "Antalya Demre Hizmet Geçici 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87290/antalya-demre-hizmet-gecici-1-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T00:58:00Z",
+   "deadline": "2026-12-21",
+   "first_seen": "2026-12-19T05:20:02Z",
+   "summary": "Antalya Demre Hizmet Geçici 1 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 21.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "07"
+   ],
+   "category": "İşçi"
+  },
+  {
+   "id": "e34d97ce304a",
+   "title": "Kırşehir Boztepe SYDV Geçici 7 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/87289/kirsehir-boztepe-sydv-gecici-7-isci-alacak.html",
+   "source": "Memurlar.net",
+   "sources": [
+    "Memurlar.net"
+   ],
+   "published": "2026-12-19T00:55:00Z",
+   "deadline": "2026-12-22",
+   "first_seen": "2026-12-19T05:20:03Z",
+   "summary": "Kırşehir Boztepe SYDV Geçici 7 İşçi Alacak. İlan Memurlar.net'te 19.12.2026 tarihinde yayımlandı. Sayfada son başvuru tarihi 22.12.2026 olarak yazıyor. Başvuru yeri ve şartlar için ilanın tamamına bakın.",
+   "provinces": [
+    "40"
+   ],
+   "category": "İşçi"
+  },
   {
    "id": "5f792475d892",
    "title": "Tarım ve Orman Bakanlığı 3 sözleşmeli gemi adamı alacak",
